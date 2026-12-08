@@ -52,9 +52,3 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 PIXABAY_API_KEY = os.getenv("PIXABAY_API_KEY", "")
 YOUTUBE_CLIENT_SECRET = os.getenv("YOUTUBE_CLIENT_SECRET", "")
 YOUTUBE_REFRESH_TOKEN = os.getenv("YOUTUBE_REFRESH_TOKEN", "")
-# ---------- Automation ----------
-REQUIRE_OK = True          # True = tum script ko OK dabate ho; False = full auto
-AUTO_PICK_MOVIES = True    # True = Gemini khud movie chunega
-
-# ---------- Gemini ----------
-GEMINI_MODEL = "gemini-2.5-flash"   # agar model ke naam ka error aaye, to yahin badalna hai
