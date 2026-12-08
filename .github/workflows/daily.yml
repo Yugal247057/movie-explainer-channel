@@ -1,84 +1,91 @@
+name: Detective Cinema
 
-import json
-import shutil
-import sys
+on:
+  schedule:
+    - cron: "30 4 * * *"   # every day 04:30 UTC = 10:00 AM India time
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        type: choice
+        options:
+          - make_new_script
+          - approve_and_upload
+          - voice_test
+        default: make_new_script
+      voice:
+        description: "Voice"
+        type: choice
+        options:
+          - male
+          - female
+        default: male
 
-import config
-from pick_movie import mark_used, pick_movie
-from script_writer import write_script
-from uploader import upload_video
-from video_maker import make_thumbnail, make_video
-from visuals import build_visuals
-from voice import make_voice
+permissions:
+  contents: write
 
-PENDING_DIR = config.BASE_DIR / "pending"
+concurrency:
+  group: detective-cinema
+  cancel-in-progress: false
 
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
 
-def _kinds():
-    kinds = []
-    if config.MAKE_LONG:
-        kinds.append("long")
-    if config.MAKE_SHORT:
-        kinds.append("short")
-    if not kinds:
-        raise SystemExit("MAKE_LONG and MAKE_SHORT are both False in config.py")
-    return kinds
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
 
+      - name: Install system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-dejavu-core libraqm0 libfribidi0
 
-def stage_script():
-    PENDING_DIR.mkdir(exist_ok=True)
-    for old in PENDING_DIR.glob("script_*"):
-        old.unlink()
+      - name: Install Python packages
+        run: pip install -r requirements.txt
 
-    movie = pick_movie()
-    for kind in _kinds():
-        write_script(movie, kind)
-        for ext in ("json", "txt"):
-            shutil.copy(
-                config.OUTPUT_DIR / f"script_{kind}.{ext}",
-                PENDING_DIR / f"script_{kind}.{ext}",
-            )
-    mark_used(movie["title"])
-    print(f"Script ready for: {movie['title']}")
-    print("Read it in the 'pending' folder, then run the workflow with approve_and_upload.")
+      - name: Run Detective Cinema
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          VOICE_CHOICE: ${{ github.event.inputs.voice || 'male' }}
+          EVENT_NAME: ${{ github.event_name }}
+          ACTION: ${{ github.event.inputs.action }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            python main.py auto
+          elif [ "$ACTION" = "approve_and_upload" ]; then
+            python main.py video
+          elif [ "$ACTION" = "voice_test" ]; then
+            python voice.py
+          else
+            python main.py script
+          fi
 
+      - name: Save progress (pending script and used movies)
+        if: always()
+        run: |
+          mkdir -p pending
+          touch used_movies.txt
+          git config user.name "detective-cinema-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A pending used_movies.txt
+          git commit -m "Update pending script and used movies" || echo "Nothing to commit"
+          git push || echo "Push skipped"
 
-def stage_video():
-    for kind in _kinds():
-        path = PENDING_DIR / f"script_{kind}.json"
-        if not path.exists():
-            raise SystemExit(
-                f"No pending {kind} script found. Run the workflow with make_new_script first."
-            )
-        script = json.loads(path.read_text(encoding="utf-8"))
-        print(f"=== Making {kind} video: {script['title']} ===")
-
-        voice_data = make_voice(script, kind)
-        scenes = build_visuals(script, voice_data, kind)
-        video_path = make_video(scenes, voice_data, kind)
-        thumb = make_thumbnail(script) if kind == "long" else None
-        upload_video(video_path, script, kind, thumb)
-
-        path.unlink()
-        (PENDING_DIR / f"script_{kind}.txt").unlink(missing_ok=True)
-        print(f"Done: {kind} video uploaded")
-
-
-def main():
-    mode = sys.argv[1] if len(sys.argv) > 1 else "auto"
-    if mode == "script":
-        stage_script()
-    elif mode == "video":
-        stage_video()
-    elif mode == "auto":
-        stage_script()
-        if not config.REQUIRE_OK:
-            stage_video()
-        else:
-            print("REQUIRE_OK is True, waiting for your approval.")
-    else:
-        raise SystemExit("Use: python main.py script | video | auto")
-
-
-if __name__ == "__main__":
-    main()
+      - name: Keep test files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: output-files
+          path: |
+            output/script_*
+            output/voice_test_*.mp3
+            output/thumbnail.jpg
+          if-no-files-found: ignore
