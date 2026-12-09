@@ -5,34 +5,23 @@ import edge_tts
 from moviepy.editor import AudioFileClip
 import config
 
-# ---- Voice tuning (yahan se aawaz badal sakte ho) ----
-# rate: kam = slow aur heavy, zyada = fast
-# pitch: zyada minus = zyada gehri aawaz
-# volume: zyada plus = zyada tez aawaz
+# ---- Natural voice tuning (halka, nakli nahi) ----
+POLISH = (
+    "acompressor=threshold=-18dB:ratio=2:attack=10:release=100,"
+    "loudnorm=I=-16:TP=-1.5:LRA=11"
+)
+
 TUNING = {
-    "male": {
-        "rate": "-5%",
-        "pitch": "-20Hz",
-        "volume": "+15%",
-        "filter": (
-            "bass=g=5:f=110,"
-            "acompressor=threshold=-20dB:ratio=3:attack=5:release=60,"
-            "volume=1.4,"
-            "alimiter=limit=0.95"
-        ),
-    },
-    "female": {
-        "rate": "-3%",
-        "pitch": "-8Hz",
-        "volume": "+15%",
-        "filter": (
-            "bass=g=2:f=150,"
-            "equalizer=f=3000:t=q:w=1:g=2,"
-            "acompressor=threshold=-20dB:ratio=3:attack=5:release=60,"
-            "volume=1.4,"
-            "alimiter=limit=0.95"
-        ),
-    },
+    "male": {"rate": "-8%", "pitch": "-4Hz", "volume": "+0%", "filter": POLISH},
+    "female": {"rate": "-5%", "pitch": "+0Hz", "volume": "+0%", "filter": POLISH},
+    "natural": {"rate": "-5%", "pitch": "+0Hz", "volume": "+0%", "filter": POLISH},
+}
+
+# Sirf test ke liye extra voices (sunke compare karne ke liye)
+EXTRA_TEST_VOICES = {
+    "andrew": "en-US-AndrewMultilingualNeural",
+    "brian": "en-US-BrianMultilingualNeural",
+    "ava": "en-US-AvaMultilingualNeural",
 }
 
 
@@ -43,8 +32,8 @@ async def _save_one(text, path, voice, rate, pitch, volume):
     await communicate.save(str(path))
 
 
-def _boost(path, audio_filter):
-    tmp = path.with_name(path.stem + "_boost.mp3")
+def _polish(path, audio_filter):
+    tmp = path.with_name(path.stem + "_polish.mp3")
     try:
         subprocess.run(
             [
@@ -58,23 +47,18 @@ def _boost(path, audio_filter):
         )
         tmp.replace(path)
     except Exception as e:
-        print(f"Boost skipped: {e}")
+        print(f"Polish skipped: {e}")
 
 
 def _speak(text, path, voice, choice):
-    t = TUNING.get(choice)
-    if t:
-        rate, pitch, volume, audio_filter = (
-            t["rate"], t["pitch"], t["volume"], t["filter"]
-        )
-    else:
-        rate, pitch, volume, audio_filter = config.VOICE_RATE, "+0Hz", "+0%", None
+    t = TUNING.get(choice, TUNING["natural"])
 
     for attempt in range(3):
         try:
-            asyncio.run(_save_one(text, path, voice, rate, pitch, volume))
-            if audio_filter:
-                _boost(path, audio_filter)
+            asyncio.run(
+                _save_one(text, path, voice, t["rate"], t["pitch"], t["volume"])
+            )
+            _polish(path, t["filter"])
             return
         except Exception as e:
             print(f"Voice attempt {attempt + 1} failed: {e}")
@@ -123,6 +107,14 @@ def voice_test():
         path = config.OUTPUT_DIR / f"voice_test_{choice}.mp3"
         _speak(sample, path, voice, choice)
         print(f"Saved {path}")
+
+    for name, voice in EXTRA_TEST_VOICES.items():
+        path = config.OUTPUT_DIR / f"voice_test_{name}.mp3"
+        try:
+            _speak(sample, path, voice, "natural")
+            print(f"Saved {path}")
+        except Exception as e:
+            print(f"Extra voice {name} failed: {e}")
 
 
 if __name__ == "__main__":
