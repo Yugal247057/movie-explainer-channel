@@ -1,255 +1,242 @@
 {
-  "title": "The Usual Suspects Explained: Cinema Ka Sabse Bada Twist!",
-  "description": "Discover the shocking truth behind cinema's greatest mystery in this complete Hindi explanation of The Usual Suspects. Who is the invisible crime lord pulling all the strings from behind the scenes? Watch till the end as we break down every twist, clue, and reveal in detail.\n#TheUsualSuspects #MovieExplainedInHindi #SuspenseThriller #DetectiveCinema #PlotTwist",
+  "title": "The Sixth Sense Ending Explained: The Ghost Who Didn't Know He Died",
+  "description": "Discover the shocking psychological truth behind The Sixth Sense in this full story explanation. We break down the chilling journey of a child psychologist and a boy cursed with terrifying visions.\n#TheSixthSense #MovieExplained #DetectiveCinema #PsychologicalThriller #SuspenseThriller",
   "tags": [
-    "The Usual Suspects explained in hindi",
-    "the usual suspects ending explained",
-    "the usual suspects hindi",
-    "crime thriller movies explained",
-    "suspense thriller hindi explainer",
-    "best movie plot twists",
-    "detective cinema",
-    "hollywood thriller explained in hindi",
-    "mystery movie explained",
-    "keyser soze mystery"
+    "The Sixth Sense explained",
+    "The Sixth Sense movie ending",
+    "The Sixth Sense plot breakdown",
+    "Detective Cinema",
+    "Hindi movie explainer",
+    "psychological thriller explained",
+    "horror thriller recap",
+    "ghost movie twist",
+    "best plot twist movies",
+    "movie recap hindi"
   ],
-  "thumbnail_prompt": "Cinematic noir shot of a mysterious man in a long dark trench coat standing under a dim street lamp at night, seen from behind, smoke swirling around him, cinematic lighting, ultra realistic, suspenseful atmosphere, 8k resolution",
+  "thumbnail_prompt": "Cinematic dark moody shot from behind a man sitting on an antique wooden chair in a shadowy room, a subtle ghostly chill in the air, vintage cold blue tones, volumetric light beams, noir horror atmosphere.",
   "segments": [
     {
-      "narration": "क्या कोई अपराधी पुलिस स्टेशन में बैठकर ही पुलिस को अपने इशारों पर नचा सकता है? एक ऐसा मास्टरमाइंड जिसका खौफ पूरी दुनिया में है, मगर चेहरा किसी ने नहीं देखा। आज हम बात कर रहे हैं थ्रिलर फिल्म द यूजुअल सस्पेक्ट्स की। सैन पेड्रो के एक जहाज पर सत्ताईस लाशें बरामद होती हैं। मरने वालों में शातिर मुजरिम डीन कीटन भी था, जिसे कैसर नाम के एक साए ने गोली मारी थी।",
+      "narration": "सोचिए अगर कोई ऐसा राज़ हो जो ज़िन्दगी और मौत के बीच का फर्क मिटा दे। आज डिटेक्टिव सिनेमा पर हम बात करेंगे कालजयी सस्पेंस थ्रिलर फ़िल्म द सिक्स्थ सेंस की। कहानी फिलाडेल्फिया के एक जाने-माने चाइल्ड साइकोलॉजिस्ट मैल्कम क्रो से शुरू होती है। वह अपनी पत्नी एना के साथ अपने घर पर एक शांत शाम बिता रहे होते हैं। सब कुछ सामान्य और खुशहाल नज़र आ रहा होता है।",
       "stock_queries": [
-        "burning cargo ship",
-        "dark harbor night",
-        "rainy crime scene",
-        "police emergency lights",
-        "foggy dock night",
-        "shadowy figure trenchcoat"
+        "dark quiet living room",
+        "rainy night window",
+        "vintage wine glass",
+        "shadowy city apartment",
+        "dim lamp interior"
       ],
       "image_prompts": [
-        "A burning cargo ship docked at a dark harbor at night, thick black smoke rising, cinematic noir style, wide shot",
-        "Police tape fluttering in the night wind near harbor docks, flashing red and blue lights reflecting on wet pavement",
-        "A shadowy figure wearing a fedora and dark trench coat standing on a ship deck, seen from behind, cinematic lighting",
-        "A dead body lying on a wet wooden pier with rain falling, high angle shot, dark dramatic lighting",
-        "Silhouette of a man aiming a revolver in the dark, muzzle flash illuminating thick night fog, no face visible"
+        "dark moody living room with dim warm lamplight casting long shadows across hardwood floors",
+        "close-up of a vintage crystal glass standing on a dark wooden table beside award plaques",
+        "silhouette of an elegant couple viewed from behind standing near a window looking at the night city",
+        "atmospheric wide angle view of an old Philadelphia townhouse on a quiet foggy evening",
+        "hand reaching towards a framed certificate on a dark wood-paneled wall, soft focus"
       ]
     },
     {
-      "narration": "इस खूनी खेल में सिर्फ दो लोग बचते हैं। एक बुरी तरह जला हुआ हंगेरियन गैंगस्टर कोवाश, जो अस्पताल में भर्ती है, और दूसरा वरबल किंट, जो एक कमजोर और लंगड़ा कॉन आर्टिस्ट है। कस्टम एजेंट डेव कूजन लॉस एंजेलिस आकर वरबल से पूछताछ शुरू करता है। यह पूछताछ पुलिस अफसर राबिन के दफ्तर में होती है। उधर अस्पताल में एफबीआई एजेंट बेयर उस झुलसे हुए कोवाश से सच उगलवाने की कोशिश करता है।",
+      "narration": "तभी अचानक उनके बाथरूम में एक अनजान शख्स घुस आता है। यह विंसेंट ग्रे है, जो सालों पहले मैल्कम का मरीज़ रह चुका था। विंसेंट बेहद डरा हुआ और गुस्से में होता है। वह मैल्कम पर अपनी ज़िन्दगी बर्बाद करने का आरोप लगाता है। इससे पहले कि मैल्कम कुछ समझ पाता, विंसेंट उसे गोली मार देता है और फिर खुद की जान ले लेता है।",
       "stock_queries": [
-        "interrogation room",
-        "hospital burn unit",
-        "cluttered detective office",
-        "detective desk lamp",
-        "rainy city window",
-        "police paperwork desk"
+        "dark bathroom doorway",
+        "shattered mirror pieces",
+        "gun silhouette shadow",
+        "cold bathroom tiles",
+        "flickering light hallway"
       ],
       "image_prompts": [
-        "A cluttered police interrogation office at night, papers and case files scattered on a desk, warm lamp lighting, cinematic noir",
-        "A hospital intensive care room with monitors glowing in dim light, silhouette of a doctor standing by the bed",
-        "Close up of trembling crippled hands resting on a wooden table, wearing a faded jacket, moody atmosphere",
-        "Over the shoulder view of a federal investigator sitting across an interrogation table, shadowy room, smoke rising",
-        "A bulletin board full of police case notes and crime photos pinned on a dark office wall"
+        "dark dimly lit bathroom doorway with cold ceramic tiles and dramatic noir shadows",
+        "silhouette of a trembling man holding a firearm in a narrow shadowy corridor, cinematic noir",
+        "broken porcelain and cracked glass scattered on a wet dark bathroom floor",
+        "low angle shot of a vintage revolver lying on dark polished floorboards beside discarded clothing",
+        "empty doorway illuminated by cold stark moonlight with deep ominous shadows"
       ]
     },
     {
-      "narration": "वरबल छह हफ्ते पुरानी घटना से बात शुरू करता है। न्यूयॉर्क में एक ट्रक डकैती के शक में पुलिस पांच अपराधियों को लाइनअप में खड़ा करती है। इनमें कीटन और वरबल के अलावा मैकमैनस, फेंस्टर और हॉकनी भी थे। कोई भी जुर्म कबूल नहीं करता और उन्हें एक सेल में डाल दिया जाता है। वहां मैकमैनस न्यूयॉर्क पुलिस से बदला लेने के लिए एक लूट की योजना बनाता है।",
+      "narration": "अगली पतझड़ में मैल्कम नौ साल के एक बच्चे कोल सीयर का केस अपने हाथ में लेता है। कोल का बर्ताव और खामोशी मैल्कम को विंसेंट की याद दिलाती है। मैल्कम को लगता है कि कोल की मदद करके वह अपने पुराने गुनाह का प्रायश्चित कर सकता है। गोलीबारी के बाद से उसकी पत्नी एना उससे बेहद ठंडी और दूर रहने लगी थी। मैल्कम अपने रिश्ते को भी सुधारना चाहता था।",
       "stock_queries": [
-        "police lineup room",
-        "prison holding cell",
-        "vintage new york night",
-        "handcuffs on table",
-        "barred jail door",
-        "shadows in prison"
+        "autumn leaves street",
+        "lonely child park",
+        "psychologist desk notebook",
+        "empty cold bedroom",
+        "foggy morning bench"
       ],
       "image_prompts": [
-        "Silhouette of five men standing against a height chart in a police lineup room, harsh overhead lighting, no faces visible",
-        "A dark police holding cell with metallic bars casting long shadows across concrete walls, cinematic framing",
-        "Close up of heavy steel handcuffs lying on an old wooden interrogation bench, moody lighting",
-        "Five criminals sitting together in a dark prison cell whispering, seen from behind bars, dramatic shadows",
-        "Vintage New York alley at night with steam rising from manholes, cinematic retro aesthetic"
+        "fall season street in a historic city with dry golden leaves scattered across damp cobblestones",
+        "silhouette of a solitary young boy in an oversized coat walking alone down an empty alleyway",
+        "leather-bound case file and fountain pen resting on an old mahogany desk in dim daylight",
+        "rear view of a man sitting alone on a park bench watching fallen leaves drift in the wind",
+        "shadowy domestic interior showing a cold breakfast table with untouched coffee cups"
       ]
     },
     {
-      "narration": "उनका मकसद भ्रष्ट पुलिस वालों को सबक सिखाना था। वे एक ऐसे जेवर तस्कर को लूटते हैं जिसे रिश्वतखोर पुलिस सुरक्षा दे रही थी। इस डकैती में उन्हें करोड़ों के पन्ने हाथ लगते हैं। यह खबर मीडिया में लीक करवा दी जाती है, जिससे पचास से ज्यादा भ्रष्ट पुलिस वाले धरे जाते हैं। लूटे गए जेवरात ठिकाने लगाने के लिए यह पूरी गैंग कैलिफोर्निया निकल जाती है।",
+      "narration": "कोल की मां लिन अपने बेटे की अजीब हरकतों से बहुत परेशान रहती है। कोल के शरीर पर बिना किसी वजह के चोट के निशान दिखाई देते हैं। एक दिन एक बर्थडे पार्टी में कुछ बच्चे कोल को एक संदूक में बंद कर देते हैं। कोल अंदर से चीखने लगता है कि कोई दूसरा भी अंदर मौजूद है। जब उसे बाहर निकाला जाता है, तो वह बेहोश होकर गिर पड़ता है।",
       "stock_queries": [
-        "emerald jewels briefcase",
-        "police car chase",
-        "night heist street",
-        "newspaper press room",
-        "flashing police sirens",
-        "highway road night"
+        "dark wooden closet",
+        "creepy antique stairs",
+        "birthday party balloon",
+        "shadowy closed cupboard",
+        "abandoned hallway door"
       ],
       "image_prompts": [
-        "An open leather briefcase filled with glowing green emerald gems under a dim street lamp, shallow depth of field",
-        "A dark luxury sedan ambushed by armed men in ski masks on a rainy city street, dramatic noir lighting",
-        "Stacks of vintage newspaper headlines about corrupt police arrests rolling off a printing press, cinematic perspective",
-        "Silhouette of a car driving down an empty desert highway at night toward glowing city lights in the distance",
-        "Close up of hands wearing black gloves counting cut gemstones on a dimly lit wooden table"
+        "tall heavy antique wooden cupboard standing at the end of a dimly lit staircase corridor",
+        "single deflated red party balloon resting on cold wooden floor beside a closed dark door",
+        "macro shot of mysterious scratch marks on the inside surface of an old oak cabinet",
+        "dramatic low angle view of an old attic door with dark shadows creeping along the walls",
+        "silhouette of a small child lying unconscious on the floor near an open cabinet doorway"
       ]
     },
     {
-      "narration": "कैलिफोर्निया में रेडफुट नाम का दलाल उनके जेवरात बिकवाता है। वह उन्हें एक और लूट का ऑफर देता है। लेकिन यह काम बुरी तरह बिगड़ जाता है। उन्हें अपने टारगेट को गोली मारनी पड़ती है। जब वे उसका ब्रीफकेस खोलते हैं, तो हीरों के बजाय उसमें सिंथेटिक हेरोइन निकलती है। सभी समझ जाते हैं कि उनके साथ कोई बड़ा खेल खेला जा रहा है।",
+      "narration": "मां को लगता है कि बच्चों ने उसके साथ मारपीट की है। इसके बाद कोल अस्पताल में मैल्कम के सामने अपना सबसे बड़ा राज़ खोलता है। कोल फुसफुसाते हुए बताता है कि वह मरे हुए लोगों को देख सकता है। ये भटकती हुई रूहें आम इंसानों की तरह उसके आसपास घूमती हैं। यह बात सुनकर मैल्कम बेहद हैरान रह जाता है।",
       "stock_queries": [
-        "underground parking garage",
-        "leather briefcase cash",
-        "illicit drug bags",
-        "shadowy criminal meeting",
-        "gun duel shadow",
-        "neon city night"
+        "empty hospital room",
+        "cold window blinds",
+        "shadowy church pew",
+        "dark medical hallway",
+        "creepy hospital bed"
       ],
       "image_prompts": [
-        "A shadowy meeting between two men inside a damp underground parking garage, low angle cinematic composition",
-        "An open metallic briefcase revealing plastic bags of white powder instead of diamonds, moody dramatic lighting",
-        "A smoking handgun dropped onto cracked asphalt next to a leather briefcase, neon reflections on the ground",
-        "Silhouettes of men arguing under the harsh industrial lamps of an abandoned warehouse, cinematic shadows",
-        "Close up of gloved hands ripping open a plastic packet of synthetic drugs, tense crime thriller vibe"
+        "empty hospital room with soft cold sunlight cutting through metal window blinds",
+        "silhouette from behind of a doctor sitting beside an antique bed in a shadowy corner",
+        "gothic church interior with towering stained glass and long deep shadows between empty pews",
+        "close-up of pale hands clutching a red blanket tightly in a cold dim environment",
+        "hallway of an old medical building shrouded in heavy shadows with a single flickering light"
       ]
     },
     {
-      "narration": "तभी कोबायाशी नाम का एक वकील उनके सामने आता है। वह दावा करता है कि वह तुर्की के रहस्यमयी अंडरवर्ल्ड डॉन कैसर सोजे का प्रतिनिधि है। कैसर सोजे जुर्म की दुनिया की एक ऐसी पहेली था, जिसने अपनी फैमिली को बंधक बनाए जाने पर खुद ही मार डाला था ताकि दुश्मन उसे झुका न सकें। इसके बाद उसने सारे दुश्मनों को खत्म किया और साये में छिप गया।",
+      "narration": "शुरुआत में मैल्कम को लगता है कि कोल सिज़ोफ्रेनिया की बीमारी से जूझ रहा है। वह इस केस को पूरी तरह छोड़ने का मन बना लेता है। लेकिन फिर वह विंसेंट के पुराने सेशन की एक ऑडियो टेप सुनता है। जब विंसेंट कमरे में अकेला था, तब टेप में स्पैनिश भाषा में मदद मांगते हुए किसी अंजान शख्स की आवाज़ सुनाई देती है। मैल्कम समझ जाता है कि कोल बिल्कुल सच बोल रहा है।",
       "stock_queries": [
-        "sharp dressed lawyer",
-        "vintage legal briefcase",
-        "burning house night",
-        "shadowy crime boss",
-        "smoke filled room",
-        "turkish architecture shadow"
+        "vintage tape recorder",
+        "reels turning tape",
+        "headphones on desk",
+        "dusty archive room",
+        "dark study library"
       ],
       "image_prompts": [
-        "A well dressed lawyer in an immaculate suit holding a leather briefcase, standing in a dim high-rise office, head cropped",
-        "A burning rustic mansion in the dead of night, silhouette of a lone gunman walking away from the flames",
-        "A vintage revolver resting on top of a legal document sealed with red wax on an antique wooden desk",
-        "Silhouette of a fearsome crime boss sitting in a high-back leather chair shrouded in thick cigar smoke, back to camera",
-        "Dramatic cinematic recreation of a shadowy gun battle in an old European alley, muzzle flashes illuminating smoke"
+        "vintage reel to reel tape recorder spinning slowly on an old wooden desk under a single lamp",
+        "close-up of classic analog headphones resting beside an open medical case folder",
+        "dusty dimly lit archive room filled with floor to ceiling shelves of cassette tapes",
+        "man seen from behind wearing headphones in a dark room surrounded by shadows and books",
+        "dramatic spotlight shining down on an old magnetic tape cassette with handwritten label"
       ]
     },
     {
-      "narration": "कोबायाशी उन्हें बताता है कि वे सभी अनजाने में कभी न कभी सोजे का माल चुरा चुके हैं। अपनी जान बख्शवाने के लिए उन्हें सैन पेड्रो बंदरगाह पर मौजूद एक जहाज को तबाह करना होगा। उस जहाज पर अर्जेंटीना के तस्कर हंगेरियन गैंग को कोकीन बेचने वाले थे। फेंस्टर भागने की कोशिश में मारा जाता है। बाकी चार लोग कोबायाशी को डराने में नाकाम रहते हैं और मजबूरन मिशन के लिए तैयार हो जाते हैं।",
+      "narration": "मैल्कम अब कोल की मदद करने का फैसला बदल देता है। वह कोल को समझाता है कि डरने के बजाय उसे इन आत्माओं की बात सुननी चाहिए। शायद ये भटकती आत्माएं किसी खास मकसद से मदद मांगने आती हैं। कोल अपने डर का सामना करने की हिम्मत जुटाता है। वह पहली बार इन अनजान सायों से संपर्क करने का फैसला करता है।",
       "stock_queries": [
-        "blackmail folder files",
-        "cargo ship docks",
-        "dead body on beach",
-        "skyscraper office night",
-        "men planning robbery",
-        "weapon crate open"
+        "candlelight dark room",
+        "shadowy silhouette wall",
+        "old brick alleyway",
+        "dim street lamp",
+        "mysterious ghostly haze"
       ],
       "image_prompts": [
-        "Manila folders containing surveillance photographs of five men spread across a glass office table, dramatic lighting",
-        "A solitary body covered with sand lying on a desolate beach at sunrise, wide cinematic shot",
-        "Four silhouettes of armed men standing in front of large glass windows overlooking a dark city skyline",
-        "Close up of assault rifles and ammunition magazines being loaded inside a dark industrial garage",
-        "A dark cargo port seen through rainy chain link fencing, towering crane silhouettes against a midnight sky"
+        "red tent built with blankets inside a dark bedroom illuminated by faint flashlight glow",
+        "two silhouettes from behind sitting opposite each other in a dimly lit library study",
+        "atmospheric shot of an old cold corridor where breath mist visibly hangs in the chilly air",
+        "mysterious ethereal shadow cast against an ancient peeling wallpaper wall",
+        "small hands holding a glowing pocket flashlight aiming into the darkness under a bed"
       ]
     },
     {
-      "narration": "पूछताछ में कूजन को पता चलता है कि उस जहाज पर कोई कोकीन नहीं थी और सोजे खुद वहां मौजूद था। वहीं अस्पताल में भर्ती कोवाश बताता है कि उसने सोजे को देखा है। पुलिस का आर्टिस्ट उसका स्केच बनाना शुरू कर देता है। वरबल अपनी कहानी में बताता है कि कैसे वे चारों भारी हथियारों से लैस होकर रात में जहाज पर धावा बोलते हैं।",
+      "narration": "एक रात कोल को कायरा नाम की एक छोटी लड़की का साया दिखाई देता है जो उल्टियां कर रही होती है। कायरा की हाल ही में एक लंबी बीमारी के बाद मौत हुई थी। कोल मैल्कम के साथ कायरा के घर उसके अंतिम संस्कार के शोक समारोह में पहुंचता है। कायरा की रूह कोल को अपने कमरे की एक छिपी हुई वीडियो टेप तक ले जाती है।",
       "stock_queries": [
-        "police sketch artist",
-        "night time raid",
-        "silhouetted tactical gear",
-        "hospital patient monitor",
-        "dock warehouse night",
-        "pencil drawing paper"
+        "victorian doll house",
+        "mourning clothes funeral",
+        "dark staircase mansion",
+        "creepy child bedroom",
+        "vhs tape vintage"
       ],
       "image_prompts": [
-        "Close up of an artist pencil drawing a mysterious facial composite on textured police sketch paper, dim overhead light",
-        "A burn victim bandaged in a dark hospital bed with medical monitors casting eerie green light across the room",
-        "Silhouettes of four armed men creeping through shipping containers at a harbor dock at night, tactical stealth atmosphere",
-        "A tactical assault rifle with suppressor held by gloved hands, silhouetted against cold ocean fog",
-        "A detective leaning over an interrogation table intensely, coffee cup in hand, moody film noir shadows"
+        "vintage Victorian dollhouse standing in the dark corner of an opulent empty bedroom",
+        "funeral reception gathering seen from behind, guests dressed in formal black attire in a grand parlor",
+        "small hand reaching inside the miniature compartment of an antique wooden toy box",
+        "an unmarked black VHS tape resting on a floral bedspread in a softly lit bedroom",
+        "narrow staircase in an old luxurious mansion draped in heavy dark velvet curtains"
       ]
     },
     {
-      "narration": "जहाज पर भयंकर गोलीबारी होती है और वे कई गैंगस्टर्स को मार गिराते हैं। लेकिन जहाज में कहीं भी कोकीन नहीं मिलती। तभी एक रहस्यमयी साया अंधेरे से निकलता है और हॉकनी, मैकमैनस और कीटन को कत्ल कर देता है। वह केबिन में बंद एक कैदी को भी मारता है और जहाज में आग लगा देता है। वरबल घाट पर छिपकर यह सब कुछ देखता रहता है।",
+      "narration": "कोल वह वीडियो टेप कायरा के पिता को सौंप देता है। जब पिता उस टेप को देखते हैं, तो उनके पैरों तले ज़मीन खिसक जाती है। वीडियो में साफ दिखता है कि कायरा की मां ही चुपके से उसके खाने में ज़हर मिला रही थी। इस सच के सामने आने से कायरा की छोटी बहन की जान बच जाती है। कायरा की आत्मा को हमेशा के लिए शांति मिल जाती है।",
       "stock_queries": [
-        "gunfire inside ship",
-        "cargo ship corridor",
-        "burning ship deck",
-        "body on floor",
-        "shadowy executioner night",
-        "fiery explosion water"
+        "vintage television screen",
+        "vhs player static",
+        "poison bottle medicine",
+        "grieving father silhouette",
+        "sunlight through window"
       ],
       "image_prompts": [
-        "A dark narrow steel corridor inside a cargo vessel, bullet holes smoking and emergency red lights flashing",
-        "A shadowy figure in a long dark coat pointing a gun at a wounded man on the ship deck, low angle silhouette",
-        "Inside a ship cabin, a locked prisoner tied to a chair facing a shadowy killer holding a smoking pistol",
-        "Massive orange explosion tearing through a metal cargo ship docked in dark ocean water, cinematic wide shot",
-        "Silhouette of a terrified man hiding behind wooden crates on a pier, watching fire reflect in the dark water"
+        "retro CRT television glowing in a dark room showing grainy home video footage",
+        "close-up of an ornate glass medicine dropper bottle resting on a silver breakfast tray",
+        "silhouette of an adult man viewed from behind looking down at a small television in shock",
+        "hand gripping a videocassette firmly amidst a crowd of somber mourning figures",
+        "gentle morning light finally breaking through a tall window onto an empty children room"
       ]
     },
     {
-      "narration": "कूजन को जांच में पता चलता है कि जहाज पर असली सौदा कोकीन नहीं, बल्कि वह कैदी था। वह कैदी एक तस्कर था जो सोजे की पहचान जानता था और सरकारी गवाह बनने वाला था। अर्जेंटीना वाले उसे सोजे के दुश्मनों को बेच रहे थे। उस कैदी की वकील कीटन की गर्लफ्रेंड ईडी फिनेरन थी, जिसका हाल ही में कत्ल कर दिया गया था।",
+      "narration": "इस घटना के बाद कोल के अंदर एक नया आत्मविश्वास जाग उठता है। स्कूल के एक नाटक में उसे मुख्य भूमिका मिलती है, जिसकी तैयारी एक भूतिया डायरेक्टर करवाता है। मैल्कम गर्व से कोल का यह नाटक देखता है। जाने से पहले कोल मैल्कम को सलाह देता है कि वह सोते समय अपनी पत्नी एना से बात करे, ताकि उसकी आवाज़ एना के दिल तक पहुंचे।",
       "stock_queries": [
-        "courtroom evidence files",
-        "witness protection file",
-        "detective holding evidence",
-        "murder crime scene",
-        "vintage typewriter desk",
-        "classified legal documents"
+        "theater stage spotlight",
+        "empty auditorium seats",
+        "school auditorium curtain",
+        "shadowy stage wings",
+        "red theater velvet"
       ],
       "image_prompts": [
-        "A classified criminal file marked with confidential red stamps, containing mugshots and prisoner identification papers",
-        "Detective hands holding a bloody photograph of a crime scene victim near a typewriter on a wooden desk",
-        "A dark abandoned warehouse office with yellow police crime scene tape across an overturned wooden chair",
-        "A ship manifest document pinned on a corkboard, highlighted lines indicating human cargo, moody lighting",
-        "Silhouette of an investigator pacing in front of a window blinds casting horizontal shadows across the floor"
+        "bright theatrical spotlight illuminating an empty wooden stage with heavy red velvet curtains",
+        "view from back of an auditorium showing an audience watching a performer in historical costume",
+        "silhouette of an adult standing quietly in the dark wings of a theater watching the stage",
+        "vintage theater props and wooden swords stored behind stage in dramatic shadows",
+        "man standing at a quiet school courtyard gate as autumn leaves swirl around his trench coat"
       ]
     },
     {
-      "narration": "कूजन दावा करता है कि कीटन ही असल में कैसर सोजे था। कीटन ने अपनी मौत का झूठा ड्रामा रचने और उस गवाह को ठिकाने लगाने के लिए ही यह सारा जाल बुना था। वरबल टूट जाता है और मान लेता है कि कीटन ही मास्टरमाइंड था। वरबल अदालत में गवाही देने से मना कर देता है। तभी उसकी जमानत हो जाती है और उसे छोड़ दिया जाता है।",
+      "narration": "स्कूल के बाद कोल अपनी मां लिन को गाड़ी में अपना पूरा सच बताता है। शुरुआत में लिन उस पर बिल्कुल विश्वास नहीं करती। तब कोल अपनी मृत नानी के बारे में ऐसी बातें बताता है जो सिर्फ उसकी मां जानती थी। लिन समझ जाती है कि उसका बेटा सच बोल रहा है और वह भावुक होकर उसे गले लगा लेती है। कोल का डर अब खत्म हो चुका था।",
       "stock_queries": [
-        "police station release",
-        "bail bond paperwork",
-        "handcuffs being unlocked",
-        "detective accusing criminal",
-        "police lobby doors",
-        "empty interrogation chair"
+        "car stopped traffic",
+        "rain on windshield",
+        "car interior evening",
+        "vintage steering wheel",
+        "rearview mirror reflection"
       ],
       "image_prompts": [
-        "An aggressive detective slamming both hands on the metal interrogation table, leaning into the shadows",
-        "Close up of keys unlocking heavy metallic handcuffs from trembling disabled wrists, shallow depth of field",
-        "Official bail bond release paperwork stamped with approved in bold red ink on a cluttered police desk",
-        "An empty interrogation chair under a single hanging lightbulb, smoke lingering in the cool air",
-        "A silhouette of a limping man walking out through the heavy glass double doors of a police station lobby"
+        "rain streaks on a car windshield with out of focus red taillights stuck in heavy traffic",
+        "interior of a vintage sedan at dusk showing two silhouettes from behind in emotional conversation",
+        "close-up of two pairs of hands clasping together over the center console of a car",
+        "antique locket hanging from a car rearview mirror softly glowing in the golden sunset light",
+        "emotional silhouette of a mother embracing her child inside an automobile parked on a city street"
       ]
     },
     {
-      "narration": "वरबल के जाने के बाद कूजन की नजर दफ्तर की दीवारों और मेज पर पड़ती है। सार्जेंट राबिन के उस बिखरे हुए कमरे में रखी चीजों पर लिखे नाम वरबल की कहानी से मेल खा रहे थे। रेडफुट और कोबायाशी जैसे नाम वरबल ने वहीं रखी फाइलों और कपों से चुराकर गढ़े थे। पूरी कहानी मौके पर ही बनाई गई एक मनगढ़ंत दास्तान थी।",
+      "narration": "मैल्कम अपने घर लौटता है और देखता है कि सोफे पर उनकी शादी का वीडियो चल रहा है। एना गहरी नींद में सो रही होती है और बड़बड़ाते हुए पूछती है कि मैल्कम ने उसे क्यों छोड़ दिया। अचानक एना के हाथ से एक शादी की अंगूठी नीचे गिरती है। मैल्कम अपने हाथ को देखता है तो उसकी उंगली में अंगूठी गायब होती है।",
       "stock_queries": [
-        "cluttered police desk",
-        "coffee mug brand name",
-        "corkboard office clues",
-        "detective realization shock",
-        "shattered coffee cup",
-        "bulletin board paperwork"
+        "gold wedding ring",
+        "sleeping woman sofa",
+        "flickering television dark",
+        "ring rolling floor",
+        "shadowy living room"
       ],
       "image_prompts": [
-        "A ceramic coffee mug sitting on a messy desk, camera focusing on the company manufacturer logo printed underneath",
-        "Close up of various random post-it notes, receipts, and files on an office bulletin board with highlighted random words",
-        "A porcelain coffee cup shattering on the tiled floor in slow motion, hot black coffee splashing everywhere",
-        "Over the shoulder shot of a detective staring in utter realization at a bulletin board covered with everyday office items",
-        "A cluttered police sergeant desk covered in vintage folders, cold coffee mugs, and loose scribbled notes"
+        "gold wedding band rolling across dark polished wooden floorboards in extreme macro focus",
+        "dimly lit living room with a glowing TV screen illuminating a sleeping figure wrapped in a blanket",
+        "a man looking down at his own empty left hand with no ring on the finger, dramatic lighting",
+        "shadowy silhouette of a man standing frozen over a sleeping figure on an antique sofa",
+        "cold blue light from a television monitor casting dramatic noir shadows across an empty room"
       ]
     },
     {
-      "narration": "बाहर आते ही वरबल का लंगड़ाना बंद हो जाता है और उसका मुड़ा हुआ हाथ एकदम सीधा हो जाता है। तभी थाने के फैक्स पर सोजे का वह स्केच आता है, जो हूबहू वरबल का चेहरा था। वरबल ही असल में कैसर सोजे था। कूजन बाहर दौड़ता है, लेकिन तब तक सोजे कोबायाशी की कार में बैठकर गायब हो चुका होता है। इस जबरदस्त सस्पेंस पर अपनी राय कमेंट में जरूर बताएं और डिटेक्टिव सिनेमा को सब्सक्राइब करें।",
+      "narration": "तभी मैल्कम को कोल की बात याद आती है कि मरे हुए लोग नहीं जानते कि वे मर चुके हैं। वह अपने पेट पर छूता है और उसे विंसेंट की गोली का गहरा घाव नज़र आता है। मैल्कम समझ जाता है कि वह उसी रात मारा जा चुका था और पूरे समय सिर्फ एक भटकती आत्मा था। वह एना को अलविदा कहता है, और रोशनी की चमक के साथ उसकी आत्मा विदा हो जाती है। इस दिल दहला देने वाले ट्विस्ट पर आपकी क्या राय है, कमेंट्स में बताइए और डिटेक्टिव सिनेमा को सब्सक्राइब करना न भूलें।",
       "stock_queries": [
-        "limping man walking normal",
-        "fax machine printing",
-        "luxury black sedan",
-        "man lighting cigarette",
-        "running down street",
-        "car driving into distance"
+        "bright white light",
+        "fading ghost silhouette",
+        "vintage doorway glow",
+        "ethereal light beam",
+        "dark empty chair"
       ],
       "image_prompts": [
-        "Close up of a man's shoes on a sidewalk, transitioning from an uneven limp into a confident, perfectly straight stride",
-        "A crippled deformed hand slowly flexing and straightening its fingers into full strength, golden hour sunlight",
-        "A police fax machine rolling out a finished composite sketch portrait, paper curling into the tray",
-        "A man in a trench coat lighting a gold lighter and exhaling smoke, seen from behind, stepping into a black sedan",
-        "A detective running frantically out into a busy sunny street, watching a sleek black car vanish into traffic"
+        "silhouette of a man standing in an arched doorway as blinding ethereal white light floods around him",
+        "close-up of a hand clutching a stained shirt near the stomach area, dramatic noir contrast",
+        "empty antique wooden armchair in a quiet room completely bathed in radiant warm light",
+        "fading translucent human silhouette dissolving peacefully into particles of brilliant light",
+        "peaceful peaceful bedroom scene where sunlight replaces darkness, cinematic closure shot"
       ]
     }
   ],
-  "movie": "The Usual Suspects",
+  "movie": "The Sixth Sense",
   "kind": "long"
 }
