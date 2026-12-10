@@ -45,7 +45,7 @@ REQUIRE_OK = True          # True = you approve the script; False = full auto
 AUTO_PICK_MOVIES = True    # True = Gemini picks the movie itself
 
 # ---------- Gemini ----------
-GEMINI_MODEL = "gemini-2.5-flash"   # if a model-name error comes, change it here
+GEMINI_MODEL = "gemini-3.8-flash"   # if a model-name error comes, change it here
 
 # ---------- Secrets (come from GitHub Secrets) ----------
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
