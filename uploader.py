@@ -106,7 +106,7 @@ def upload_video(video_path, script, kind="long", thumbnail_path=None):
             "defaultAudioLanguage": "hi",
         },
         "status": {
-            "privacyStatus": "public",
+            "privacyStatus": "private",
             "selfDeclaredMadeForKids": False,
             "embeddable": True,
             "containsSyntheticMedia": bool(getattr(config, "AI_DISCLOSURE", True)),
