@@ -1,5 +1,6 @@
 import hashlib
 import math
+import os
 import random
 import time
 import urllib.parse
@@ -113,30 +114,69 @@ def get_stock_photo(query, size, out_path):
 
 
 # ---------------------------------------------------------------- AI images
-def get_ai_image(prompt, size, out_path, seed=None, tries=4):
-    seed = seed or random.randint(1, 1_000_000)
+# The free Pollinations server allows only about 1 image per 15 seconds per IP and
+# answers 402 beyond that. So: keep the gap, obey Retry-After, and if the server
+# keeps refusing, switch to stock photos for the rest of the run (no hour-long waits).
+AI_MIN_GAP = 15
+_ai_state = {"last_call": 0.0, "fails": 0, "disabled": False, "made": 0}
+
+
+def _ai_request(prompt, size, seed):
     full = urllib.parse.quote(prompt + STYLE)
+    key = os.getenv("POLLINATIONS_API_KEY", "")
+    if key:  # optional: own key from enter.pollinations.ai (no waiting gap)
+        url = (
+            f"https://gen.pollinations.ai/image/{full}"
+            f"?model=flux&width={size[0]}&height={size[1]}&seed={seed}&nologo=true"
+        )
+        return url, {"Authorization": f"Bearer {key}"}, True
     url = (
         f"https://image.pollinations.ai/prompt/{full}"
         f"?width={size[0]}&height={size[1]}&nologo=true&seed={seed}"
     )
+    return url, {}, False
+
+
+def get_ai_image(prompt, size, out_path, seed=None, tries=2):
+    if _ai_state["disabled"]:
+        return None
+    if _ai_state["made"] >= getattr(config, "MAX_AI_IMAGES", 70):
+        return None
+    seed = seed or random.randint(1, 1_000_000)
+
     for attempt in range(tries):
+        url, headers, has_key = _ai_request(prompt, size, seed)
+        if not has_key:
+            wait = AI_MIN_GAP - (time.time() - _ai_state["last_call"])
+            if wait > 0:
+                time.sleep(wait)
+        _ai_state["last_call"] = time.time()
         try:
-            r = requests.get(url, timeout=120)
+            r = requests.get(url, headers=headers, timeout=120)
             ctype = r.headers.get("content-type", "")
             if r.status_code == 200 and ctype.startswith("image"):
                 out_path.write_bytes(r.content)
                 Image.open(out_path).verify()
+                _ai_state["made"] += 1
+                _ai_state["fails"] = 0
                 return out_path
-            print(f"Image attempt {attempt + 1}: status {r.status_code}")
+            print(f"AI image attempt {attempt + 1}: status {r.status_code}")
+            if r.status_code in (402, 429, 503):
+                try:
+                    delay = float(r.headers.get("Retry-After", 20))
+                except ValueError:
+                    delay = 20
+                if delay > 45:
+                    break  # long wait asked: do not block the whole run
+                time.sleep(delay + 1)
         except Exception as e:
-            print(f"Image attempt {attempt + 1} failed: {e}")
-        time.sleep(6 * (attempt + 1))
+            print(f"AI image attempt {attempt + 1} failed: {e}")
         seed = random.randint(1, 1_000_000)
-        url = (
-            f"https://image.pollinations.ai/prompt/{full}"
-            f"?width={size[0]}&height={size[1]}&nologo=true&seed={seed}"
-        )
+
+    _ai_state["fails"] += 1
+    if _ai_state["fails"] >= 4:
+        _ai_state["disabled"] = True
+        print("AI image server keeps refusing: using stock photos for the rest of this run")
     return None
 
 
@@ -174,6 +214,12 @@ def make_thumbnail_background(script, out_path=None):
             print(f"Thumbnail candidate {i + 1} score: {score:.1f}")
             if score > best_score:
                 best, best_score = cand, score
+    if best is None:
+        cand = config.ASSETS_DIR / "thumbnail_photo.jpg"
+        for q in ("dark mystery night", "dark city night", "foggy forest night"):
+            if get_stock_photo(q, (1280, 720), cand):
+                best = cand
+                break
     if best is None:
         return make_placeholder((1280, 720), out_path)
     Image.open(best).convert("RGB").save(out_path, quality=92)
@@ -260,7 +306,6 @@ def build_visuals(script, voice_data, kind="long"):
                         q = stock_queries[k % len(stock_queries)]
                         if get_stock_photo(q, size, img_path):
                             path, media_type = img_path, "image"
-                    time.sleep(1.5)  # be gentle with the free image server
 
                 if path is None and last_good:
                     # never show a blank screen: reuse the last good visual
