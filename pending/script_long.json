@@ -1,0 +1,782 @@
+{
+  "title": "Shutter Island Ending Explained | क्या टेडी पागल था या कोई साजिश?",
+  "description": "Watch the complete story and shocking twist of the psychological thriller Shutter Island explained in Hindi. Discover the hidden truth of Ashecliffe Hospital and the fate of Edward Daniels. Watch till the end for the final chilling dilemma.\n\n#ShutterIsland #MovieExplained #DetectiveCinema #PsychologicalThriller #SuspenseThriller",
+  "tags": [
+    "shutter island explained in hindi",
+    "shutter island movie",
+    "shutter island ending explained",
+    "detective cinema",
+    "shutter island twist",
+    "hollywood thriller explained",
+    "suspense thriller movies",
+    "psychological thriller hindi",
+    "shutter island plot summary",
+    "andrew laeddis shutter island"
+  ],
+  "thumbnail_prompt": "moody dark rocky island lighthouse at night under heavy storm, silhouette of a detective in trench coat on the right, copy space on the left",
+  "thumbnail_hook": "TRAPPED IN HIS MIND?",
+  "music_mood": "suspense",
+  "characters": [
+    {
+      "name": "Teddy",
+      "look": "man in his 30s, athletic build, brown fedora, beige trench coat"
+    },
+    {
+      "name": "Chuck",
+      "look": "man in his 30s, stocky build, dark overcoat, soft fedora"
+    },
+    {
+      "name": "Dr Cawley",
+      "look": "man in his 50s, elegant tweed suit, slicked grey hair, round glasses"
+    },
+    {
+      "name": "Dr Naehring",
+      "look": "older man in his 60s, sharp black three-piece suit, rigid posture"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "क्या कोई इंसान समंदर के बीच बनी अभेद्य जेल से गायब हो सकता है? आज हम बात करेंगे मूवी शटर आइलैंड की।",
+          "stock_queries": [
+            "ferry boat water",
+            "island prison ocean"
+          ],
+          "image_prompts": [
+            "dark ferry moving through thick fog towards a menacing rocky island, cold ocean waves, cinematic noir lighting",
+            "silhouette of an old fortress hospital on a cliff surrounded by stormy dark ocean waters"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "इस रहस्यमयी द्वीप पर जो दिखता है वह सच नहीं और सच कोई देखना नहीं चाहता।",
+          "stock_queries": [
+            "foggy gate entrance",
+            "dark barred window"
+          ],
+          "image_prompts": [
+            "massive rusty iron gate shrouded in dense mist, dramatic dim backlight casting long shadows",
+            "silhouette of a person standing behind barred window in a grim concrete mental hospital"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "साल उन्नीस सौ चौवन में यूएस मार्शल टेडी डेनियल्स अपने नए पार्टनर चक के साथ शटर आइलैंड पहुंचता है।",
+          "stock_queries": [
+            "detective walking dock",
+            "ferry arriving harbor"
+          ],
+          "image_prompts": [
+            "two detectives in trench coats standing on a wet wooden dock, back view, gloomy overcast sky",
+            "foggy harbor with an old passenger ferry docked, two men walking away into cold mist"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        },
+        {
+          "text": "वे यहां एशक्लिफ अस्पताल से रेचल सोलांडो नाम की खतरनाक मरीज के रहस्यमयी लापता होने की जांच करने आए हैं।",
+          "stock_queries": [
+            "empty mental hospital",
+            "hospital file folder"
+          ],
+          "image_prompts": [
+            "empty patient room in an old asylum, bare mattress on floor, harsh shadow from barred window",
+            "hands opening a confidential criminal file on an old wooden desk under a green lamp"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "क्या कोई इंसान समंदर के बीच बनी अभेद्य जेल से गायब हो सकता है? आज हम बात करेंगे मूवी शटर आइलैंड की। इस रहस्यमयी द्वीप पर जो दिखता है वह सच नहीं और सच कोई देखना नहीं चाहता। साल उन्नीस सौ चौवन में यूएस मार्शल टेडी डेनियल्स अपने नए पार्टनर चक के साथ शटर आइलैंड पहुंचता है। वे यहां एशक्लिफ अस्पताल से रेचल सोलांडो नाम की खतरनाक मरीज के रहस्यमयी लापता होने की जांच करने आए हैं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "रेचल ने अपने ही तीन मासूम बच्चों को पानी में डुबोकर मार दिया था।",
+          "stock_queries": [
+            "lake water ripples",
+            "abandoned wooden dock"
+          ],
+          "image_prompts": [
+            "calm dark lake surface with subtle ripples, cold moonlight reflecting on water at dusk",
+            "abandoned wooden dock beside a misty lake, eerie dark forest background, cinematic noir mood"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "अस्पताल के मुख्य डॉक्टर कॉली और डॉक्टर नेहरिंग दोनों ही इन अफसरों के साथ बिल्कुल असहयोग दिखाते हैं।",
+          "stock_queries": [
+            "doctor office desk",
+            "serious meeting dark"
+          ],
+          "image_prompts": [
+            "two doctors sitting behind a grand mahogany desk in a dim antique library room, back view",
+            "silhouette of two men in formal vintage suits sitting rigidly across an ornate office room"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck",
+            "Dr Cawley",
+            "Dr Naehring"
+          ]
+        },
+        {
+          "text": "टेडी को पता चलता है कि रेचल का इलाज कर रहा डॉक्टर शीहान अचानक छुट्टी पर चला गया है।",
+          "stock_queries": [
+            "empty office chair",
+            "clock ticking wall"
+          ],
+          "image_prompts": [
+            "empty vintage office chair illuminated by a dim desk lamp in a dark room, shadows",
+            "hands holding a travel ticket next to an old telephone on a wooden desk"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "इस दौरान टेडी को भयानक सिरदर्द और दूसरे विश्व युद्ध के दौरान दचाऊ कैंप के खौफनाक फ्लैशबैक आते हैं।",
+          "stock_queries": [
+            "man holding head",
+            "vintage war barbed wire"
+          ],
+          "image_prompts": [
+            "silhouette of a man sitting alone holding his head in agony under a single dim bulb",
+            "rusty barbed wire fence in heavy snow at night, dramatic cinematic cold lighting"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        }
+      ],
+      "narration": "रेचल ने अपने ही तीन मासूम बच्चों को पानी में डुबोकर मार दिया था। अस्पताल के मुख्य डॉक्टर कॉली और डॉक्टर नेहरिंग दोनों ही इन अफसरों के साथ बिल्कुल असहयोग दिखाते हैं। टेडी को पता चलता है कि रेचल का इलाज कर रहा डॉक्टर शीहान अचानक छुट्टी पर चला गया है। इस दौरान टेडी को भयानक सिरदर्द और दूसरे विश्व युद्ध के दौरान दचाऊ कैंप के खौफनाक फ्लैशबैक आते हैं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "सपनों में टेडी अपनी मरी हुई पत्नी डोलोरेस को देखता है जिसकी मौत आग लगने से हुई थी।",
+          "stock_queries": [
+            "fire embers dark",
+            "room burning smoke"
+          ],
+          "image_prompts": [
+            "woman in silhouette standing amidst swirling glowing embers in a dark burning room",
+            "dimly lit vintage apartment bedroom filled with thick smoke and fiery glow"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "टेडी चक को बताता है कि वह आग एंड्रयू लैडिस नाम के सनकी आदमी ने लगाई थी।",
+          "stock_queries": [
+            "man lighting match",
+            "burnt wall wood"
+          ],
+          "image_prompts": [
+            "close-up of hands striking a wooden match in the dark, bright flame casting long shadows",
+            "charred wooden wall with deep black burns inside an abandoned ruined building"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        },
+        {
+          "text": "टेडी का असली मकसद उस लैडिस को ढूंढना है जो शायद इसी अस्पताल में छुपा हुआ है।",
+          "stock_queries": [
+            "two men whispering",
+            "dark hospital hallway"
+          ],
+          "image_prompts": [
+            "two detectives standing close under a stone archway in pouring rain, talking discreetly",
+            "long creepy asylum hallway with arched stone walls, dim flickering wall sconces"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        },
+        {
+          "text": "तभी गायब हुई रेचल अचानक सामने आ जाती है और टेडी को अपना मरा हुआ पति समझ बैठती है।",
+          "stock_queries": [
+            "female patient room",
+            "confused woman hospital"
+          ],
+          "image_prompts": [
+            "silhouette of a woman in hospital gown sitting in a bare room, dim moody lighting",
+            "detective standing at a doorway looking into a dark room where a woman sits quietly"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        }
+      ],
+      "narration": "सपनों में टेडी अपनी मरी हुई पत्नी डोलोरेस को देखता है जिसकी मौत आग लगने से हुई थी। टेडी चक को बताता है कि वह आग एंड्रयू लैडिस नाम के सनकी आदमी ने लगाई थी। टेडी का असली मकसद उस लैडिस को ढूंढना है जो शायद इसी अस्पताल में छुपा हुआ है। तभी गायब हुई रेचल अचानक सामने आ जाती है और टेडी को अपना मरा हुआ पति समझ बैठती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "लैडिस की तलाश में टेडी अस्पताल के सबसे खतरनाक और प्रतिबंधित वॉर्ड सी में घुस जाता है।",
+          "stock_queries": [
+            "creepy brick corridor",
+            "rusty cell door"
+          ],
+          "image_prompts": [
+            "man in a trench coat sneaking down a dark damp brick corridor, back view",
+            "heavy iron prison gate standing slightly ajar in a grim subterranean stone hallway"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        },
+        {
+          "text": "वहां उसकी मुलाकात जॉर्ज नॉइस नाम के मरीज से होती है जो टेडी को पहले से जानता दिखता है।",
+          "stock_queries": [
+            "prisoner behind bars",
+            "dark basement cell"
+          ],
+          "image_prompts": [
+            "dark prison cell with a bruised man sitting in shadows, view through heavy iron bars",
+            "detective standing in front of a shadowy cell speaking to an unseen inmate"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        },
+        {
+          "text": "जॉर्ज चेतावनी देता है कि यहां के डॉक्टर मरीजों के दिमाग पर भयानक प्रयोग करते हैं।",
+          "stock_queries": [
+            "old surgical table",
+            "vintage medical lamp"
+          ],
+          "image_prompts": [
+            "creepy antique surgical table illuminated by a cold overhead circular medical light",
+            "vintage medical instruments laid out on a steel tray in a grim dark chamber"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "वह कहता है कि लाइटहाउस में दिमाग की सर्जरी होती है और टेडी अपने पार्टनर चक पर भरोसा न करे।",
+          "stock_queries": [
+            "distant lighthouse night",
+            "rough ocean waves"
+          ],
+          "image_prompts": [
+            "distant stone lighthouse perched on black cliffs under a dark stormy sky, single beam",
+            "silhouette of two men standing on rocky cliff overlooking crashing ocean waves"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "लैडिस की तलाश में टेडी अस्पताल के सबसे खतरनाक और प्रतिबंधित वॉर्ड सी में घुस जाता है। वहां उसकी मुलाकात जॉर्ज नॉइस नाम के मरीज से होती है जो टेडी को पहले से जानता दिखता है। जॉर्ज चेतावनी देता है कि यहां के डॉक्टर मरीजों के दिमाग पर भयानक प्रयोग करते हैं। वह कहता है कि लाइटहाउस में दिमाग की सर्जरी होती है और टेडी अपने पार्टनर चक पर भरोसा न करे।"
+    },
+    {
+      "beats": [
+        {
+          "text": "टेडी और चक सच जानने के लिए लाइटहाउस की तरफ बढ़ते हैं लेकिन रास्ते में अलग हो जाते हैं।",
+          "stock_queries": [
+            "rocky cliff rain",
+            "walking along rocks"
+          ],
+          "image_prompts": [
+            "two men in dark coats walking along a narrow slippery cliff edge in heavy rain",
+            "steep rocky descent towards crashing ocean waves beneath a menacing stormy sky"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        },
+        {
+          "text": "टेडी को चट्टानों के नीचे चक का शरीर दिखता है और वह नीचे उतरता है पर चक गायब मिलता है।",
+          "stock_queries": [
+            "looking down cliff",
+            "crashing waves rocks"
+          ],
+          "image_prompts": [
+            "man in trench coat looking down from a high cliff edge at dark churning water",
+            "empty jagged sea rocks washed by aggressive foam and ocean waves at dusk"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        },
+        {
+          "text": "तलाश करते हुए टेडी को चट्टानों के बीच एक छिपी हुई गुफा में आग जलती दिखाई देती है।",
+          "stock_queries": [
+            "dark cave entrance",
+            "small campfire cave"
+          ],
+          "image_prompts": [
+            "narrow entrance of a dark sea cave glowing with a faint warm campfire light inside",
+            "detective peering cautiously into a shadowy cavern illuminated by flickering flames"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        },
+        {
+          "text": "गुफा के अंदर एक औरत मिलती है जो खुद को असली रेचल सोलांडो बताती है।",
+          "stock_queries": [
+            "woman sitting campfire",
+            "cave wall shadows"
+          ],
+          "image_prompts": [
+            "silhouette of a woman huddled beside a small fire inside a rough stone cave",
+            "flickering firelight casting large dramatic shadows on cold jagged rock walls"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        }
+      ],
+      "narration": "टेडी और चक सच जानने के लिए लाइटहाउस की तरफ बढ़ते हैं लेकिन रास्ते में अलग हो जाते हैं। टेडी को चट्टानों के नीचे चक का शरीर दिखता है और वह नीचे उतरता है पर चक गायब मिलता है। तलाश करते हुए टेडी को चट्टानों के बीच एक छिपी हुई गुफा में आग जलती दिखाई देती है। गुफा के अंदर एक औरत मिलती है जो खुद को असली रेचल सोलांडो बताती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "वह बताती है कि वह एक मनोचिकित्सक थी जिसने अस्पताल के गैरकानूनी माइंड कंट्रोल प्रयोगों को पकड़ लिया था।",
+          "stock_queries": [
+            "vintage medical chart",
+            "old chemistry bottles"
+          ],
+          "image_prompts": [
+            "old medical charts and handwritten research notes scattered on a dusty wooden desk",
+            "antique glass medicine vials with strange liquid arranged on a dimly lit shelf"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "उसे चुप कराने के लिए डॉक्टरों ने उसे जबरन इस अस्पताल की मरीज बना दिया।",
+          "stock_queries": [
+            "shadowy figure cave",
+            "asylum stone corridor"
+          ],
+          "image_prompts": [
+            "silhouette of a woman holding an old torch in a cavern, looking anxious",
+            "cold and oppressive stone corridor in a vintage asylum with heavy barred doors"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "वह टेडी को सावधान करती है कि डॉक्टर उसके पुराने सदमे का फायदा उठाकर उसे पागल साबित कर देंगे।",
+          "stock_queries": [
+            "pills hand palm",
+            "hypodermic syringe vintage"
+          ],
+          "image_prompts": [
+            "hands holding a handful of small vintage medicine tablets under dim dramatic light",
+            "vintage glass syringe resting on a cold steel metal tray in darkness"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "टेडी अस्पताल लौटता है लेकिन डॉक्टर कॉली दावा करते हैं कि टेडी इस द्वीप पर बिल्कुल अकेला आया था।",
+          "stock_queries": [
+            "tense office confrontation",
+            "rain against window"
+          ],
+          "image_prompts": [
+            "detective confronting a calm doctor in an elegant vintage office, rainy window background",
+            "heavy rain streaks running down a vintage window pane overlooking dark grounds"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Dr Cawley"
+          ]
+        }
+      ],
+      "narration": "वह बताती है कि वह एक मनोचिकित्सक थी जिसने अस्पताल के गैरकानूनी माइंड कंट्रोल प्रयोगों को पकड़ लिया था। उसे चुप कराने के लिए डॉक्टरों ने उसे जबरन इस अस्पताल की मरीज बना दिया। वह टेडी को सावधान करती है कि डॉक्टर उसके पुराने सदमे का फायदा उठाकर उसे पागल साबित कर देंगे। टेडी अस्पताल लौटता है लेकिन डॉक्टर कॉली दावा करते हैं कि टेडी इस द्वीप पर बिल्कुल अकेला आया था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "टेडी को यकीन हो जाता है कि चक को लाइटहाउस ले जाकर कैद कर दिया गया है।",
+          "stock_queries": [
+            "lighthouse night storm",
+            "dark stone staircase"
+          ],
+          "image_prompts": [
+            "tall stone lighthouse battered by rain and ocean spray under a dark stormy sky",
+            "spiral stone staircase ascending into darkness inside an old stone tower"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        },
+        {
+          "text": "रास्ते में डॉक्टर नेहरिंग उसे बेहोश करने की कोशिश करते हैं लेकिन टेडी उन्हें पछाड़ देता है।",
+          "stock_queries": [
+            "struggle dark room",
+            "dropped syringe floor"
+          ],
+          "image_prompts": [
+            "two figures struggling in the shadows of a dimly lit vintage hallway",
+            "vintage syringe lying broken on a wet stone floor, medicine leaking into cracks"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Dr Naehring"
+          ]
+        },
+        {
+          "text": "टेडी पानी में तैरकर लाइटहाउस में घुसता है पर वहां कोई प्रयोगशाला नहीं मिलती।",
+          "stock_queries": [
+            "empty lighthouse interior",
+            "bare stone room"
+          ],
+          "image_prompts": [
+            "detective entering an empty circular stone room inside a lighthouse, water dripping from coat",
+            "dusty circular room with bare stone walls and plain wooden floor, no medical equipment"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        },
+        {
+          "text": "शीर्ष कमरे में डॉक्टर कॉली अकेले एक मेज के पीछे शांति से उसका इंतजार कर रहे होते हैं।",
+          "stock_queries": [
+            "man sitting desk lamp",
+            "green banker lamp"
+          ],
+          "image_prompts": [
+            "man in suit sitting calmly behind an office desk lit by a single green lamp, back view",
+            "circular lighthouse room with large windows showing a dark storm outside, man seated quietly"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Dr Cawley"
+          ]
+        }
+      ],
+      "narration": "टेडी को यकीन हो जाता है कि चक को लाइटहाउस ले जाकर कैद कर दिया गया है। रास्ते में डॉक्टर नेहरिंग उसे बेहोश करने की कोशिश करते हैं लेकिन टेडी उन्हें पछाड़ देता है। टेडी पानी में तैरकर लाइटहाउस में घुसता है पर वहां कोई प्रयोगशाला नहीं मिलती। शीर्ष कमरे में डॉक्टर कॉली अकेले एक मेज के पीछे शांति से उसका इंतजार कर रहे होते हैं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "डॉक्टर कॉली बताते हैं कि रेचल सोलांडो नाम की कोई महिला असल में कभी थी ही नहीं।",
+          "stock_queries": [
+            "empty file folder",
+            "chalkboard writing notes"
+          ],
+          "image_prompts": [
+            "doctor pointing towards a large chalkboard covered with names and anagrams, back view",
+            "empty vintage patient file folder sitting under a harsh directional desk light"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "टेडी को कोई नशा नहीं दिया गया था बल्कि वह अपनी नियमित दवाइयों के बंद होने का असर झेल रहा है।",
+          "stock_queries": [
+            "medicine bottle pills",
+            "shaking hands glass"
+          ],
+          "image_prompts": [
+            "amber glass medicine bottle with vintage label standing beside scattered white pills",
+            "trembling hands resting on a wooden tabletop next to a glass of water"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "तभी कमरे में चक दाखिल होता है और अपना असली परिचय डॉक्टर शीहान के रूप में देता है।",
+          "stock_queries": [
+            "man entering doorway",
+            "doctor taking off hat"
+          ],
+          "image_prompts": [
+            "man in overcoat entering the lighthouse room, standing beside the seated doctor, silhouette",
+            "man removing his soft fedora in the dim light, revealing a doctor posture"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck",
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "यह देखकर टेडी का दिमाग पूरी तरह सुन्न हो जाता है और सच्चाई सामने आती है।",
+          "stock_queries": [
+            "man looking shocked",
+            "dramatic low angle lighting"
+          ],
+          "image_prompts": [
+            "silhouette of a detective standing frozen in the middle of a dim circular room",
+            "shadows stretching across the wooden floorboards as three men face each other"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck",
+            "Dr Cawley"
+          ]
+        }
+      ],
+      "narration": "डॉक्टर कॉली बताते हैं कि रेचल सोलांडो नाम की कोई महिला असल में कभी थी ही नहीं। टेडी को कोई नशा नहीं दिया गया था बल्कि वह अपनी नियमित दवाइयों के बंद होने का असर झेल रहा है। तभी कमरे में चक दाखिल होता है और अपना असली परिचय डॉक्टर शीहान के रूप में देता है। यह देखकर टेडी का दिमाग पूरी तरह सुन्न हो जाता है और सच्चाई सामने आती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "टेडी कोई मार्शल नहीं बल्कि वह खुद एंड्रयू लैडिस है जो दो साल से इसी अस्पताल का मरीज है।",
+          "stock_queries": [
+            "mental hospital file",
+            "old black white portrait"
+          ],
+          "image_prompts": [
+            "hands opening a patient file containing a vintage photograph of a soldier in uniform",
+            "chalkboard displaying names arranged into letter anagrams under a bright lamp"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "एंड्रयू ने अपनी मानसिक रूप से बीमार पत्नी डोलोरेस को गोली मार दी थी।",
+          "stock_queries": [
+            "revolver vintage table",
+            "lake house outside"
+          ],
+          "image_prompts": [
+            "vintage revolver resting on a dark wooden table in a dimly lit lakeside cabin",
+            "isolated wooden house by a dark quiet lake surrounded by tall pine trees"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "डोलोरेस ने उनके तीनों बच्चों को झील में डुबो दिया था क्योंकि एंड्रयू ने समय पर उसका इलाज नहीं कराया।",
+          "stock_queries": [
+            "three small swings",
+            "foggy lake shore"
+          ],
+          "image_prompts": [
+            "three empty children swings hanging still on a misty lakeshore at dawn",
+            "calm lake water reflecting pale grey sky, empty wooden rowboat near the shore"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "अपराधबोध और असहनीय गम से बचने के लिए उसने एडवर्ड डेनियल्स नाम का काल्पनिक जासूस गढ़ लिया था।",
+          "stock_queries": [
+            "man looking in mirror",
+            "cracked mirror reflection"
+          ],
+          "image_prompts": [
+            "silhouette of a man standing before a dusty full length mirror in darkness",
+            "cracked mirror reflecting fragmented shadows in a cold blue lit room"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        }
+      ],
+      "narration": "टेडी कोई मार्शल नहीं बल्कि वह खुद एंड्रयू लैडिस है जो दो साल से इसी अस्पताल का मरीज है। एंड्रयू ने अपनी मानसिक रूप से बीमार पत्नी डोलोरेस को गोली मार दी थी। डोलोरेस ने उनके तीनों बच्चों को झील में डुबो दिया था क्योंकि एंड्रयू ने समय पर उसका इलाज नहीं कराया। अपराधबोध और असहनीय गम से बचने के लिए उसने एडवर्ड डेनियल्स नाम का काल्पनिक जासूस गढ़ लिया था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "यह पूरी जासूसी जांच एक बड़ा नाटक थी ताकि एंड्रयू अपने भ्रम को जीकर हकीकत में लौट सके।",
+          "stock_queries": [
+            "doctors meeting room",
+            "hospital ward empty"
+          ],
+          "image_prompts": [
+            "group of doctors standing around a table looking at blueprints and files, moody noir",
+            "empty hospital courtyard viewed from a high window under heavy grey drizzle"
+          ],
+          "characters_in_scene": [
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "पूरे अस्पताल के स्टाफ ने डॉक्टर कॉली की योजना के तहत इस नाटक में उसका साथ दिया था।",
+          "stock_queries": [
+            "nurses doctors standing",
+            "vintage asylum office"
+          ],
+          "image_prompts": [
+            "hospital staff in vintage uniforms standing in a quiet formation in a dimly lit hall",
+            "doctor in suit explaining a plan to colleagues around a map table in dim light"
+          ],
+          "characters_in_scene": [
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "सच का यह असहनीय बोझ सह न पाने के कारण एंड्रयू वहीं फर्श पर बेहोश हो जाता है।",
+          "stock_queries": [
+            "man collapsing floor",
+            "empty wooden floor shadows"
+          ],
+          "image_prompts": [
+            "silhouette of a man falling to the wooden floor of the lighthouse chamber",
+            "detective trench coat sprawled on the floor boards under dramatic circular window light"
+          ],
+          "characters_in_scene": [
+            "Teddy"
+          ]
+        },
+        {
+          "text": "जब उसकी आंख खुलती है तो वह शांति से पूरी सच्चाई डॉक्टरों के सामने दोहरा देता है।",
+          "stock_queries": [
+            "patient bed waking",
+            "doctors watching patient"
+          ],
+          "image_prompts": [
+            "man lying on an old hospital cot slowly sitting up, dim bedside light casting long shadows",
+            "two doctors standing in doorway watching a patient quietly, back view"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck",
+            "Dr Cawley"
+          ]
+        }
+      ],
+      "narration": "यह पूरी जासूसी जांच एक बड़ा नाटक थी ताकि एंड्रयू अपने भ्रम को जीकर हकीकत में लौट सके। पूरे अस्पताल के स्टाफ ने डॉक्टर कॉली की योजना के तहत इस नाटक में उसका साथ दिया था। सच का यह असहनीय बोझ सह न पाने के कारण एंड्रयू वहीं फर्श पर बेहोश हो जाता है। जब उसकी आंख खुलती है तो वह शांति से पूरी सच्चाई डॉक्टरों के सामने दोहरा देता है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "डॉक्टर कॉली बताते हैं कि नौ महीने पहले भी वह ठीक हुआ था पर फिर से भ्रम में चला गया।",
+          "stock_queries": [
+            "two doctors talking",
+            "medical clipboard notes"
+          ],
+          "image_prompts": [
+            "two doctors in dark suits talking near an arched window, dramatic sidelight",
+            "hand writing notes on a medical clipboard with a vintage fountain pen"
+          ],
+          "characters_in_scene": [
+            "Chuck",
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "डॉक्टर चेतावनी देते हैं कि यह उसका आखिरी मौका है वरना उसकी हिंसक हरकतों की वजह से उसकी सर्जरी करनी पड़ेगी।",
+          "stock_queries": [
+            "lobotomy surgical tools",
+            "dark operating room"
+          ],
+          "image_prompts": [
+            "surgical tools laid out on a clean white cloth inside a cold, dark clinical room",
+            "shadow of an operating room lamp hanging over an empty vintage surgery chair"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "कुछ समय बाद एंड्रयू अस्पताल के बगीचे में डॉक्टर शीहान के साथ सीढ़ियों पर बैठता है।",
+          "stock_queries": [
+            "stone stairs hospital",
+            "two men sitting bench"
+          ],
+          "image_prompts": [
+            "two men sitting side by side on wide stone steps outside a massive brick institution",
+            "overcast outdoor lawn of an old asylum, two figures seated quietly in trench coats"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        },
+        {
+          "text": "वह अचानक शीहान को फिर से चक कहकर बुलाता है और कहता है कि हमें इस द्वीप से भागना होगा।",
+          "stock_queries": [
+            "man smoking cigarette",
+            "serious talk outside"
+          ],
+          "image_prompts": [
+            "silhouette of a man holding a lit cigarette, turning slightly toward his companion",
+            "two men sitting together outdoors under a pale grey sky, quiet tense atmosphere"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        }
+      ],
+      "narration": "डॉक्टर कॉली बताते हैं कि नौ महीने पहले भी वह ठीक हुआ था पर फिर से भ्रम में चला गया। डॉक्टर चेतावनी देते हैं कि यह उसका आखिरी मौका है वरना उसकी हिंसक हरकतों की वजह से उसकी सर्जरी करनी पड़ेगी। कुछ समय बाद एंड्रयू अस्पताल के बगीचे में डॉक्टर शीहान के साथ सीढ़ियों पर बैठता है। वह अचानक शीहान को फिर से चक कहकर बुलाता है और कहता है कि हमें इस द्वीप से भागना होगा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "शीहान निराश होकर दूर खड़े डॉक्टर कॉली की तरफ सिर हिलाकर इशारा कर देता है।",
+          "stock_queries": [
+            "man nodding head",
+            "distant doctor standing"
+          ],
+          "image_prompts": [
+            "man in trench coat slowly shaking his head, view from behind, gloomy mood",
+            "silhouette of doctors standing far away on an asylum lawn watching patiently"
+          ],
+          "characters_in_scene": [
+            "Chuck",
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "डॉक्टर समझ जाते हैं कि एंड्रयू दोबारा अपने भ्रम में लौट गया है और वे सर्जरी का आदेश देते हैं।",
+          "stock_queries": [
+            "orderlies walking grass",
+            "hospital staff approaching"
+          ],
+          "image_prompts": [
+            "orderlies in white uniforms slowly walking across a large open grass courtyard, back view",
+            "silhouette of hospital guards and doctors gathered beside a stone building"
+          ],
+          "characters_in_scene": [
+            "Dr Cawley"
+          ]
+        },
+        {
+          "text": "तभी एंड्रयू शीहान से पूछता है कि एक राक्षस की तरह जीने से क्या एक अच्छा इंसान बनकर मरना बेहतर नहीं?",
+          "stock_queries": [
+            "man standing looking forward",
+            "dramatic silhouette stairs"
+          ],
+          "image_prompts": [
+            "man in trench coat standing up slowly on stone steps, looking toward the horizon, back view",
+            "two men separated on stone stairs, one standing tall against dramatic overcast sky"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        },
+        {
+          "text": "शीहान हैरान होकर उसे टेडी पुकारता है पर एंड्रयू बिना पलटे वार्ड बॉयज के साथ शांति से चल पड़ता है।",
+          "stock_queries": [
+            "man walking away fog",
+            "orderlies escorting man"
+          ],
+          "image_prompts": [
+            "man in trench coat walking away into pale fog escorted by orderlies in white, back view",
+            "lone detective watching his companion walk away towards a grim stone building"
+          ],
+          "characters_in_scene": [
+            "Teddy",
+            "Chuck"
+          ]
+        },
+        {
+          "text": "क्या एंड्रयू सचमुच पागल था या उसने जानबूझकर सर्जरी चुनी? अपनी राय कमेंट करें और डिटेक्टिव सिनेमा को सब्सक्राइब करें।",
+          "stock_queries": [
+            "shutter island lighthouse distant",
+            "fog rolling cliffs"
+          ],
+          "image_prompts": [
+            "distant lighthouse surrounded by thick sea mist, dramatic waves crashing on black rocks",
+            "dark moody seascape at dusk, cold cinematic lighting, empty horizon over the ocean"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "शीहान निराश होकर दूर खड़े डॉक्टर कॉली की तरफ सिर हिलाकर इशारा कर देता है। डॉक्टर समझ जाते हैं कि एंड्रयू दोबारा अपने भ्रम में लौट गया है और वे सर्जरी का आदेश देते हैं। तभी एंड्रयू शीहान से पूछता है कि एक राक्षस की तरह जीने से क्या एक अच्छा इंसान बनकर मरना बेहतर नहीं? शीहान हैरान होकर उसे टेडी पुकारता है पर एंड्रयू बिना पलटे वार्ड बॉयज के साथ शांति से चल पड़ता है। क्या एंड्रयू सचमुच पागल था या उसने जानबूझकर सर्जरी चुनी? अपनी राय कमेंट करें और डिटेक्टिव सिनेमा को सब्सक्राइब करें।"
+    }
+  ],
+  "movie": "Shutter Island (film)",
+  "kind": "long"
+}
