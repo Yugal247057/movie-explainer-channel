@@ -225,15 +225,22 @@ def _pick_music(mood=""):
     return random.choice(matched or files)
 
 
-def _gain_curve(voice, total):
+def _decode_mono(path, fps):
+    cmd = [
+        imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(path),
+        "-f", "s16le", "-ac", "1", "-ar", str(fps), "-",
+    ]
+    out = subprocess.run(cmd, capture_output=True).stdout
+    return np.frombuffer(out, dtype=np.int16).astype(np.float32) / 32768.0
+
+
+def _gain_curve(voice_data, total):
     """Music gain over time: low while the voice speaks, higher in pauses."""
     low = getattr(config, "MUSIC_VOLUME_LOW", 0.07)
     high = getattr(config, "MUSIC_VOLUME_HIGH", 0.22)
     fps = 22050
-    chunks = list(voice.iter_chunks(fps=fps, quantize=False, nbytes=2, chunksize=fps * 10))
-    arr = np.vstack([np.atleast_2d(c.T).T if c.ndim == 1 else c for c in chunks])
-    if arr.ndim == 2:
-        arr = arr.mean(axis=1)
+    parts = [_decode_mono(vd["audio"], fps) for vd in voice_data]
+    arr = np.concatenate(parts) if parts else np.zeros(0, dtype=np.float32)
     win = int(fps * 0.05)
     n = len(arr) // win
     if n < 2:
@@ -260,7 +267,7 @@ def _build_audio(voice_data, total, mix_path, mood=""):
             music = music.subclip(start, start + total)
         else:
             music = music.fx(afx.audio_loop, duration=total)
-        times, gain = _gain_curve(voice, total)
+        times, gain = _gain_curve(voice_data, total)
 
         def duck(get_frame, t):
             g = np.interp(t, times, gain) * np.clip(np.asarray(t) / 2.0, 0.0, 1.0)
