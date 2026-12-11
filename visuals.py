@@ -1,13 +1,22 @@
+import hashlib
 import math
 import random
 import time
 import urllib.parse
+
 import requests
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageEnhance, ImageStat
+
 import config
 
-STYLE = ", cinematic, dark moody noir lighting, highly detailed, no text, no watermark"
+STYLE = (
+    ", cinematic still, dark moody noir lighting, shallow depth of field, "
+    "35mm film look, highly detailed, no text, no watermark"
+)
+FACE_HIDE = ", face hidden in shadow or turned away from the camera, no face close-up"
+
 _used_video_ids = set()
+_used_photo_ids = set()
 
 
 def _download(url, path):
@@ -26,6 +35,11 @@ def _pick_url(videos):
     return None
 
 
+def _seed_for(name):
+    return int(hashlib.md5(name.encode("utf-8")).hexdigest()[:6], 16) % 1_000_000 + 1
+
+
+# ------------------------------------------------------------ stock sources
 def get_stock_clip(query, need_seconds, out_path):
     if not config.PIXABAY_API_KEY:
         return None
@@ -41,7 +55,8 @@ def get_stock_clip(query, need_seconds, out_path):
             timeout=60,
         )
         r.raise_for_status()
-        hits = r.json().get("hits", [])
+        # top results are the most relevant ones: shuffle only among them
+        hits = r.json().get("hits", [])[:12]
         random.shuffle(hits)
         for hit in hits:
             if hit["id"] in _used_video_ids:
@@ -59,14 +74,53 @@ def get_stock_clip(query, need_seconds, out_path):
     return None
 
 
-def get_ai_image(prompt, size, out_path, seed=None):
+def get_stock_photo(query, size, out_path):
+    """Backup when the AI image server fails: a real photo, darkened to match."""
+    if not config.PIXABAY_API_KEY:
+        return None
+    try:
+        r = requests.get(
+            "https://pixabay.com/api/",
+            params={
+                "key": config.PIXABAY_API_KEY,
+                "q": query,
+                "image_type": "photo",
+                "orientation": "vertical" if size[1] > size[0] else "horizontal",
+                "per_page": 20,
+                "safesearch": "true",
+            },
+            timeout=60,
+        )
+        r.raise_for_status()
+        hits = r.json().get("hits", [])[:12]
+        random.shuffle(hits)
+        for hit in hits:
+            if hit["id"] in _used_photo_ids:
+                continue
+            url = hit.get("largeImageURL") or hit.get("webformatURL")
+            if not url:
+                continue
+            _download(url, out_path)
+            img = Image.open(out_path).convert("RGB")
+            img = ImageEnhance.Brightness(img).enhance(0.72)
+            img = ImageEnhance.Contrast(img).enhance(1.2)
+            img.save(out_path, quality=92)
+            _used_photo_ids.add(hit["id"])
+            return out_path
+    except Exception as e:
+        print(f"Stock photo failed for '{query}': {e}")
+    return None
+
+
+# ---------------------------------------------------------------- AI images
+def get_ai_image(prompt, size, out_path, seed=None, tries=4):
     seed = seed or random.randint(1, 1_000_000)
     full = urllib.parse.quote(prompt + STYLE)
     url = (
         f"https://image.pollinations.ai/prompt/{full}"
         f"?width={size[0]}&height={size[1]}&nologo=true&seed={seed}"
     )
-    for attempt in range(4):
+    for attempt in range(tries):
         try:
             r = requests.get(url, timeout=120)
             ctype = r.headers.get("content-type", "")
@@ -78,6 +132,11 @@ def get_ai_image(prompt, size, out_path, seed=None):
         except Exception as e:
             print(f"Image attempt {attempt + 1} failed: {e}")
         time.sleep(6 * (attempt + 1))
+        seed = random.randint(1, 1_000_000)
+        url = (
+            f"https://image.pollinations.ai/prompt/{full}"
+            f"?width={size[0]}&height={size[1]}&nologo=true&seed={seed}"
+        )
     return None
 
 
@@ -91,13 +150,49 @@ def make_placeholder(size, out_path):
     return out_path
 
 
+# ---------------------------------------------------------------- thumbnail
+def _score_image(path):
+    """Prefer images with strong contrast and a dark-but-not-black mood."""
+    img = Image.open(path).convert("L").resize((160, 90))
+    stat = ImageStat.Stat(img)
+    return stat.stddev[0] - abs(stat.mean[0] - 85) * 0.6
+
+
 def make_thumbnail_background(script, out_path=None):
     out_path = out_path or (config.ASSETS_DIR / "thumbnail_bg.jpg")
-    prompt = script.get("thumbnail_prompt", "dark cinematic detective mystery scene")
-    result = get_ai_image(prompt, (1280, 720), out_path)
-    if result is None:
-        result = make_placeholder((1280, 720), out_path)
-    return result
+    base = script.get("thumbnail_prompt", "dark cinematic detective mystery scene")
+    prompt = (
+        base
+        + ", movie poster style, one strong subject on the right third, "
+        "empty dark space on the left, dramatic rim light, high contrast"
+    )
+    best, best_score = None, -1e9
+    for i in range(3):
+        cand = config.ASSETS_DIR / f"thumbnail_cand_{i}.jpg"
+        if get_ai_image(prompt + FACE_HIDE, (1280, 720), cand, tries=3):
+            score = _score_image(cand)
+            print(f"Thumbnail candidate {i + 1} score: {score:.1f}")
+            if score > best_score:
+                best, best_score = cand, score
+    if best is None:
+        return make_placeholder((1280, 720), out_path)
+    Image.open(best).convert("RGB").save(out_path, quality=92)
+    return out_path
+
+
+# ------------------------------------------------------------- main builder
+def _beats_of(seg):
+    """New scripts have beats; old scripts get one beat for the whole segment."""
+    if seg.get("beats"):
+        return seg["beats"]
+    return [
+        {
+            "text": seg["narration"],
+            "stock_queries": seg.get("stock_queries") or ["dark corridor"],
+            "image_prompts": seg.get("image_prompts") or ["dark noir city alley"],
+            "characters_in_scene": [],
+        }
+    ]
 
 
 def build_visuals(script, voice_data, kind="long"):
@@ -105,52 +200,89 @@ def build_visuals(script, voice_data, kind="long"):
     folder = config.ASSETS_DIR / f"visuals_{kind}"
     folder.mkdir(parents=True, exist_ok=True)
 
+    looks = {
+        c["name"]: c["look"]
+        for c in script.get("characters", [])
+        if c.get("name") and c.get("look")
+    }
+
     scenes = []
     counter = 0
+    last_good = None  # (media_type, path) of the last real visual
 
     for seg, vd in zip(script["segments"], voice_data):
-        count = max(1, round(vd["duration"] / config.SCENE_SECONDS))
-        each = vd["duration"] / count
-        stock_queries = seg["stock_queries"]
-        image_prompts = seg["image_prompts"]
+        beats = _beats_of(seg)
+        weights = [max(1, len(b["text"])) for b in beats]
+        total_w = sum(weights)
+        t = vd["start"]
 
-        for k in range(count):
-            start = vd["start"] + k * each
-            ratio = config.STOCK_CLIP_RATIO
-            use_stock = math.floor((counter + 1) * ratio) > math.floor(counter * ratio)
+        for beat, w in zip(beats, weights):
+            beat_dur = vd["duration"] * w / total_w
+            count = max(1, round(beat_dur / config.SCENE_SECONDS))
+            each = beat_dur / count
+            stock_queries = beat["stock_queries"]
+            image_prompts = beat["image_prompts"]
+            names = [n for n in beat.get("characters_in_scene", []) if n in looks]
 
-            path = None
-            media_type = None
+            for k in range(count):
+                ratio = config.STOCK_CLIP_RATIO
+                use_stock = (
+                    math.floor((counter + 1) * ratio) > math.floor(counter * ratio)
+                )
+                if names:
+                    use_stock = False  # stock footage cannot show our character
 
-            if use_stock:
-                clip_path = folder / f"scene_{counter:03d}.mp4"
-                for q in (
-                    stock_queries[k % len(stock_queries)],
-                    stock_queries[(k + 1) % len(stock_queries)],
-                ):
-                    if get_stock_clip(q, each, clip_path):
-                        path, media_type = clip_path, "video"
-                        break
+                path = None
+                media_type = None
 
-            if path is None:
-                img_path = folder / f"scene_{counter:03d}.jpg"
-                prompt = image_prompts[k % len(image_prompts)]
-                if get_ai_image(prompt, size, img_path):
-                    path = img_path
-                else:
+                if use_stock:
+                    clip_path = folder / f"scene_{counter:03d}.mp4"
+                    queries = [
+                        stock_queries[k % len(stock_queries)],
+                        stock_queries[(k + 1) % len(stock_queries)],
+                    ]
+                    for q in dict.fromkeys(queries):
+                        if get_stock_clip(q, each, clip_path):
+                            path, media_type = clip_path, "video"
+                            break
+
+                if path is None:
+                    img_path = folder / f"scene_{counter:03d}.jpg"
+                    prompt = image_prompts[k % len(image_prompts)]
+                    seed = None
+                    if names:
+                        prompt += ", " + "; ".join(looks[n] for n in names) + FACE_HIDE
+                        seed = _seed_for(names[0])
+                    if get_ai_image(prompt, size, img_path, seed=seed):
+                        path, media_type = img_path, "image"
+                    else:
+                        # AI server busy: use a real photo about the same thing
+                        q = stock_queries[k % len(stock_queries)]
+                        if get_stock_photo(q, size, img_path):
+                            path, media_type = img_path, "image"
+                    time.sleep(1.5)  # be gentle with the free image server
+
+                if path is None and last_good:
+                    # never show a blank screen: reuse the last good visual
+                    media_type, path = last_good
+                    print("Using previous visual instead of a blank frame")
+                if path is None:
+                    img_path = folder / f"scene_{counter:03d}.jpg"
                     path = make_placeholder(size, img_path)
-                media_type = "image"
-                time.sleep(1.5)  # be gentle with the free image server
+                    media_type = "image"
+                else:
+                    last_good = (media_type, path)
 
-            scenes.append(
-                {
-                    "type": media_type,
-                    "path": str(path),
-                    "start": start,
-                    "duration": each,
-                }
-            )
-            counter += 1
-            print(f"Scene {counter}: {media_type}")
+                scenes.append(
+                    {
+                        "type": media_type,
+                        "path": str(path),
+                        "start": t,
+                        "duration": each,
+                    }
+                )
+                t += each
+                counter += 1
+                print(f"Scene {counter}: {media_type}")
 
     return scenes
