@@ -31,7 +31,7 @@ VOICE_CHOICE = os.getenv("VOICE_CHOICE", "male")   # "male" or "female"
 VOICE_RATE = "+5%"      # slightly fast and energetic
 
 # ---------- Visuals ----------
-SCENE_SECONDS = 3.5     # scene change every 3-4 seconds
+SCENE_SECONDS = 2.0     # scene change every 3-4 seconds
 STOCK_CLIP_RATIO = 0.5  # about half stock clips, half AI images
 SIZE_LONG = (1280, 720)
 SIZE_SHORT = (720, 1280)
