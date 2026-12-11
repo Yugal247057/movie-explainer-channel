@@ -1,5 +1,6 @@
 import bisect
 import glob
+import os
 import random
 import re
 import subprocess
@@ -211,21 +212,64 @@ def _close_open_clips():
 
 
 # ------------------------------------------------------------------- audio
-def _pick_music():
+def _pick_music(mood=""):
     files = []
     for ext in ("*.mp3", "*.wav", "*.m4a"):
         files += glob.glob(str(config.MUSIC_DIR / ext))
-    return random.choice(files) if files else None
+    if not files:
+        return None
+    mood = (mood or "").strip().lower()
+    matched = [f for f in files if mood and mood in os.path.basename(f).lower()]
+    if matched:
+        print(f"Music matched to mood '{mood}'")
+    return random.choice(matched or files)
 
 
-def _build_audio(voice_data, total, mix_path):
+def _gain_curve(voice, total):
+    """Music gain over time: low while the voice speaks, higher in pauses."""
+    low = getattr(config, "MUSIC_VOLUME_LOW", 0.07)
+    high = getattr(config, "MUSIC_VOLUME_HIGH", 0.22)
+    fps = 22050
+    chunks = list(voice.iter_chunks(fps=fps, quantize=False, nbytes=2, chunksize=fps * 10))
+    arr = np.vstack([np.atleast_2d(c.T).T if c.ndim == 1 else c for c in chunks])
+    if arr.ndim == 2:
+        arr = arr.mean(axis=1)
+    win = int(fps * 0.05)
+    n = len(arr) // win
+    if n < 2:
+        return np.array([0.0, max(total, 1.0)]), np.array([low, low])
+    rms = np.sqrt((arr[: n * win].reshape(n, win) ** 2).mean(axis=1))
+    thr = max(0.005, 0.12 * np.percentile(rms, 90))
+    speaking = (rms > thr).astype(float)
+    smooth = np.convolve(speaking, np.ones(12) / 12, mode="same")
+    smooth = np.clip(smooth * 1.6, 0.0, 1.0)
+    gain = high + (low - high) * smooth
+    times = (np.arange(n) + 0.5) * 0.05
+    return times, gain
+
+
+def _build_audio(voice_data, total, mix_path, mood=""):
     voice = concatenate_audioclips([AudioFileClip(v["audio"]) for v in voice_data])
     audio = voice
-    music_file = _pick_music()
+    music_file = _pick_music(mood)
     if music_file:
         print(f"Background music: {music_file}")
         music = AudioFileClip(music_file)
-        music = music.fx(afx.audio_loop, duration=total).volumex(config.MUSIC_VOLUME)
+        if music.duration > total * 1.3:
+            start = random.uniform(0, music.duration - total - 1)
+            music = music.subclip(start, start + total)
+        else:
+            music = music.fx(afx.audio_loop, duration=total)
+        times, gain = _gain_curve(voice, total)
+
+        def duck(get_frame, t):
+            g = np.interp(t, times, gain) * np.clip(np.asarray(t) / 2.0, 0.0, 1.0)
+            frame = get_frame(t)
+            if np.ndim(t) == 0:
+                return frame * g
+            return frame * g[:, None]
+
+        music = music.fl(duck, keep_duration=True)
         audio = CompositeAudioClip([voice, music])
     else:
         print("No music found in music/ folder, continuing without music")
@@ -236,7 +280,7 @@ def _build_audio(voice_data, total, mix_path):
 
 
 # ------------------------------------------------------------------- video
-def make_video(scenes, voice_data, kind="long"):
+def make_video(scenes, voice_data, kind="long", mood=""):
     size = config.SIZE_SHORT if kind == "short" else config.SIZE_LONG
     fps = config.FPS
     temp = (config.OUTPUT_DIR / f"temp_{kind}").resolve()
@@ -245,7 +289,7 @@ def make_video(scenes, voice_data, kind="long"):
     total = voice_data[-1]["start"] + voice_data[-1]["duration"]
     mix_path = temp / "mix.m4a"
     print("Mixing audio...")
-    _build_audio(voice_data, total, mix_path)
+    _build_audio(voice_data, total, mix_path, mood)
 
     # frame-exact scene lengths so video and voice stay in sync
     bounds = []
@@ -306,8 +350,9 @@ def make_video(scenes, voice_data, kind="long"):
 
 
 # --------------------------------------------------------------- thumbnail
-def _wrap_title(draw, text, font_path, max_w):
-    for size in (130, 110, 95, 80, 66):
+def _fit_lines(draw, text, font_path, max_w, max_lines, sizes):
+    lines, font, size = [], None, sizes[-1]
+    for size in sizes:
         font = ImageFont.truetype(font_path, size)
         lines, line = [], ""
         for word in text.split():
@@ -320,43 +365,66 @@ def _wrap_title(draw, text, font_path, max_w):
                 line = word
         if line:
             lines.append(line)
-        if len(lines) <= 2 and all(draw.textlength(l, font=font) <= max_w for l in lines):
+        if len(lines) <= max_lines and all(
+            draw.textlength(l, font=font) <= max_w for l in lines
+        ):
             return lines, font, size
-    return lines[:2], font, size
+    return lines[:max_lines], font, size
 
 
 def make_thumbnail(script, out_path=None):
+    from PIL import ImageEnhance
     from visuals import make_thumbnail_background
 
     out_path = out_path or (config.OUTPUT_DIR / "thumbnail.jpg")
     bg_path = make_thumbnail_background(script)
-    img = Image.open(bg_path).convert("RGB").resize((1280, 720))
+    img = Image.open(bg_path).convert("RGB").resize((1280, 720), Image.LANCZOS)
 
-    overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    od = ImageDraw.Draw(overlay)
-    for y in range(720):
-        alpha = int(210 * max(0.0, (y - 220) / 500))
-        od.line([(0, y), (1280, y)], fill=(0, 0, 0, alpha))
-    img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
+    # cinematic grade: more contrast and colour
+    img = ImageEnhance.Contrast(img).enhance(1.25)
+    img = ImageEnhance.Color(img).enhance(1.15)
+
+    # dark gradient on the left (for text) + vignette around the edges
+    xs = np.linspace(0, 1, 1280)[None, :]
+    ys = np.linspace(0, 1, 720)[:, None]
+    left = np.clip(1 - xs / 0.65, 0, 1) ** 1.3
+    vig = np.clip(((xs - 0.5) ** 2 * 1.6 + (ys - 0.5) ** 2 * 2.2) * 1.2, 0, 1)
+    alpha = np.clip(left * 0.85 + vig * 0.6, 0, 0.92)
+    arr = np.array(img).astype(float) * (1 - alpha[..., None])
+    img = Image.fromarray(arr.astype("uint8"))
 
     draw = ImageDraw.Draw(img)
     font_path = _find_font(LATIN_FONT_PATTERNS, "Latin bold")
+
+    # movie name in a red box (top left)
     movie = re.sub(r"\s*\(.*?\)\s*", " ", script.get("movie", "")).strip().upper()
-    lines, font, size = _wrap_title(draw, movie, font_path, 1160)
+    name_font = ImageFont.truetype(font_path, 44)
+    while draw.textlength(movie, font=name_font) > 640 and name_font.size > 26:
+        name_font = ImageFont.truetype(font_path, name_font.size - 4)
+    tw = draw.textlength(movie, font=name_font)
+    draw.rectangle([50, 50, 50 + tw + 44, 50 + name_font.size + 26], fill=(190, 18, 18))
+    draw.text((72, 63), movie, font=name_font, fill=(255, 255, 255))
 
-    tag_font = ImageFont.truetype(font_path, 52)
-    draw.text(
-        (640, 692), "STORY & ENDING EXPLAINED", font=tag_font,
-        fill=(255, 255, 255), anchor="ms", stroke_width=4, stroke_fill=(0, 0, 0),
-    )
-    y = 625
-    for line in reversed(lines):
+    # big hook text (left, max 3 lines, last line yellow)
+    hook = script.get("thumbnail_hook") or "STORY & ENDING EXPLAINED"
+    lines, font, size = _fit_lines(draw, hook.upper(), font_path, 680, 3, (120, 104, 92, 80, 68))
+    block = int(size * 1.12) * len(lines)
+    y = 360 - block // 2 + 40
+    for i, line in enumerate(lines):
+        color = (255, 214, 0) if i == len(lines) - 1 else (255, 255, 255)
         draw.text(
-            (640, y), line, font=font, fill=(255, 214, 0),
-            anchor="ms", stroke_width=6, stroke_fill=(0, 0, 0),
+            (60, y), line, font=font, fill=color,
+            stroke_width=7, stroke_fill=(0, 0, 0),
         )
-        y -= int(size * 1.1)
+        y += int(size * 1.12)
 
-    img.save(out_path, quality=90)
+    # channel badge (bottom left)
+    badge_font = ImageFont.truetype(font_path, 34)
+    draw.rectangle([60, 618, 66, 686], fill=(190, 18, 18))
+    draw.text((82, 616), "DETECTIVE CINEMA", font=badge_font, fill=(255, 255, 255))
+    draw.text((82, 686), "STORY & ENDING EXPLAINED", font=ImageFont.truetype(font_path, 22),
+              fill=(210, 210, 210), anchor="ls")
+
+    img.save(out_path, quality=92)
     print(f"Thumbnail ready: {out_path}")
     return str(out_path)
