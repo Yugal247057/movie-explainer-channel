@@ -54,7 +54,7 @@ def stage_video():
 
         voice_data = make_voice(script, kind)
         scenes = build_visuals(script, voice_data, kind)
-        video_path = make_video(scenes, voice_data, kind)
+        video_path = make_video(scenes, voice_data, kind, mood=script.get("music_mood", ""))
         thumb = make_thumbnail(script) if kind == "long" else None
         upload_video(video_path, script, kind, thumb)
 
