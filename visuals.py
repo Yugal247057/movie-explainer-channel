@@ -9,6 +9,8 @@ import requests
 from PIL import Image, ImageDraw, ImageEnhance, ImageStat
 
 import config
+import coverr
+import gemini_image
 
 STYLE = (
     ", cinematic still, dark moody noir lighting, shallow depth of field, "
@@ -41,7 +43,7 @@ def _seed_for(name):
 
 
 # ------------------------------------------------------------ stock sources
-def get_stock_clip(query, need_seconds, out_path):
+def get_pixabay_clip(query, need_seconds, out_path):
     if not config.PIXABAY_API_KEY:
         return None
     try:
@@ -110,6 +112,20 @@ def get_stock_photo(query, size, out_path):
             return out_path
     except Exception as e:
         print(f"Stock photo failed for '{query}': {e}")
+    return None
+
+
+def get_stock_clip(query, need_seconds, out_path, prefer_coverr=False, vertical=False):
+    """Coverr and Pixabay take turns (Coverr has a small hourly limit)."""
+    order = [
+        lambda: coverr.search_video(query, need_seconds, out_path, vertical),
+        lambda: get_pixabay_clip(query, need_seconds, out_path),
+    ]
+    if not prefer_coverr:
+        order.reverse()
+    for source in order:
+        if source():
+            return out_path
     return None
 
 
@@ -241,10 +257,32 @@ def _beats_of(seg):
     ]
 
 
+def _face_scene(prompt, names, looks, size, img_path):
+    """Scene with a character: Gemini image with the character's reference face."""
+    if not gemini_image.available():
+        return None
+    refs = []
+    for n in names[:2]:
+        p = gemini_image.portrait(n, looks[n], img_path.parent)
+        if p:
+            refs.append(p)
+    if len(refs) < len(names[:2]) or not refs:
+        return None
+    text = (
+        "Keep the exact same fictional character(s) as in the reference image(s): "
+        "same face, hair, age and clothes. Create this cinematic film still: "
+        f"{prompt}. Medium shot, dark moody noir lighting, photorealistic, "
+        "no text, no watermark."
+    )
+    return gemini_image.generate(text, img_path, size, refs)
+
+
 def build_visuals(script, voice_data, kind="long"):
     size = config.SIZE_SHORT if kind == "short" else config.SIZE_LONG
     folder = config.ASSETS_DIR / f"visuals_{kind}"
     folder.mkdir(parents=True, exist_ok=True)
+    vertical = size[1] > size[0]
+    ratio = getattr(config, "CLIP_RATIO", 0.8)
 
     looks = {
         c["name"]: c["look"]
@@ -254,6 +292,7 @@ def build_visuals(script, voice_data, kind="long"):
 
     scenes = []
     counter = 0
+    stock_n = 0
     last_good = None  # (media_type, path) of the last real visual
 
     for seg, vd in zip(script["segments"], voice_data):
@@ -271,7 +310,6 @@ def build_visuals(script, voice_data, kind="long"):
             names = [n for n in beat.get("characters_in_scene", []) if n in looks]
 
             for k in range(count):
-                ratio = config.STOCK_CLIP_RATIO
                 use_stock = (
                     math.floor((counter + 1) * ratio) > math.floor(counter * ratio)
                 )
@@ -280,6 +318,7 @@ def build_visuals(script, voice_data, kind="long"):
 
                 path = None
                 media_type = None
+                source = ""
 
                 if use_stock:
                     clip_path = folder / f"scene_{counter:03d}.mp4"
@@ -288,33 +327,42 @@ def build_visuals(script, voice_data, kind="long"):
                         stock_queries[(k + 1) % len(stock_queries)],
                     ]
                     for q in dict.fromkeys(queries):
-                        if get_stock_clip(q, each, clip_path):
-                            path, media_type = clip_path, "video"
+                        if get_stock_clip(
+                            q, each, clip_path,
+                            prefer_coverr=(stock_n % 2 == 0), vertical=vertical,
+                        ):
+                            path, media_type, source = clip_path, "video", "stock clip"
                             break
+                    stock_n += 1
 
                 if path is None:
                     img_path = folder / f"scene_{counter:03d}.jpg"
                     prompt = image_prompts[k % len(image_prompts)]
                     seed = None
+
                     if names:
-                        prompt += ", " + "; ".join(looks[n] for n in names) + FACE_HIDE
-                        seed = _seed_for(names[0])
-                    if get_ai_image(prompt, size, img_path, seed=seed):
-                        path, media_type = img_path, "image"
-                    else:
-                        # AI server busy: use a real photo about the same thing
+                        if _face_scene(prompt, names, looks, size, img_path):
+                            path, media_type, source = img_path, "image", "gemini face"
+                        else:
+                            prompt += ", " + "; ".join(looks[n] for n in names) + FACE_HIDE
+                            seed = _seed_for(names[0])
+
+                    if path is None and get_ai_image(prompt, size, img_path, seed=seed):
+                        path, media_type, source = img_path, "image", "ai image"
+                    if path is None:
+                        # AI servers busy: use a real photo about the same thing
                         q = stock_queries[k % len(stock_queries)]
                         if get_stock_photo(q, size, img_path):
-                            path, media_type = img_path, "image"
+                            path, media_type, source = img_path, "image", "photo"
 
                 if path is None and last_good:
                     # never show a blank screen: reuse the last good visual
                     media_type, path = last_good
-                    print("Using previous visual instead of a blank frame")
+                    source = "reused"
                 if path is None:
                     img_path = folder / f"scene_{counter:03d}.jpg"
                     path = make_placeholder(size, img_path)
-                    media_type = "image"
+                    media_type, source = "image", "placeholder"
                 else:
                     last_good = (media_type, path)
 
@@ -328,6 +376,8 @@ def build_visuals(script, voice_data, kind="long"):
                 )
                 t += each
                 counter += 1
-                print(f"Scene {counter}: {media_type}")
+                print(f"Scene {counter}: {media_type} ({source})")
 
+    clips = sum(1 for sc in scenes if sc["type"] == "video")
+    print(f"Visuals done: {clips} video clips out of {len(scenes)} scenes")
     return scenes
