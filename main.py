@@ -1,4 +1,5 @@
 import json
+import os
 import shutil
 import sys
 
@@ -56,6 +57,11 @@ def stage_video():
         scenes = build_visuals(script, voice_data, kind)
         video_path = make_video(scenes, voice_data, kind, mood=script.get("music_mood", ""))
         thumb = make_thumbnail(script) if kind == "long" else None
+        if os.getenv("COVERR_API_KEY"):
+            # Coverr free plan requires a credit line for its clips and music
+            credit = "Stock clips and music: Coverr (https://coverr.co)"
+            if credit not in script["description"]:
+                script["description"] = script["description"].rstrip() + "\n\n" + credit
         upload_video(video_path, script, kind, thumb)
 
         path.unlink()
