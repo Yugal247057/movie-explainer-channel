@@ -189,7 +189,7 @@ def _image_clip(path, size, duration):
     return VideoClip(make_frame, duration=duration)
 
 
-def _scene_clip(scene, size, frames):
+def _scene_clip_raw(scene, size, frames):
     duration = frames / config.FPS
     if scene["type"] == "video":
         try:
@@ -200,6 +200,38 @@ def _scene_clip(scene, size, frames):
             fallback = make_placeholder(size, config.ASSETS_DIR / "fallback.jpg")
             return _image_clip(str(fallback), size, duration)
     return _image_clip(scene["path"], size, duration)
+
+
+_grade_cache = {}
+
+
+def _grade_fn(size):
+    """Same cinematic look on every scene: cool tint, contrast, vignette, film grain."""
+    if size in _grade_cache:
+        return _grade_cache[size]
+    W, H = size
+    xs = np.linspace(-1, 1, W, dtype=np.float32)[None, :]
+    ys = np.linspace(-1, 1, H, dtype=np.float32)[:, None]
+    vig = (1 - 0.38 * np.clip(xs ** 2 + ys ** 2, 0, 1.6) / 1.6)[..., None]
+    rng = np.random.default_rng(7)
+
+    def grade(frame):
+        f = frame.astype(np.float32)
+        lum = f.mean(axis=2, keepdims=True)
+        f = lum + (f - lum) * 0.88
+        f = (f - 128.0) * 1.08 + 128.0
+        f[..., 0] *= 0.97
+        f[..., 2] *= 1.04
+        f *= vig
+        f += rng.standard_normal((H, W, 1), dtype=np.float32) * 3.0
+        return np.clip(f, 0, 255).astype(np.uint8)
+
+    _grade_cache[size] = grade
+    return grade
+
+
+def _scene_clip(scene, size, frames):
+    return _scene_clip_raw(scene, size, frames).fl_image(_grade_fn(size))
 
 
 def _close_open_clips():
@@ -234,6 +266,26 @@ def _decode_mono(path, fps):
     return np.frombuffer(out, dtype=np.int16).astype(np.float32) / 32768.0
 
 
+def _music_for(mood):
+    """Mood-matched Coverr track first; own tracks only if their file name fits the mood."""
+    try:
+        import coverr
+        path = coverr.fetch_music(mood or "suspense", config.ASSETS_DIR)
+        if path:
+            return str(path)
+    except Exception as e:
+        print(f"Coverr music failed: {e}")
+    files = []
+    for ext in ("*.mp3", "*.wav", "*.m4a"):
+        files += glob.glob(str(config.MUSIC_DIR / ext))
+    m = (mood or "").lower()
+    matched = [f for f in files if m and m in os.path.basename(f).lower()]
+    if matched:
+        return random.choice(matched)
+    print("No fitting music found: video will have no music (better than wrong music)")
+    return None
+
+
 def _gain_curve(voice_data, total):
     """Music gain over time: low while the voice speaks, higher in pauses."""
     low = getattr(config, "MUSIC_VOLUME_LOW", 0.07)
@@ -258,7 +310,7 @@ def _gain_curve(voice_data, total):
 def _build_audio(voice_data, total, mix_path, mood=""):
     voice = concatenate_audioclips([AudioFileClip(v["audio"]) for v in voice_data])
     audio = voice
-    music_file = _pick_music(mood)
+    music_file = _music_for(mood)
     if music_file:
         print(f"Background music: {music_file}")
         music = AudioFileClip(music_file)
