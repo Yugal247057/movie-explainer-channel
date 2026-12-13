@@ -17,7 +17,7 @@ CHANNEL_NAME = "Detective Cinema"
 
 # ---------- What to make ----------
 MAKE_LONG = True        # daily long video
-MAKE_SHORT = False      # short ON/OFF switch (test long video first)
+MAKE_SHORT = True      # short ON/OFF switch (test long video first)
 
 LONG_TARGET_WORDS = 800   # about 5-6 minutes of Hindi speech
 SHORT_TARGET_WORDS = 110  # about 45 seconds
