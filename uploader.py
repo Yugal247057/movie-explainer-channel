@@ -2,6 +2,7 @@ import json
 import random
 import re
 import time
+from datetime import datetime, timedelta, timezone
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -12,6 +13,28 @@ from googleapiclient.http import MediaFileUpload
 import config
 
 TOKEN_URI = "https://oauth2.googleapis.com/token"
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def _publish_time(kind):
+    """Next publish time in UTC (RFC 3339) as per config."""
+    now = datetime.now(IST)
+    day = now
+    target = now
+    for _ in range(3):
+        weekend = day.weekday() >= 5
+        if kind == "short":
+            hour, minute = config.PUBLISH_SHORT
+        elif weekend:
+            hour, minute = config.PUBLISH_LONG_WEEKEND
+        else:
+            hour, minute = config.PUBLISH_LONG_WEEKDAY
+        target = day.replace(hour=hour, minute=minute, second=0, microsecond=0)
+        if target > now + timedelta(minutes=30):
+            break
+        day = day + timedelta(days=1)
+    print(f"Will publish at (IST): {target.strftime('%Y-%m-%d %H:%M')}")
+    return target.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
 def _youtube():
@@ -113,6 +136,9 @@ def upload_video(video_path, script, kind="long", thumbnail_path=None):
         },
         "paidProductPlacementDetails": {"hasPaidProductPlacement": False},
     }
+
+    if getattr(config, "SCHEDULE_PUBLISH", False):
+        body["status"]["publishAt"] = _publish_time(kind)
 
     try:
         response = _insert(
