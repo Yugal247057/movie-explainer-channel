@@ -41,8 +41,15 @@ FPS = 24
 MUSIC_VOLUME = 0.12     # low, so voice stays clear
 
 # ---------- Automation ----------
-REQUIRE_OK = True          # True = you approve the script; False = full auto
+REQUIRE_OK = False         # True = you approve the script; False = full auto
 AUTO_PICK_MOVIES = True    # True = Gemini picks the movie itself
+
+# ---------- Scheduled publishing ----------
+SCHEDULE_PUBLISH = True    # True = upload private, YouTube publishes at the times below
+# (hour, minute) in India time, 24-hour clock
+PUBLISH_LONG_WEEKDAY = (18, 0)    # Mon-Fri 6:00 PM
+PUBLISH_LONG_WEEKEND = (11, 0)    # Sat-Sun 11:00 AM
+PUBLISH_SHORT = (18, 30)          # every day 6:30 PM
 
 # ---------- Gemini ----------
 GEMINI_MODEL = "gemini-3.8-flash"   # if a model-name error comes, change it here
