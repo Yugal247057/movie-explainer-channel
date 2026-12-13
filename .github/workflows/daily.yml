@@ -2,7 +2,7 @@ name: Detective Cinema
 
 on:
   schedule:
-    - cron: "30 4 * * *"   # every day 04:30 UTC = 10:00 AM India time
+    - cron: "45 8 * * *"   # every day 08:45 UTC = 2:15 PM India time
   workflow_dispatch:
     inputs:
       action:
