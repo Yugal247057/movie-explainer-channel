@@ -9,6 +9,7 @@ SCHEMA = """{
   "tags": ["tag1", "tag2"],
   "thumbnail_prompt": "thumbnail image prompt",
   "thumbnail_hook": "WHO IS THE REAL GHOST?",
+  "thumbnail_hook_hi": "असली भूत कौन था?",
   "music_mood": "suspense",
   "characters": [
     {"name": "Dr Crowe", "look": "man in his 40s, short beard, grey wool coat, tired posture"}
@@ -99,9 +100,11 @@ def _build_prompt(movie, kind):
         "- tags: 10 to 15 tags.\n"
         "- thumbnail_prompt: one English prompt for a dark cinematic thumbnail "
         "image: one strong subject (object, silhouette or place) on the right side, "
-        "empty dark space on the left, dramatic rim light, no close-up of a face.\n"
+        "empty dark space on the left, vibrant cinematic colours, glowing rim light.\n"
         "- thumbnail_hook: 3 to 5 English words in capitals, a curiosity line that "
         "is true to the story (example: WHO IS THE REAL GHOST?).\n"
+        "- thumbnail_hook_hi: 2 to 5 Hindi words in Devanagari, a curiosity line "
+        "for the thumbnail that is true to the story (example: असली भूत कौन था?).\n"
         "- music_mood: exactly one of suspense, horror, action, emotional, mystery.\n\n"
         "Return ONLY valid JSON in exactly this shape:\n" + SCHEMA
     )
@@ -138,6 +141,7 @@ def _normalize(script):
         seg["narration"] = " ".join(b["text"].strip() for b in seg["beats"])
 
     script["thumbnail_hook"] = str(script.get("thumbnail_hook", "")).strip().upper()
+    script["thumbnail_hook_hi"] = str(script.get("thumbnail_hook_hi", "")).strip()
     script["music_mood"] = str(script.get("music_mood", "")).strip().lower()
     return script
 
