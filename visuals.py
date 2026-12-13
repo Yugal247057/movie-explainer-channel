@@ -219,8 +219,9 @@ def make_thumbnail_background(script, out_path=None):
     base = script.get("thumbnail_prompt", "dark cinematic detective mystery scene")
     prompt = (
         base
-        + ", movie poster style, one strong subject on the right third, "
-        "empty dark space on the left, dramatic rim light, high contrast"
+        + ", cinematic movie poster style, vibrant teal and orange colour grading, "
+        "glowing neon rim light, volumetric fog, one strong subject on the right "
+        "third, empty dark space on the left, ultra detailed, high contrast"
     )
     best, best_score = None, -1e9
     for i in range(3):
