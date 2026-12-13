@@ -1,886 +1,796 @@
 {
-  "title": "Memento Explained in Hindi | The Darkest Lie a Man Told Himself",
-  "description": "Christopher Nolan's classic psychological neo-noir thriller Memento explained in Hindi. Discover the shocking truth behind Leonard Shelby's memory loss, his wife's murder, and the tragic cycle of his revenge.\n\n#Memento #MovieExplainedInHindi #ChristopherNolan #ThrillerMovie #DetectiveCinema",
+  "title": "Gone Girl Ending Explained in Hindi | Amy Dunne Real Story",
+  "description": "Watch the complete breakdown and suspenseful ending explanation of the psychological thriller Gone Girl in Hindi. Discover how Amy Dunne orchestrates the most sinister disappearance and traps her husband.\n\n#GoneGirl #MovieExplainedHindi #DetectiveCinema #PsychologicalThriller #HollywoodExplained",
   "tags": [
-    "Memento movie explained",
-    "Memento ending explained",
-    "Memento Hindi explanation",
-    "Christopher Nolan movies",
-    "psychological thriller",
-    "neo noir mystery",
-    "Hollywood suspense thriller",
+    "Gone Girl explained in Hindi",
+    "Gone Girl ending explained",
     "Detective Cinema",
-    "Leonard Shelby",
-    "crime mystery explained",
-    "best thriller movies"
+    "Gone Girl full movie story",
+    "Hollywood suspense thriller in Hindi",
+    "Gone Girl twist explained",
+    "Amy Dunne plan",
+    "best thriller movies explained",
+    "psychological thriller Hindi",
+    "crime movie explanation Hindi"
   ],
-  "thumbnail_prompt": "a wooden table in a dimly lit motel room showing a vintage instant photo and a tattoo needle under a single warm bulb, dark empty space on the left, dramatic rim lighting",
-  "thumbnail_hook": "WHO KILLED HIS WIFE?",
-  "music_mood": "mystery",
+  "thumbnail_prompt": "A shadowy silhouette of a blonde woman standing on the right edge of a misty dark street under a cold blue streetlamp, deep dark empty space on the left, dramatic rim lighting",
+  "thumbnail_hook": "DEADLIEST WIFE IN CINEMA",
+  "thumbnail_hook_hi": "सबसे खतरनाक बीवी",
+  "music_mood": "suspense",
   "characters": [
     {
-      "name": "Leonard",
-      "look": "man in his late 30s, short blonde hair, athletic build, beige suit jacket, body covered in text tattoos"
+      "name": "Nick Dunne",
+      "look": "man in his late 30s, athletic build, short brown hair, clean-shaven, collared shirt"
     },
     {
-      "name": "Teddy",
-      "look": "man in his 40s, mustache, aviator glasses, brown leather jacket, sly smile"
+      "name": "Amy Dunne",
+      "look": "woman in her early 30s, slender, blonde hair, sharp features, neat sundress"
     },
     {
-      "name": "Natalie",
-      "look": "woman in her early 30s, dark hair tied back, weary eyes, black bartender shirt"
+      "name": "Rhonda Boney",
+      "look": "middle-aged female detective, tired eyes, trench coat, short dark hair"
     },
     {
-      "name": "Jimmy",
-      "look": "man in his 30s, slicked dark hair, sharp features, dark suit, expensive watch"
+      "name": "Desi Collings",
+      "look": "wealthy man in his late 30s, slicked dark hair, tailored designer suit"
     }
   ],
   "segments": [
     {
       "beats": [
         {
-          "text": "क्या आप सोच सकते हैं कि थ्रिलर फिल्म मेमेंटो में एक शख्स हर पंद्रह मिनट में सब भूल जाता है?",
+          "text": "साइकोलॉजिकल थ्रिलर फिल्म गॉन गर्ल की कहानी एक बेहद खौफनाक और उलझे हुए सवाल से शुरू होती है।",
           "stock_queries": [
-            "vintage polaroid camera",
-            "ticking clock wall"
+            "suburban house",
+            "quiet street"
           ],
           "image_prompts": [
-            "a man in his late 30s with short blonde hair and athletic build sitting in a dim motel, looking at a vintage polaroid camera",
-            "a wall clock ticking ominously in a dark moody noir motel room with soft shadows"
+            "dark suburban two-story house at twilight, faint yellow light from living room window, cold moody cinematic atmosphere",
+            "empty suburban street pavement under dim streetlights, mist rolling on asphalt, dark noir aesthetic"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "शादी की पांचवीं सालगिरह पर एक पति घर लौटता है और उसकी पूरी दुनिया अचानक बिखर जाती है।",
+          "stock_queries": [
+            "car arriving",
+            "house driveway"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, short brown hair, clean-shaven, walking to front door of suburban home",
+            "man in collared shirt standing frozen in open doorway of suburban house, dark moody hallway, warm lamp light inside"
           ],
           "characters_in_scene": [
-            "Leonard"
+            "Nick Dunne"
           ]
         },
         {
-          "text": "अपनी पत्नी के कातिल से बदला लेने के लिए वह अपने शरीर पर जो सबूत लिखता है, वह रोंगटे खड़े कर देगा।",
+          "text": "राइटिंग टीचर निक डन जब अपने घर पहुंचता है, तो देखता है कि उसकी खूबसूरत पत्नी एमी गायब है।",
           "stock_queries": [
-            "tattoo needle skin",
-            "handwriting on paper"
+            "empty living room",
+            "open door"
           ],
           "image_prompts": [
-            "medium shot of a man in his late 30s shirtless showing text tattoos across his chest under moody noir dramatic lighting",
-            "close shot of hands writing an urgent note with a blue pen on a rough textured surface"
+            "medium shot of a man in his late 30s, athletic build, short brown hair, looking around empty dim living room in shock",
+            "empty modern living room with displaced sofa cushions, cold cinematic lighting, long shadows"
           ],
           "characters_in_scene": [
-            "Leonard"
+            "Nick Dunne"
           ]
         },
         {
-          "text": "लियोनार्ड शेल्बी नाम का यह पूर्व इंश्योरेंस इनवेस्टिगेटर एंटेरोग्रेड एमनेशिया नाम की अजीब बीमारी से जूझ रहा है।",
+          "text": "बैठक में टूटी हुई कांच की मेज और संघर्ष के साफ निशान एक अनहोनी की ओर इशारा करते हैं।",
           "stock_queries": [
-            "motel room interior",
-            "man looking mirror"
+            "shattered glass",
+            "broken table"
           ],
           "image_prompts": [
-            "a man in his late 30s, short blonde hair, wearing a beige suit jacket, staring thoughtfully into a cracked mirror",
-            "shadowy retro motel room with closed blinds and dramatic slatted window light cutting through smoke"
+            "shattered glass coffee table on living room rug, sharp shards reflecting dim window light, dark crime scene",
+            "close shot of broken glass edges on hardwood floor, police flashlight beam cutting through darkness"
           ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
+          "characters_in_scene": []
         },
         {
-          "text": "वह नई यादें संजो नहीं पाता, इसलिए हर जरूरी बात को अपने बदन पर टैटू करवा लेता है।",
+          "text": "एमी कोई साधारण महिला नहीं थी, बल्कि अपने माता-पिता की मशहूर किताबों की प्रेरणा थी।",
           "stock_queries": [
-            "tattoo machine ink",
-            "polaroid photo table"
+            "children book",
+            "bookshelf library"
           ],
           "image_prompts": [
-            "tattoo needle applying dark ink onto skin, dramatic contrast, dark cinematic room with moody side lighting",
-            "instant polaroid photos scattered across a rough wooden table in a dimly lit noir setting"
+            "vintage illustrated children book lying on wooden table, soft dramatic spotlight, dark ambient background",
+            "row of colourful hardbound books on dark mahogany shelf, moody cinematic lighting, mystery thriller tone"
           ],
           "characters_in_scene": []
         }
       ],
-      "narration": "क्या आप सोच सकते हैं कि थ्रिलर फिल्म मेमेंटो में एक शख्स हर पंद्रह मिनट में सब भूल जाता है? अपनी पत्नी के कातिल से बदला लेने के लिए वह अपने शरीर पर जो सबूत लिखता है, वह रोंगटे खड़े कर देगा। लियोनार्ड शेल्बी नाम का यह पूर्व इंश्योरेंस इनवेस्टिगेटर एंटेरोग्रेड एमनेशिया नाम की अजीब बीमारी से जूझ रहा है। वह नई यादें संजो नहीं पाता, इसलिए हर जरूरी बात को अपने बदन पर टैटू करवा लेता है।"
+      "narration": "साइकोलॉजिकल थ्रिलर फिल्म गॉन गर्ल की कहानी एक बेहद खौफनाक और उलझे हुए सवाल से शुरू होती है। शादी की पांचवीं सालगिरह पर एक पति घर लौटता है और उसकी पूरी दुनिया अचानक बिखर जाती है। राइटिंग टीचर निक डन जब अपने घर पहुंचता है, तो देखता है कि उसकी खूबसूरत पत्नी एमी गायब है। बैठक में टूटी हुई कांच की मेज और संघर्ष के साफ निशान एक अनहोनी की ओर इशारा करते हैं। एमी कोई साधारण महिला नहीं थी, बल्कि अपने माता-पिता की मशहूर किताबों की प्रेरणा थी।"
     },
     {
       "beats": [
         {
-          "text": "लियोनार्ड की जिंदगी का अब सिर्फ एक ही मकसद है, अपनी बेकसूर पत्नी की हत्या का खूनी बदला।",
+          "text": "एमी की शोहरत के कारण उसकी गुमशुदगी की खबर पूरे देश के मीडिया में सनसनी मचा देती है।",
           "stock_queries": [
-            "wedding picture frame",
+            "television cameras",
+            "press conference"
+          ],
+          "image_prompts": [
+            "press reporters in silhouette holding microphones and video cameras outside suburban house at night",
+            "row of flashing camera lights illuminating dark front lawn, aggressive media crowd, cinematic lighting"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "लेकिन कैमरों के सामने निक का बेपरवाह और अजीब रवैया लोगों के मन में गहरा शक पैदा करता है।",
+          "stock_queries": [
+            "man press conference",
+            "camera flash"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, short brown hair, standing stiffly before flashing press microphones",
+            "man in collared shirt facing bright camera flashes, blank emotionless face, dramatic high contrast lighting"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "आर्थिक मंदी में दोनों की नौकरियां चली गई थीं और वे न्यूयॉर्क छोड़कर मिसौरी शिफ्ट हो गए थे।",
+          "stock_queries": [
+            "moving boxes",
+            "empty apartment"
+          ],
+          "image_prompts": [
+            "cardboard moving boxes stacked in bare dim room, grey overcast daylight through window",
+            "dusty wooden floor of empty suburban house, unpacked cardboard boxes cast long shadows"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "निक अपनी बीमार मां की देखभाल में व्यस्त रहने लगा और उनके रिश्ते में कड़वाहट आ गई।",
+          "stock_queries": [
+            "couple distant",
+            "unhappy marriage"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, sitting on edge of bed looking exhausted, dim lamp light",
+            "gloomy bedroom at night, cold blue light falling on empty unmade bed, sad atmosphere"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        }
+      ],
+      "narration": "एमी की शोहरत के कारण उसकी गुमशुदगी की खबर पूरे देश के मीडिया में सनसनी मचा देती है। लेकिन कैमरों के सामने निक का बेपरवाह और अजीब रवैया लोगों के मन में गहरा शक पैदा करता है। आर्थिक मंदी में दोनों की नौकरियां चली गई थीं और वे न्यूयॉर्क छोड़कर मिसौरी शिफ्ट हो गए थे। निक अपनी बीमार मां की देखभाल में व्यस्त रहने लगा और उनके रिश्ते में कड़वाहट आ गई।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जासूस रोंडा बोनी जब घर की जांच करती है, तो रसोई में खून साफ करने के सुराग मिलते हैं।",
+          "stock_queries": [
+            "detective investigation",
+            "crime scene search"
+          ],
+          "image_prompts": [
+            "medium shot of a middle-aged female detective, tired eyes, trench coat, shining blue forensic light across dark kitchen counter",
+            "female detective kneeling near kitchen floor examining faint glowing chemical residue with flashlight"
+          ],
+          "characters_in_scene": [
+            "Rhonda Boney"
+          ]
+        },
+        {
+          "text": "जांच में पता चलता है कि यह जोड़ा भारी कर्ज में था और एमी ने बंदूक खरीदने की कोशिश की थी।",
+          "stock_queries": [
+            "handgun table",
+            "financial papers"
+          ],
+          "image_prompts": [
+            "overdue financial bills and debt notices spread across dark wooden desk under desk lamp",
+            "black handgun lying on polished counter next to folded paper document, dark noir lighting"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "मेडिकल रिपोर्ट से पुलिस को पता चलता है कि एमी प्रेग्नेंट थी, लेकिन निक इस बात से मुकर जाता है।",
+          "stock_queries": [
+            "medical report",
+            "police interrogation"
+          ],
+          "image_prompts": [
+            "medical lab paper on clipboard marked positive under harsh interrogation lamp",
+            "medium shot of a man in his late 30s, athletic build, shaking head in disbelief inside dim police room",
+            "detective hands placing medical paper before suspect on metal table"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "हर सालगिरह की तरह एमी ने इस बार भी घर में पहेली के लिफाफे छुपा रखे थे।",
+          "stock_queries": [
+            "red envelope",
+            "clue paper"
+          ],
+          "image_prompts": [
+            "hand holding sealed red envelope marked with numbered clue, dark vintage desk",
+            "folded handwritten clue resting on top of wooden cabinet in shadowy corner"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "निक को एहसास होता है कि ये सुराग उन गुप्त जगहों के हैं, जहां वह अपनी प्रेमिका से मिलता था।",
+          "stock_queries": [
+            "secret meeting",
+            "dark alley"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, reading paper clue with horrified expression in dim hallway",
+            "silhouette of a man standing alone under dim amber street lamp at empty college campus alley"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        }
+      ],
+      "narration": "जासूस रोंडा बोनी जब घर की जांच करती है, तो रसोई में खून साफ करने के सुराग मिलते हैं। जांच में पता चलता है कि यह जोड़ा भारी कर्ज में था और एमी ने बंदूक खरीदने की कोशिश की थी। मेडिकल रिपोर्ट से पुलिस को पता चलता है कि एमी प्रेग्नेंट थी, लेकिन निक इस बात से मुकर जाता है। हर सालगिरह की तरह एमी ने इस बार भी घर में पहेली के लिफाफे छुपा रखे थे। निक को एहसास होता है कि ये सुराग उन गुप्त जगहों के हैं, जहां वह अपनी प्रेमिका से मिलता था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "निक का अपनी कॉलेज छात्रा एंडी के साथ अफेयर चल रहा था, और एमी को इसकी पूरी खबर थी।",
+          "stock_queries": [
+            "secret lovers",
+            "whispering shadow"
+          ],
+          "image_prompts": [
+            "silhouette of two figures meeting in dimly lit academic office, blinds drawn across window",
+            "female hand holding silver key on dark desk, dramatic side lighting, thriller tone"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "निक की बहन मार्गो के शेड में निक के कार्ड से खरीदे गए हजारों डॉलर के महंगे सामान मिलते हैं।",
+          "stock_queries": [
+            "wooden shed",
+            "expensive electronics"
+          ],
+          "image_prompts": [
+            "interior of dark rustic wooden shed packed with expensive unopened consumer boxes and golf clubs",
+            "flashlight beam revealing luxury goods hidden under dusty tarp in dark shed"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "पुलिस को एमी की एक डायरी भी मिलती है, जिसमें उसने लिखा था कि निक उसे जान से मार देगा।",
+          "stock_queries": [
+            "burnt diary",
+            "handwritten notes"
+          ],
+          "image_prompts": [
+            "partially burned personal diary with messy handwriting lying on forensic examination table",
+            "close shot of handwritten diary page reading fear of husband, cold sterile lighting"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "सारे झूठे सबूत निक के खिलाफ जाते हैं और मीडिया उसे बेरहम कातिल साबित करने पर तुल जाती है।",
+          "stock_queries": [
+            "news broadcast",
+            "protesters outside"
+          ],
+          "image_prompts": [
+            "television screen displaying headline about murderous husband, blue ambient room lighting",
+            "angry crowd outside police station holding protest signs against domestic violence in darkness"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "निक का अपनी कॉलेज छात्रा एंडी के साथ अफेयर चल रहा था, और एमी को इसकी पूरी खबर थी। निक की बहन मार्गो के शेड में निक के कार्ड से खरीदे गए हजारों डॉलर के महंगे सामान मिलते हैं। पुलिस को एमी की एक डायरी भी मिलती है, जिसमें उसने लिखा था कि निक उसे जान से मार देगा। सारे झूठे सबूत निक के खिलाफ जाते हैं और मीडिया उसे बेरहम कातिल साबित करने पर तुल जाती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "लेकिन सच यह था कि एमी मरी नहीं थी, बल्कि ओजार्क्स के एक अनजान कैंपग्राउंड में जिंदा छुपी थी।",
+          "stock_queries": [
+            "campground night",
+            "cabin woods"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, sitting inside dim rustic lakeside cabin",
+            "rustic motel cabin surrounded by dense dark pine woods at night, mist floating near cabin door"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "अफेयर का पता चलते ही एमी ने निक को अपनी हत्या के आरोप में फंसाने का खतरनाक प्लान बनाया था।",
+          "stock_queries": [
+            "planning board",
+            "scheming notes"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, studying handwritten notes on wooden desk with cold smile",
+            "detailed handwritten timeline and calendar notes pinned to corkboard, dark moody lighting"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "उसने निक से अपना लाइफ इंश्योरेंस बढ़वाया और उसके कार्ड से शेड का सारा सामान खुद खरीदा था।",
+          "stock_queries": [
+            "signing document",
+            "credit card purchase"
+          ],
+          "image_prompts": [
+            "female hand holding luxury fountain pen signing insurance contract under desk lamp",
+            "black credit card being swiped on antique counter, cinematic neon reflections"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "अपनी गर्भवती पड़ोसन का यूरिन चुराकर उसने पुलिस के लिए झूठी प्रेग्नेंसी रिपोर्ट भी तैयार की थी।",
+          "stock_queries": [
+            "medical sample",
+            "laboratory vial"
+          ],
+          "image_prompts": [
+            "hands in latex gloves holding plastic medical sample container with glowing amber liquid, sterile laboratory",
+            "small glass medical vial sitting on cold tiled bathroom counter, eerie blue tones"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "उस सुबह उसने खुद अपना खून बहाकर रसोई में बिखेरा था, ताकि निक को फांसी की सजा दिलवा सके।",
+          "stock_queries": [
+            "blood splatters",
+            "kitchen knife"
+          ],
+          "image_prompts": [
+            "dark red blood splattered across pristine white kitchen tile floor, cinematic horror noir style",
+            "medium shot of a woman in her early 30s, slender, blonde hair, bandaging her forearm in dim bathroom mirror"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
+          ]
+        }
+      ],
+      "narration": "लेकिन सच यह था कि एमी मरी नहीं थी, बल्कि ओजार्क्स के एक अनजान कैंपग्राउंड में जिंदा छुपी थी। अफेयर का पता चलते ही एमी ने निक को अपनी हत्या के आरोप में फंसाने का खतरनाक प्लान बनाया था। उसने निक से अपना लाइफ इंश्योरेंस बढ़वाया और उसके कार्ड से शेड का सारा सामान खुद खरीदा था। अपनी गर्भवती पड़ोसन का यूरिन चुराकर उसने पुलिस के लिए झूठी प्रेग्नेंसी रिपोर्ट भी तैयार की थी। उस सुबह उसने खुद अपना खून बहाकर रसोई में बिखेरा था, ताकि निक को फांसी की सजा दिलवा सके।"
+    },
+    {
+      "beats": [
+        {
+          "text": "निक पूरे खेल को समझ जाता है और अपनी बेगुनाही के लिए मशहूर वकील टैनर बोल्ट से हाथ मिलाता है।",
+          "stock_queries": [
+            "lawyer office",
+            "meeting lawyer"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, talking across polished desk to lawyer in dark luxury office",
+            "lawyer office at night overlooking rainy city skyline, heavy mahogany furniture, moody suspense tone"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "निक एमी के पुराने बॉयफ्रेंड टॉमी से मिलता है, जिसे एमी ने बलात्कार के झूठे आरोप में बर्बाद कर दिया था।",
+          "stock_queries": [
+            "bar conversation",
+            "whispering men"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, listening attentively to bitter man at dim tavern bar",
+            "man in silhouette holding beer bottle at dark wooden booth, smoky atmosphere"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "वह एमी के दूसरे अमीर एक्स बॉयफ्रेंड देसी कोलिंग्स से भी मिलता है, लेकिन देसी उसकी कोई मदद नहीं करता।",
+          "stock_queries": [
+            "wealthy mansion",
+            "luxury living room"
+          ],
+          "image_prompts": [
+            "medium shot of a wealthy man in his late 30s, slicked dark hair, tailored designer suit, glaring coldly at visitor",
+            "luxurious modern mansion entrance with sleek marble walls, dark moody twilight illumination"
+          ],
+          "characters_in_scene": [
+            "Desi Collings"
+          ]
+        },
+        {
+          "text": "अब निक के पास साबित करने के लिए कोई ठोस सबूत नहीं बचा था, सिवाय एमी को खुद सामने लाने के।",
+          "stock_queries": [
+            "man thinking alone",
+            "rain window"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, leaning head against rain streaked glass window",
+            "empty suburban street reflected through wet window pane at night, blue melancholic tones"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        }
+      ],
+      "narration": "निक पूरे खेल को समझ जाता है और अपनी बेगुनाही के लिए मशहूर वकील टैनर बोल्ट से हाथ मिलाता है। निक एमी के पुराने बॉयफ्रेंड टॉमी से मिलता है, जिसे एमी ने बलात्कार के झूठे आरोप में बर्बाद कर दिया था। वह एमी के दूसरे अमीर एक्स बॉयफ्रेंड देसी कोलिंग्स से भी मिलता है, लेकिन देसी उसकी कोई मदद नहीं करता। अब निक के पास साबित करने के लिए कोई ठोस सबूत नहीं बचा था, सिवाय एमी को खुद सामने लाने के।"
+    },
+    {
+      "beats": [
+        {
+          "text": "इधर कैंपग्राउंड में कुछ बदमाश एमी को अकेला पाकर उसका सारा कैश और सामान लूट लेते हैं।",
+          "stock_queries": [
+            "robbery night",
+            "struggle shadows"
+          ],
+          "image_prompts": [
+            "silhouette of intruder grabbing canvas bag from woman inside rustic cabin doorway",
+            "empty duffel bag lying tossed onto muddy gravel ground outside cabin, rainy night"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "कंगाल और बेबस होकर एमी अपने पुराने आशिक देसी को फोन लगाती है और रोने का नाटक करती है।",
+          "stock_queries": [
+            "public payphone",
+            "woman crying phone"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, holding public payphone receiver in pouring rain",
+            "payphone booth glowing yellow in middle of dark wet parking lot, rain splashing on glass"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "वह देसी को झूठी कहानी सुनाती है कि निक उसे जान से मारने की धमकियां दे रहा था।",
+          "stock_queries": [
+            "man driving night",
+            "luxury car interior"
+          ],
+          "image_prompts": [
+            "medium shot of a wealthy man in his late 30s, slicked dark hair, tailored designer suit, driving luxury car at night",
+            "car headlights illuminating empty highway road ahead through heavy rainstorm, noir style"
+          ],
+          "characters_in_scene": [
+            "Desi Collings"
+          ]
+        },
+        {
+          "text": "देसी खुशी-खुशी उसकी मदद के लिए आता है और उसे अपने दूर-दराज के आलीशान लेकहाउस में छुपा देता है।",
+          "stock_queries": [
+            "lake house",
+            "remote villa"
+          ],
+          "image_prompts": [
+            "modern glass lakefront villa surrounded by dark lake water and trees at night",
+            "warm light glowing from huge modern windows of secluded lakefront house, cinematic shadows"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "इधर कैंपग्राउंड में कुछ बदमाश एमी को अकेला पाकर उसका सारा कैश और सामान लूट लेते हैं। कंगाल और बेबस होकर एमी अपने पुराने आशिक देसी को फोन लगाती है और रोने का नाटक करती है। वह देसी को झूठी कहानी सुनाती है कि निक उसे जान से मारने की धमकियां दे रहा था। देसी खुशी-खुशी उसकी मदद के लिए आता है और उसे अपने दूर-दराज के आलीशान लेकहाउस में छुपा देता है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "तभी निक की प्रेमिका एंडी टीवी पर प्रेस कॉन्फ्रेंस करके अपने अफेयर की पूरी सच्चाई उगल देती है।",
+          "stock_queries": [
+            "young woman microphone",
+            "scandal press"
+          ],
+          "image_prompts": [
+            "young woman standing in front of media microphones speaking nervously, bright camera strobes",
+            "crowded press room with television reporters raising hands under cold fluorescent tubes"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "वकील की सलाह पर निक एक बड़े नेशनल टॉक शो में जाकर खुद अपनी गलती मानने का फैसला करता है।",
+          "stock_queries": [
+            "television studio",
+            "talk show interview"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, sitting in television studio chair under studio spotlights",
+            "large television studio cameras pointed at empty interview armchair, moody blue stage light"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "इंटरव्यू में निक अपने बुरे बर्ताव के लिए माफी मांगता है और एमी से वापस लौटने की भावुक गुहार लगाता है।",
+          "stock_queries": [
+            "man speaking emotional",
+            "close interview"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, speaking with remorseful eyes into camera",
+            "monitor display showing emotional face of interviewed husband, control room background"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "निक का यह दर्द भरा चेहरा देखकर जनता और मीडिया की पूरी हमदर्दी उसके साथ हो जाती है।",
+          "stock_queries": [
+            "audience watching",
+            "living room tv"
+          ],
+          "image_prompts": [
+            "people sitting in dark living room watching television screen attentively, blue glow on faces",
+            "vintage television screen displaying broadcast in dark room, high contrast cinematic noir"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "तभी निक की प्रेमिका एंडी टीवी पर प्रेस कॉन्फ्रेंस करके अपने अफेयर की पूरी सच्चाई उगल देती है। वकील की सलाह पर निक एक बड़े नेशनल टॉक शो में जाकर खुद अपनी गलती मानने का फैसला करता है। इंटरव्यू में निक अपने बुरे बर्ताव के लिए माफी मांगता है और एमी से वापस लौटने की भावुक गुहार लगाता है। निक का यह दर्द भरा चेहरा देखकर जनता और मीडिया की पूरी हमदर्दी उसके साथ हो जाती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "लेकिन जासूस बोनी के हाथ पुख्ता सबूत लग जाते हैं और वह निक और उसकी बहन को गिरफ्तार कर लेती है।",
+          "stock_queries": [
+            "handcuffs arrest",
+            "police escort"
+          ],
+          "image_prompts": [
+            "medium shot of a middle-aged female detective, tired eyes, trench coat, escorting handcuffed man into police precinct",
+            "police squad car parked outside station with flashing red and blue lights reflecting on wet tarmac"
+          ],
+          "characters_in_scene": [
+            "Rhonda Boney",
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "वकील दोनों को जमानत पर रिहा तो करा लेता है, लेकिन निक के सिर पर फांसी का फंदा लटक रहा था।",
+          "stock_queries": [
+            "courthouse steps",
+            "lawyer walking"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, walking down granite courthouse stairs beside his lawyer",
+            "tall stone pillars of courthouse looming under gloomy grey rain clouds, dramatic shadows"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "लेकहाउस में टीवी पर निक का यह इंटरव्यू देखकर एमी का मन अचानक फिर से निक पर फिदा हो जाता है।",
+          "stock_queries": [
+            "woman watching tv",
+            "dark bedroom tv"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, staring intensely at television screen glow in dark room",
+            "wine glass held in female hand reflecting television screen flickers, cold moody interior"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "वह निक के पास लौटने के लिए देसी की हत्या की एक बेहद खौफनाक और शातिर चाल चलने लगती है।",
+          "stock_queries": [
+            "security camera",
+            "knife drawer"
+          ],
+          "image_prompts": [
+            "indoor security camera mounted on ceiling flashing red recording light over dim hallway",
+            "sharp steel kitchen utility knife lying on dark granite kitchen counter, cinematic rim light"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "लेकिन जासूस बोनी के हाथ पुख्ता सबूत लग जाते हैं और वह निक और उसकी बहन को गिरफ्तार कर लेती है। वकील दोनों को जमानत पर रिहा तो करा लेता है, लेकिन निक के सिर पर फांसी का फंदा लटक रहा था। लेकहाउस में टीवी पर निक का यह इंटरव्यू देखकर एमी का मन अचानक फिर से निक पर फिदा हो जाता है। वह निक के पास लौटने के लिए देसी की हत्या की एक बेहद खौफनाक और शातिर चाल चलने लगती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "एमी घर के कैमरों के सामने खुद को रस्सियों से बांधकर देसी द्वारा किडनैप होने का झूठा नाटक रचती है।",
+          "stock_queries": [
+            "tied ropes",
+            "surveillance footage"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, tied to four-poster bedpost looking up at ceiling camera",
+            "grainy black and white surveillance monitor display showing figure struggling in luxury bedroom"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "वह देसी को अपने जाल में फंसाती है और अंतरंग पलों के दौरान अचानक उसका गला काट देती है।",
+          "stock_queries": [
+            "dark bedroom shadows",
+            "crime scene blood"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, holding concealed blade in shadowy luxury bedroom",
+            "blood splatter across white satin bedsheets in dark modern bedroom, dramatic horror noir lighting"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "खून से सनी हुई एमी अपने घर वापस पहुंचती है और मीडिया के सामने बेहोश होकर निक की बाहों में गिर जाती है।",
+          "stock_queries": [
+            "blood stained clothes",
+            "ambulance arrivals"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, covered in dried blood stumbling onto driveway",
+            "medium shot of a man in his late 30s, athletic build, catching bloody woman as camera flashes explode around them"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne",
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "पूरी दुनिया मान लेती है कि देसी ने उसका अपहरण किया था, और निक पर लगे सारे इल्जाम हट जाते हैं।",
+          "stock_queries": [
+            "hospital stretcher",
+            "police escort car"
+          ],
+          "image_prompts": [
+            "hospital emergency room doors swinging shut under bright fluorescent lights, moody shadows",
+            "detective standing in hospital corridor holding police file, looking skeptical under dim light"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "एमी घर के कैमरों के सामने खुद को रस्सियों से बांधकर देसी द्वारा किडनैप होने का झूठा नाटक रचती है। वह देसी को अपने जाल में फंसाती है और अंतरंग पलों के दौरान अचानक उसका गला काट देती है। खून से सनी हुई एमी अपने घर वापस पहुंचती है और मीडिया के सामने बेहोश होकर निक की बाहों में गिर जाती है। पूरी दुनिया मान लेती है कि देसी ने उसका अपहरण किया था, और निक पर लगे सारे इल्जाम हट जाते हैं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जासूस बोनी को एमी की झूठी कहानी पर पूरा शक होता है, पर एमी उस पर नाकामी का आरोप मढ़ देती है।",
+          "stock_queries": [
+            "detective questioning",
+            "hospital interview"
+          ],
+          "image_prompts": [
+            "medium shot of a middle-aged female detective, tired eyes, trench coat, confronting woman in hospital room",
+            "medium shot of a woman in her early 30s, slender, blonde hair, staring defiantly from hospital bed"
+          ],
+          "characters_in_scene": [
+            "Rhonda Boney",
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "सबूतों की कमी के चलते एफबीआई इस केस को बंद कर देती है, जिससे जासूस बोनी बेबस रह जाती है।",
+          "stock_queries": [
+            "case file closed",
+            "detective walking away"
+          ],
+          "image_prompts": [
+            "manila case folder stamped with CLOSED in red ink resting on dark police desk",
+            "medium shot of a middle-aged female detective, tired eyes, trench coat, walking down dark empty precinct hallway"
+          ],
+          "characters_in_scene": [
+            "Rhonda Boney"
+          ]
+        },
+        {
+          "text": "बंद कमरे में एमी निक को बताती है कि उसने देसी को मारकर निक के लिए ही यह सारा खेल खेला।",
+          "stock_queries": [
+            "tense couple whisper",
             "dark bedroom night"
           ],
           "image_prompts": [
-            "a man in his late 30s, blonde hair, beige suit jacket, holding a framed photograph in a shadowed room",
-            "silhouette of a woman standing near a window at night, cold moonlight casting long deep shadows"
+            "medium shot of a woman in her early 30s, slender, blonde hair, whispering with chilling calm near man ear",
+            "medium shot of a man in his late 30s, athletic build, staring in pure terror and disgust in dark bedroom"
           ],
           "characters_in_scene": [
-            "Leonard"
+            "Amy Dunne",
+            "Nick Dunne"
           ]
         },
         {
-          "text": "एक खौफनाक रात दो नकाबपोश दरिंदों ने उसके घर में घुसकर उसकी पत्नी पर जानलेवा हमला किया था।",
+          "text": "निक यह खौफनाक सच अपने वकील और पुलिस को बताता है, लेकिन बिना सबूत कोई उसकी मदद नहीं कर पाता।",
           "stock_queries": [
-            "broken door glass",
-            "dark hallway silhouette"
+            "desperate man",
+            "lawyer discussion"
           ],
           "image_prompts": [
-            "two dark shadowy intruders entering a suburban home at night, silhouettes against street lamps outside",
-            "a shattered bathroom door with broken glass on the floor in cold dim ambient lighting"
+            "medium shot of a man in his late 30s, athletic build, holding head in hands at lawyer office table",
+            "lawyer packing briefcase under green banker lamp, somber expression, dark cinematic noir"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        }
+      ],
+      "narration": "जासूस बोनी को एमी की झूठी कहानी पर पूरा शक होता है, पर एमी उस पर नाकामी का आरोप मढ़ देती है। सबूतों की कमी के चलते एफबीआई इस केस को बंद कर देती है, जिससे जासूस बोनी बेबस रह जाती है। बंद कमरे में एमी निक को बताती है कि उसने देसी को मारकर निक के लिए ही यह सारा खेल खेला। निक यह खौफनाक सच अपने वकील और पुलिस को बताता है, लेकिन बिना सबूत कोई उसकी मदद नहीं कर पाता।"
+    },
+    {
+      "beats": [
+        {
+          "text": "कुछ हफ्तों बाद निक हमेशा के लिए एमी को छोड़ने और उसका पर्दाफाश करने का पक्का मन बना लेता है।",
+          "stock_queries": [
+            "packing suitcase",
+            "leaving home"
+          ],
+          "image_prompts": [
+            "open leather suitcase on bedroom bed packed with clothes, man hands zipping it in dim room",
+            "silhouette of a man standing in dark doorway looking back at silent house, cold lighting"
           ],
           "characters_in_scene": []
         },
         {
-          "text": "लियोनार्ड ने एक हमलावर को तो मार गिराया, लेकिन दूसरे ने उसके सिर पर भारी वार कर दिया।",
+          "text": "तभी एमी खुलासा करती है कि उसने फर्टिलिटी क्लीनिक में रखे निक के स्पर्म से खुद को सच में प्रेग्नेंट कर लिया है।",
           "stock_queries": [
-            "crime scene chalk",
-            "man lying floor"
+            "pregnancy test",
+            "clinic vial"
           ],
           "image_prompts": [
-            "a body lying still on a polished tiled floor with a fallen weapon nearby in deep noir shadows",
-            "a silhouette of a person fleeing through a dark open doorway into the rainy night"
-          ],
-          "characters_in_scene": []
-        },
-        {
-          "text": "पुलिस ने दूसरे हमलावर की बात खारिज कर दी, पर लियोनार्ड मानता है कि उसका नाम जॉन जी है।",
-          "stock_queries": [
-            "police report document",
-            "police siren light"
-          ],
-          "image_prompts": [
-            "official police incident reports and typed documents lying under a harsh desk lamp in an office",
-            "a man in his late 30s, blonde hair, beige suit jacket, clutching his head in frustration inside a shadowy room"
+            "medium shot of a woman in her early 30s, slender, blonde hair, holding positive pregnancy test with triumphant smirk",
+            "white pregnancy test showing two bold red lines lying on dark modern vanity table"
           ],
           "characters_in_scene": [
-            "Leonard"
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "निक गुस्से से कांप उठता है, लेकिन अपने अजन्मे बच्चे की खातिर वह उस शैतानी बीवी के साथ रहने को मजबूर हो जाता है।",
+          "stock_queries": [
+            "furious man",
+            "trapped expression"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s, athletic build, gripping bathroom sink staring at his reflection in horror",
+            "broken bathroom mirror reflection showing shattered image of desperate man, dramatic rim lighting"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne"
+          ]
+        },
+        {
+          "text": "टीवी कैमरों के सामने दोनों मुस्कुराते हुए दुनिया को नए बच्चे के आने की झूठी खुशखबरी सुनाते हैं।",
+          "stock_queries": [
+            "couple television interview",
+            "fake smiles"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s and a woman in her early 30s, sitting on living room sofa smiling falsely at television camera",
+            "television broadcast monitor showing smiling couple surrounded by studio lights, cold eerie undertone"
+          ],
+          "characters_in_scene": [
+            "Nick Dunne",
+            "Amy Dunne"
+          ]
+        },
+        {
+          "text": "क्या निक कभी इस खूनी रिश्ते के पिंजरे से निकल पाएगा, अपनी राय कमेंट करें और डिटेक्टिव सिनेमा को सब्सक्राइब करें।",
+          "stock_queries": [
+            "woman looking camera",
+            "mysterious portrait"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in her early 30s, slender, blonde hair, resting head on husband chest while looking coldly at camera",
+            "dark empty living room after interview, lights switched off, faint eerie moonlight on sofa"
+          ],
+          "characters_in_scene": [
+            "Amy Dunne"
           ]
         }
       ],
-      "narration": "लियोनार्ड की जिंदगी का अब सिर्फ एक ही मकसद है, अपनी बेकसूर पत्नी की हत्या का खूनी बदला। एक खौफनाक रात दो नकाबपोश दरिंदों ने उसके घर में घुसकर उसकी पत्नी पर जानलेवा हमला किया था। लियोनार्ड ने एक हमलावर को तो मार गिराया, लेकिन दूसरे ने उसके सिर पर भारी वार कर दिया। पुलिस ने दूसरे हमलावर की बात खारिज कर दी, पर लियोनार्ड मानता है कि उसका नाम जॉन जी है।"
-    },
-    {
-      "beats": [
-        {
-          "text": "लियोनार्ड को अपने इंश्योरेंस कंपनी के दिनों का सैमी जंकिस नाम का एक लाचार मरीज याद आता है।",
-          "stock_queries": [
-            "hospital room chair",
-            "medical files folder"
-          ],
-          "image_prompts": [
-            "an elderly man in plain hospital clothes sitting blankly on a chair in a muted retro room",
-            "thick Manila folders labeled with medical claims resting on a vintage dark wooden office desk"
-          ],
-          "characters_in_scene": []
-        },
-        {
-          "text": "सैमी भी नई यादें नहीं बना सकता था, लेकिन लियोनार्ड ने उसकी बीमारी को मनोवैज्ञानिक मानकर क्लेम खारिज किया था।",
-          "stock_queries": [
-            "office desk meeting",
-            "rejected rubber stamp"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, short blonde hair, wearing a clean suit, reviewing forms across an office table",
-            "a red ink rejection mark stamped across official medical papers under dim office lights"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "सैमी की दुखी पत्नी ने उसकी याददाश्त परखने के लिए उससे बार-बार इंसुलिन के इंजेक्शन लगवाए।",
-          "stock_queries": [
-            "insulin syringe needle",
-            "woman crying alone"
-          ],
-          "image_prompts": [
-            "a fragile woman sitting at a table offering her arm while hands hold an insulin syringe nearby",
-            "hands gently preparing a glass vial of medicine under soft desaturated yellow lamplight"
-          ],
-          "characters_in_scene": []
-        },
-        {
-          "text": "सैमी हर बार भूल गया और लगातार दिए गए ओवरडोज से उसकी पत्नी की दर्दनाक मौत हो गई।",
-          "stock_queries": [
-            "empty medicine bottle",
-            "unconscious woman bed"
-          ],
-          "image_prompts": [
-            "a woman slumping back onto an armchair in a desaturated 1990s living room with clock ticking",
-            "hands dropping a small glass syringe onto a floral tablecloth in slow dramatic fashion"
-          ],
-          "characters_in_scene": []
-        }
-      ],
-      "narration": "लियोनार्ड को अपने इंश्योरेंस कंपनी के दिनों का सैमी जंकिस नाम का एक लाचार मरीज याद आता है। सैमी भी नई यादें नहीं बना सकता था, लेकिन लियोनार्ड ने उसकी बीमारी को मनोवैज्ञानिक मानकर क्लेम खारिज किया था। सैमी की दुखी पत्नी ने उसकी याददाश्त परखने के लिए उससे बार-बार इंसुलिन के इंजेक्शन लगवाए। सैमी हर बार भूल गया और लगातार दिए गए ओवरडोज से उसकी पत्नी की दर्दनाक मौत हो गई।"
-    },
-    {
-      "beats": [
-        {
-          "text": "लियोनार्ड एक वीरान मोटल में रुककर फोन पर किसी अनजान कॉलर से लगातार बातें करता रहता है।",
-          "stock_queries": [
-            "rotary phone table",
-            "motel bed night"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, sitting on a motel bed holding a black telephone receiver",
-            "a black vintage telephone sitting on a nightstand with coiled wire stretching across dark floorboards"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "वह हर मिलने वाले शख्स की पोलरॉइड तस्वीर खींचता है और उस पर अपनी टिप्पणियां लिखता है।",
-          "stock_queries": [
-            "polaroid photo drying",
-            "pen writing note"
-          ],
-          "image_prompts": [
-            "hands holding a developing white border instant photo showing a silhouette, written note underneath",
-            "a man in his late 30s, blonde hair, writing notes on the bottom of a photo in moody noir lighting"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "लियोनार्ड को पक्की खबर मिलती है कि जॉन जी की गाड़ी का एक खास लाइसेंस नंबर है।",
-          "stock_queries": [
-            "car license plate",
-            "notebook handwritten notes"
-          ],
-          "image_prompts": [
-            "close view of a dusty vintage car license plate illuminated by a single headlight beam",
-            "a man in his late 30s, athletic build, examining a handwritten plate number under a desk lamp"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "वह बिना देर किए उस लाइसेंस नंबर को सीधे अपने शरीर पर हमेशा के लिए टैटू करवा लेता है।",
-          "stock_queries": [
-            "tattoo parlor chair",
-            "dark tattoo studio"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, athletic build, sitting back in a dark vintage tattoo parlor chair",
-            "tattoo gun needle vibrating close to tattooed skin in high contrast shadowy noir style"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        }
-      ],
-      "narration": "लियोनार्ड एक वीरान मोटल में रुककर फोन पर किसी अनजान कॉलर से लगातार बातें करता रहता है। वह हर मिलने वाले शख्स की पोलरॉइड तस्वीर खींचता है और उस पर अपनी टिप्पणियां लिखता है। लियोनार्ड को पक्की खबर मिलती है कि जॉन जी की गाड़ी का एक खास लाइसेंस नंबर है। वह बिना देर किए उस लाइसेंस नंबर को सीधे अपने शरीर पर हमेशा के लिए टैटू करवा लेता है।"
-    },
-    {
-      "beats": [
-        {
-          "text": "अपनी जेब में मिली एक पर्ची के सहारे लियोनार्ड नैटली नाम की एक बारटेंडर से मिलने पहुंचता है।",
-          "stock_queries": [
-            "bar counter night",
-            "neon bar sign"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, beige suit jacket, walking into a smoky dimly lit roadside bar",
-            "a woman in her early 30s, dark hair tied back, black bartender shirt, wiping a dark counter"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Natalie"
-          ]
-        },
-        {
-          "text": "नैटली उसे अपने लापता बॉयफ्रेंड जिमी ग्रांट्ज़ के महंगे कपड़ों में देखकर पूरी तरह चौंक जाती है।",
-          "stock_queries": [
-            "woman looking surprised",
-            "vintage suit jacket"
-          ],
-          "image_prompts": [
-            "a woman in her early 30s, dark hair, staring with suspicious weary eyes across the bar",
-            "a man in his late 30s, wearing an oversized tailored dark stylish suit coat in a tavern"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Natalie"
-          ]
-        },
-        {
-          "text": "नैटली चालाकी से उसकी बीमारी समझ जाती है और उसे उकसाकर अपने ऊपर हाथ उठाने पर मजबूर करती है।",
-          "stock_queries": [
-            "tense argument indoors",
-            "glass smashing floor"
-          ],
-          "image_prompts": [
-            "a woman in her early 30s, dark hair, shouting in a tense dimly lit living room doorway",
-            "a man in his late 30s, short blonde hair, looking terrified at his own raised hands in the shadows"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Natalie"
-          ]
-        },
-        {
-          "text": "कुछ देर बाद वह बाहर से रोते हुए लौटती है और अपनी चोटों का इल्जाम डॉड नाम के शख्स पर लगाती है।",
-          "stock_queries": [
-            "woman bruised face",
-            "door opening shadow"
-          ],
-          "image_prompts": [
-            "a woman in her early 30s, dark hair, showing fresh red bruises on her cheek, weeping softly",
-            "a man in his late 30s, blonde hair, beige suit jacket, looking shocked and sympathetic at her injuries"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Natalie"
-          ]
-        }
-      ],
-      "narration": "अपनी जेब में मिली एक पर्ची के सहारे लियोनार्ड नैटली नाम की एक बारटेंडर से मिलने पहुंचता है। नैटली उसे अपने लापता बॉयफ्रेंड जिमी ग्रांट्ज़ के महंगे कपड़ों में देखकर पूरी तरह चौंक जाती है। नैटली चालाकी से उसकी बीमारी समझ जाती है और उसे उकसाकर अपने ऊपर हाथ उठाने पर मजबूर करती है। कुछ देर बाद वह बाहर से रोते हुए लौटती है और अपनी चोटों का इल्जाम डॉड नाम के शख्स पर लगाती है।"
-    },
-    {
-      "beats": [
-        {
-          "text": "नैटली बताती है कि डॉड जिमी के खोए हुए पैसों के लिए उसे लगातार धमकियां दे रहा है।",
-          "stock_queries": [
-            "money envelope table",
-            "whispering secret shadow"
-          ],
-          "image_prompts": [
-            "a woman in her early 30s, weary eyes, handing a scribbled address slip over a table",
-            "a man in his late 30s, blonde hair, looking down with determination in deep cinematic lighting"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Natalie"
-          ]
-        },
-        {
-          "text": "लियोनार्ड नैटली की मदद करने का वादा करता है, लेकिन सड़क पर डॉड उस पर गोलियां चला देता है।",
-          "stock_queries": [
-            "car chasing street",
-            "gun muzzle flash"
-          ],
-          "image_prompts": [
-            "a classic sedan speeding down a deserted suburban street at dusk with squealing tires",
-            "silhouette of an angry driver leaning out of a car window pointing a gun in the evening"
-          ],
-          "characters_in_scene": []
-        },
-        {
-          "text": "लियोनार्ड किसी तरह जान बचाकर डॉड के होटल के कमरे में घुसता है और उस पर घात लगा देता है।",
-          "stock_queries": [
-            "hotel room door",
-            "gun pointed shadow"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, short blonde hair, hiding behind a hotel bathroom door in deep shadows",
-            "silhouette of a man tied up on a motel chair in cold cinematic chiaroscuro light"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "वह अपने मददगार साथी टेडी को बुलाता है और दोनों मिलकर डॉड को धमकाकर शहर से बाहर भगा देते हैं।",
-          "stock_queries": [
-            "night road car",
-            "two men walking"
-          ],
-          "image_prompts": [
-            "a man in his 40s, mustache, aviator glasses, brown leather jacket, talking tensely by a parked car",
-            "a dark highway at night with car taillights fading into the distant cold fog"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Teddy"
-          ]
-        }
-      ],
-      "narration": "नैटली बताती है कि डॉड जिमी के खोए हुए पैसों के लिए उसे लगातार धमकियां दे रहा है। लियोनार्ड नैटली की मदद करने का वादा करता है, लेकिन सड़क पर डॉड उस पर गोलियां चला देता है। लियोनार्ड किसी तरह जान बचाकर डॉड के होटल के कमरे में घुसता है और उस पर घात लगा देता है। वह अपने मददगार साथी टेडी को बुलाता है और दोनों मिलकर डॉड को धमकाकर शहर से बाहर भगा देते हैं।"
-    },
-    {
-      "beats": [
-        {
-          "text": "टेडी लियोनार्ड को सावधान करता है कि नैटली एक बेहद शातिर औरत है और उस पर कभी भरोसा मत करना।",
-          "stock_queries": [
-            "men arguing night",
-            "car dashboard night"
-          ],
-          "image_prompts": [
-            "a man in his 40s, mustache, aviator glasses, leaning through a car window giving a stern warning",
-            "a man in his late 30s, short blonde hair, listening quietly inside the driver seat with cold expression"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Teddy"
-          ]
-        },
-        {
-          "text": "लेकिन लियोनार्ड को अपनी ही जेब से एक पुरानी तस्वीर मिलती है, जिस पर लिखा था टेडी के झूठ पर यकीन मत करना।",
-          "stock_queries": [
-            "holding polaroid photo",
-            "warning note paper"
-          ],
-          "image_prompts": [
-            "close view of hands holding an instant photo of a smiling man with handwritten warning words below",
-            "a man in his late 30s, blonde hair, staring suspiciously at the photo under a dim streetlamp"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "नैटली एहसान चुकाते हुए सरकारी डेटाबेस से उस जॉन जी की लाइसेंस प्लेट की पूरी जानकारी निकाल कर लाती है।",
-          "stock_queries": [
-            "computer screen data",
-            "driver license card"
-          ],
-          "image_prompts": [
-            "a woman in her early 30s, dark hair, passing an official identification document across a dark desk",
-            "close view of an official driver license document sitting on a polished wooden counter"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Natalie"
-          ]
-        },
-        {
-          "text": "उस ड्राइविंग लाइसेंस पर कातिल का पूरा नाम जॉन एडवर्ड गैमेल लिखा था, जो असल में टेडी का ही असली नाम है।",
-          "stock_queries": [
-            "magnifying glass text",
-            "shocked expression face"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, short blonde hair, staring in shock at an ID card with matching letters",
-            "the official driving license clearly displaying a photograph of a man with mustache and aviator glasses"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        }
-      ],
-      "narration": "टेडी लियोनार्ड को सावधान करता है कि नैटली एक बेहद शातिर औरत है और उस पर कभी भरोसा मत करना। लेकिन लियोनार्ड को अपनी ही जेब से एक पुरानी तस्वीर मिलती है, जिस पर लिखा था टेडी के झूठ पर यकीन मत करना। नैटली एहसान चुकाते हुए सरकारी डेटाबेस से उस जॉन जी की लाइसेंस प्लेट की पूरी जानकारी निकाल कर लाती है। उस ड्राइविंग लाइसेंस पर कातिल का पूरा नाम जॉन एडवर्ड गैमेल लिखा था, जो असल में टेडी का ही असली नाम है।"
-    },
-    {
-      "beats": [
-        {
-          "text": "अपने सारे सबूतों और पुराने नोट्स को मिलाकर लियोनार्ड को पूरा भरोसा हो जाता है कि टेडी ही उसकी पत्नी का कातिल है।",
-          "stock_queries": [
-            "notes pinned wall",
-            "man holding gun"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, beige suit jacket, checking a loaded black handgun in shadows",
-            "shadows stretching across a motel wall covered in pinned polaroid prints and arrows"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "वह टेडी को अपनी कार में बिठाकर शहर के बाहर एक सुनसान खंडहर जैसी फैक्ट्री में ले जाता है।",
-          "stock_queries": [
-            "abandoned warehouse exterior",
-            "vintage car driving"
-          ],
-          "image_prompts": [
-            "a dark vintage sedan parked outside a massive rusted abandoned warehouse in gloomy daylight",
-            "a man in his 40s, aviator glasses, brown leather jacket, walking inside a cavernous derelict building"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Teddy"
-          ]
-        },
-        {
-          "text": "टेडी कुछ समझ पाता, उससे पहले ही लियोनार्ड उसके सिर पर पिस्तौल तानकर सीधे गोली मार देता है।",
-          "stock_queries": [
-            "gun fired darkness",
-            "falling body silhouette"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, beige suit jacket, aiming a gun forward with cold intense eyes",
-            "silhouette of a man collapsing backwards onto a dust-covered concrete warehouse floor"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "लियोनार्ड टेडी की लाश की एक पोलरॉइड तस्वीर खींचता है, ठीक वहीं से जहां से इस फिल्म की शुरुआत हुई थी।",
-          "stock_queries": [
-            "polaroid photo developing",
-            "dead body floor"
-          ],
-          "image_prompts": [
-            "hands holding a freshly clicked polaroid camera spitting out a white film sheet in the dusty air",
-            "a white photo slowly developing color on a dark dirty industrial warehouse floor"
-          ],
-          "characters_in_scene": []
-        }
-      ],
-      "narration": "अपने सारे सबूतों और पुराने नोट्स को मिलाकर लियोनार्ड को पूरा भरोसा हो जाता है कि टेडी ही उसकी पत्नी का कातिल है। वह टेडी को अपनी कार में बिठाकर शहर के बाहर एक सुनसान खंडहर जैसी फैक्ट्री में ले जाता है। टेडी कुछ समझ पाता, उससे पहले ही लियोनार्ड उसके सिर पर पिस्तौल तानकर सीधे गोली मार देता है। लियोनार्ड टेडी की लाश की एक पोलरॉइड तस्वीर खींचता है, ठीक वहीं से जहां से इस फिल्म की शुरुआत हुई थी।"
-    },
-    {
-      "beats": [
-        {
-          "text": "लेकिन अब कहानी अपने सबसे बड़े और खौफनाक राज की तरफ मुड़ती है, जो इस कत्ल से ठीक पहले हुआ था।",
-          "stock_queries": [
-            "turning film reel",
-            "dark corridor shadow"
-          ],
-          "image_prompts": [
-            "a long desaturated industrial corridor with shadows, dust motes floating in shafts of harsh sunlight",
-            "a man in his late 30s, blonde hair, walking through an empty warehouse with a tense posture"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "असल में टेडी एक अंडरकवर पुलिस वाला था, जिसने लियोनार्ड को जिमी ग्रांट्ज़ नाम के ड्रग डीलर के पीछे भेजा था।",
-          "stock_queries": [
-            "police badge desk",
-            "abandoned factory floor"
-          ],
-          "image_prompts": [
-            "a man in his 40s, mustache, brown leather jacket, holding a police badge inside a shadowy vehicle",
-            "a man in his 30s, slicked dark hair, sharp features, dark suit, stepping into an abandoned warehouse"
-          ],
-          "characters_in_scene": [
-            "Teddy",
-            "Jimmy"
-          ]
-        },
-        {
-          "text": "टेडी ने लियोनार्ड को झूठा यकीन दिलाया था कि यह जिमी ही उसकी पत्नी का असली कातिल जॉन जी है।",
-          "stock_queries": [
-            "men confrontation warehouse",
-            "shadowy figures talking"
-          ],
-          "image_prompts": [
-            "a man in his 30s, dark suit, looking terrified as another figure steps from the warehouse shadows",
-            "two high-contrast silhouettes facing each other inside an eerie decaying industrial plant"
-          ],
-          "characters_in_scene": [
-            "Jimmy"
-          ]
-        },
-        {
-          "text": "लियोनार्ड ने बिना कोई मौका दिए उस सुनसान गोदाम में जिमी पर हमला किया और उसका गला घोंट दिया।",
-          "stock_queries": [
-            "struggle floor darkness",
-            "hands gripping throat"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, struggling on the ground against a man in a dark suit",
-            "a man in his 30s, dark suit, lying still on a dusty concrete floor in cold cinematic light"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Jimmy"
-          ]
-        }
-      ],
-      "narration": "लेकिन अब कहानी अपने सबसे बड़े और खौफनाक राज की तरफ मुड़ती है, जो इस कत्ल से ठीक पहले हुआ था। असल में टेडी एक अंडरकवर पुलिस वाला था, जिसने लियोनार्ड को जिमी ग्रांट्ज़ नाम के ड्रग डीलर के पीछे भेजा था। टेडी ने लियोनार्ड को झूठा यकीन दिलाया था कि यह जिमी ही उसकी पत्नी का असली कातिल जॉन जी है। लियोनार्ड ने बिना कोई मौका दिए उस सुनसान गोदाम में जिमी पर हमला किया और उसका गला घोंट दिया।"
-    },
-    {
-      "beats": [
-        {
-          "text": "जिमी के कपड़े बदलते वक्त मरते हुए जिमी के मुंह से सैमी का नाम फुसफुसाहट में निकलता है।",
-          "stock_queries": [
-            "man whispering dying",
-            "changing clothes room"
-          ],
-          "image_prompts": [
-            "close view of a dying man in a dark suit whispering weakly on a dirty warehouse floor",
-            "a man in his late 30s, blonde hair, freezing in shock while holding a tailored jacket"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Jimmy"
-          ]
-        },
-        {
-          "text": "लियोनार्ड चौंक जाता है कि अगर जिमी एक अनजान कातिल था, तो उसे सैमी जंकिस का नाम कैसे पता चला।",
-          "stock_queries": [
-            "confused man looking",
-            "dusty warehouse sunlight"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, short blonde hair, staring down with intense confusion and suspicion",
-            "empty warehouse interior with dramatic slanting sun rays cutting through grime and broken windows"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "तभी टेडी वहां पहुंचता है और लियोनार्ड सच उगलवाने के लिए सीधे टेडी पर अपनी बंदूक तान देता है।",
-          "stock_queries": [
-            "man pointing gun",
-            "two men argument"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, pointing a gun directly at a man in a brown leather jacket",
-            "a man in his 40s, mustache, aviator glasses, raising his hands slowly with a nervous mocking smirk"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Teddy"
-          ]
-        },
-        {
-          "text": "टेडी हंसते हुए खुलासा करता है कि लियोनार्ड अपनी पत्नी के असली कातिल को एक साल पहले ही मार चुका है।",
-          "stock_queries": [
-            "man laughing dark",
-            "police investigation photo"
-          ],
-          "image_prompts": [
-            "a man in his 40s, aviator glasses, brown leather jacket, laughing smugly inside the warehouse",
-            "a vintage faded instant photo showing a smiling blonde man pointing proudly to his unmarked chest"
-          ],
-          "characters_in_scene": [
-            "Teddy"
-          ]
-        }
-      ],
-      "narration": "जिमी के कपड़े बदलते वक्त मरते हुए जिमी के मुंह से सैमी का नाम फुसफुसाहट में निकलता है। लियोनार्ड चौंक जाता है कि अगर जिमी एक अनजान कातिल था, तो उसे सैमी जंकिस का नाम कैसे पता चला। तभी टेडी वहां पहुंचता है और लियोनार्ड सच उगलवाने के लिए सीधे टेडी पर अपनी बंदूक तान देता है। टेडी हंसते हुए खुलासा करता है कि लियोनार्ड अपनी पत्नी के असली कातिल को एक साल पहले ही मार चुका है।"
-    },
-    {
-      "beats": [
-        {
-          "text": "टेडी ने ही एक साल पहले उस असली कातिल को ढूंढकर लियोनार्ड का बदला पूरा करवाया था।",
-          "stock_queries": [
-            "old crime scene",
-            "two men handshake"
-          ],
-          "image_prompts": [
-            "silhouette of two men standing over a solved crime scene in an old rainy alleyway",
-            "a man in his 40s, mustache, brown leather jacket, showing an old photograph to the camera"
-          ],
-          "characters_in_scene": [
-            "Teddy"
-          ]
-        },
-        {
-          "text": "लेकिन अपनी अजीब बीमारी की वजह से लियोनार्ड अपना वह बदला और उस कातिल की मौत सब कुछ भूल गया।",
-          "stock_queries": [
-            "man holding head",
-            "empty dark room"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, gripping his temples in absolute agony and disbelief",
-            "a solitary figure surrounded by total darkness, illuminated only by a single harsh overhead spotlight"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "टेडी लियोनार्ड की इस भूलने की कमजोरी का फायदा उठाकर बेकसूर ड्रग डीलरों को मरवाता और उनके पैसे लूटता रहा।",
-          "stock_queries": [
-            "bag full money",
-            "shadowy corrupt deal"
-          ],
-          "image_prompts": [
-            "hands unzipping a duffel bag filled with stacks of cash inside the trunk of a car",
-            "a man in his 40s, aviator glasses, smirking while leaning against a car filled with stolen loot"
-          ],
-          "characters_in_scene": [
-            "Teddy"
-          ]
-        },
-        {
-          "text": "इसके बाद टेडी वह खौफनाक सच बोलता है, जिसने लियोनार्ड के पैरों तले से जमीन खिसका दी।",
-          "stock_queries": [
-            "shocked man shadow",
-            "whispering revelation"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, face pale with horror in deep dramatic noir shadows",
-            "a man in his 40s, leather jacket, speaking coldly with dark empty eyes in the background"
-          ],
-          "characters_in_scene": [
-            "Leonard",
-            "Teddy"
-          ]
-        }
-      ],
-      "narration": "टेडी ने ही एक साल पहले उस असली कातिल को ढूंढकर लियोनार्ड का बदला पूरा करवाया था। लेकिन अपनी अजीब बीमारी की वजह से लियोनार्ड अपना वह बदला और उस कातिल की मौत सब कुछ भूल गया। टेडी लियोनार्ड की इस भूलने की कमजोरी का फायदा उठाकर बेकसूर ड्रग डीलरों को मरवाता और उनके पैसे लूटता रहा। इसके बाद टेडी वह खौफनाक सच बोलता है, जिसने लियोनार्ड के पैरों तले से जमीन खिसका दी।"
-    },
-    {
-      "beats": [
-        {
-          "text": "लियोनार्ड की पत्नी उस रात के हमले में मरी ही नहीं थी, वह उस हमले से जिंदा बच गई थी।",
-          "stock_queries": [
-            "woman hospital bed",
-            "heart rate monitor"
-          ],
-          "image_prompts": [
-            "silhouette of a woman lying recovering in a dimly lit hospital room with faint moonlight",
-            "a soft vintage medical room scene showing quiet shadows and bandages"
-          ],
-          "characters_in_scene": []
-        },
-        {
-          "text": "लियोनार्ड की पत्नी खुद डायबिटिक थी, और लियोनार्ड ने ही बार-बार भूलकर उसे इंसुलिन की जानलेवा ओवरडोज दी थी।",
-          "stock_queries": [
-            "insulin injection bedside",
-            "crying husband bed"
-          ],
-          "image_prompts": [
-            "hands holding an insulin syringe over a resting woman in a shadowy suburban bedroom",
-            "a man in his late 30s, short blonde hair, sitting beside a bed with his head buried in his hands"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "सैमी जंकिस की कोई पत्नी नहीं थी, लियोनार्ड ने अपने असहनीय गुनाह को छुपाने के लिए यह झूठी कहानी गढ़ी थी।",
-          "stock_queries": [
-            "shattered glass mirror",
-            "alone mental hospital"
-          ],
-          "image_prompts": [
-            "a lone elderly man sitting in an institution hallway, surrounded by cold blue desaturated lighting",
-            "a cracked reflection of a blonde man staring blankly into broken glass shards"
-          ],
-          "characters_in_scene": []
-        },
-        {
-          "text": "लियोनार्ड खुद अपनी पत्नी का असली हत्यारा था, लेकिन उसका दिमाग इस भयानक सच को स्वीकार नहीं कर सका।",
-          "stock_queries": [
-            "man crying darkness",
-            "silhouette guilt pain"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, looking upward with tears of rage and guilt in dark cinematic lighting",
-            "a shadowy figure kneeling on the cold floor of an abandoned building in deep noir despair"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        }
-      ],
-      "narration": "लियोनार्ड की पत्नी उस रात के हमले में मरी ही नहीं थी, वह उस हमले से जिंदा बच गई थी। लियोनार्ड की पत्नी खुद डायबिटिक थी, और लियोनार्ड ने ही बार-बार भूलकर उसे इंसुलिन की जानलेवा ओवरडोज दी थी। सैमी जंकिस की कोई पत्नी नहीं थी, लियोनार्ड ने अपने असहनीय गुनाह को छुपाने के लिए यह झूठी कहानी गढ़ी थी। लियोनार्ड खुद अपनी पत्नी का असली हत्यारा था, लेकिन उसका दिमाग इस भयानक सच को स्वीकार नहीं कर सका।"
-    },
-    {
-      "beats": [
-        {
-          "text": "टेडी की यह कड़वी हकीकत सुनकर लियोनार्ड खुद की बनाई हुई पहचान को बचाने के लिए एक खौफनाक फैसला लेता है।",
-          "stock_queries": [
-            "burning paper flame",
-            "man looking angry"
-          ],
-          "image_prompts": [
-            "a man in his late 30s, blonde hair, beige suit jacket, clenching his jaw with cold dark resolve",
-            "a lighter flame touching the corner of an instant polaroid photo in deep darkness"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "वह जिंदा रहने और एक मकसद पाने के लिए जानबूझकर खुद से ही सबसे बड़ा झूठ बोलने का फैसला करता है।",
-          "stock_queries": [
-            "flames burning photo",
-            "walking to car"
-          ],
-          "image_prompts": [
-            "an instant photo of a smiling man curling into black ash on a gravel ground under flames",
-            "a man in his late 30s, short blonde hair, watching photos burn without any expression"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "वह टेडी की गाड़ी का नंबर अपनी डायरी में लिख लेता है, ताकि वह खुद टेडी को अपनी पत्नी का कातिल मान सके।",
-          "stock_queries": [
-            "hand writing notes",
-            "car bumper license"
-          ],
-          "image_prompts": [
-            "hands furiously scribbling a car license plate number onto a slip of paper inside a car",
-            "a man in his late 30s, beige suit jacket, writing a deliberate note with cold precision"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "वह टेडी की तस्वीर पर लिख देता है कि इसके झूठ पर कभी यकीन मत करना, और टैटू की दुकान की तरफ बढ़ जाता है।",
-          "stock_queries": [
-            "writing on polaroid",
-            "driving car dusk"
-          ],
-          "image_prompts": [
-            "hands writing the words do not trust his lies across the bottom of an instant photo",
-            "a man in his late 30s, blonde hair, driving a vintage car down an empty road toward city neon lights"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        }
-      ],
-      "narration": "टेडी की यह कड़वी हकीकत सुनकर लियोनार्ड खुद की बनाई हुई पहचान को बचाने के लिए एक खौफनाक फैसला लेता है। वह जिंदा रहने और एक मकसद पाने के लिए जानबूझकर खुद से ही सबसे बड़ा झूठ बोलने का फैसला करता है। वह टेडी की गाड़ी का नंबर अपनी डायरी में लिख लेता है, ताकि वह खुद टेडी को अपनी पत्नी का कातिल मान सके। वह टेडी की तस्वीर पर लिख देता है कि इसके झूठ पर कभी यकीन मत करना, और टैटू की दुकान की तरफ बढ़ जाता है।"
-    },
-    {
-      "beats": [
-        {
-          "text": "लियोनार्ड ने खुद को एक ऐसे अंतहीन चक्रव्यूह में झोंक दिया, जहां वह हर बार एक नए जॉन जी को मारकर सुकून ढूंढेगा।",
-          "stock_queries": [
-            "endless road night",
-            "neon lights reflection"
-          ],
-          "image_prompts": [
-            "a dark highway at night with wet asphalt reflecting neon road signs into the infinite horizon",
-            "a man in his late 30s, blonde hair, looking through a rain-streaked car windshield in deep thought"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "उसका यह बदला न्याय नहीं, बल्कि अपनी ही पत्नी की मौत के गुनाह से भागने का एक खूनी फरेब था।",
-          "stock_queries": [
-            "dark silhouette street",
-            "shadows cold night"
-          ],
-          "image_prompts": [
-            "a solitary silhouette standing under a dim streetlamp in heavy cinematic fog",
-            "close view of tattoos covering skin, faded words telling a manufactured tragic tale"
-          ],
-          "characters_in_scene": []
-        },
-        {
-          "text": "क्या लियोनार्ड का खुद को खुश रखने के लिए यह झूठ बोलना सही था, अपनी राय कमेंट्स में जरूर बताइए।",
-          "stock_queries": [
-            "movie theater screen",
-            "man thinking dark"
-          ],
-          "image_prompts": [
-            "a vintage cinema auditorium with red seats facing a glowing blank screen casting soft light",
-            "a man in his late 30s, short blonde hair, looking back one last time from car rearview mirror"
-          ],
-          "characters_in_scene": [
-            "Leonard"
-          ]
-        },
-        {
-          "text": "ऐसी ही दिमाग की नसें हिला देने वाली सस्पेंस फिल्मों की कहानियों के लिए डिटेक्टिव सिनेमा को सब्सक्राइब कीजिए।",
-          "stock_queries": [
-            "film studio light",
-            "detective office vintage"
-          ],
-          "image_prompts": [
-            "a classic noir detective office desk with a vintage typewriter, magnifying glass and warm lamp glow",
-            "a dark moody cinema room with dramatic neon blue and amber atmospheric lighting"
-          ],
-          "characters_in_scene": []
-        }
-      ],
-      "narration": "लियोनार्ड ने खुद को एक ऐसे अंतहीन चक्रव्यूह में झोंक दिया, जहां वह हर बार एक नए जॉन जी को मारकर सुकून ढूंढेगा। उसका यह बदला न्याय नहीं, बल्कि अपनी ही पत्नी की मौत के गुनाह से भागने का एक खूनी फरेब था। क्या लियोनार्ड का खुद को खुश रखने के लिए यह झूठ बोलना सही था, अपनी राय कमेंट्स में जरूर बताइए। ऐसी ही दिमाग की नसें हिला देने वाली सस्पेंस फिल्मों की कहानियों के लिए डिटेक्टिव सिनेमा को सब्सक्राइब कीजिए।"
+      "narration": "कुछ हफ्तों बाद निक हमेशा के लिए एमी को छोड़ने और उसका पर्दाफाश करने का पक्का मन बना लेता है। तभी एमी खुलासा करती है कि उसने फर्टिलिटी क्लीनिक में रखे निक के स्पर्म से खुद को सच में प्रेग्नेंट कर लिया है। निक गुस्से से कांप उठता है, लेकिन अपने अजन्मे बच्चे की खातिर वह उस शैतानी बीवी के साथ रहने को मजबूर हो जाता है। टीवी कैमरों के सामने दोनों मुस्कुराते हुए दुनिया को नए बच्चे के आने की झूठी खुशखबरी सुनाते हैं। क्या निक कभी इस खूनी रिश्ते के पिंजरे से निकल पाएगा, अपनी राय कमेंट करें और डिटेक्टिव सिनेमा को सब्सक्राइब करें।"
     }
   ],
-  "movie": "Memento (film)",
+  "movie": "Gone Girl (film)",
   "kind": "long"
 }
