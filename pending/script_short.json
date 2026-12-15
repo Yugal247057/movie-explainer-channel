@@ -1,0 +1,144 @@
+{
+  "title": "Drishyam Movie Explained: Secret Buried Under Police Station",
+  "description": "How did a 4th grade dropout cable operator outsmart an entire state police force? Discover the shocking cover-up and brilliant alibi created by Vijay Salgaonkar to protect his family in Drishyam. Watch the full breakdown on Detective Cinema.\n\n#Drishyam #DrishyamMovie #MovieExplainedInHindi #CrimeThriller #DetectiveCinema",
+  "tags": [
+    "Drishyam",
+    "Drishyam explained",
+    "Drishyam movie explained in hindi",
+    "Detective Cinema",
+    "crime thriller movie",
+    "suspense thriller",
+    "movie shorts",
+    "hindi movie explained",
+    "thriller breakdown",
+    "police investigation"
+  ],
+  "thumbnail_prompt": "cinematic dark police station construction floor on the right side with glowing blue and gold rim light, deep pitch black empty space on the left side, noir atmosphere",
+  "thumbnail_hook": "WHERE IS THE BODY?",
+  "thumbnail_hook_hi": "लाश कहाँ छिपाई?",
+  "music_mood": "suspense",
+  "characters": [
+    {
+      "name": "Vijay",
+      "look": "man in his late 30s, slight stubble, simple striped shirt, lean build, determined look"
+    },
+    {
+      "name": "Meera",
+      "look": "woman in her 40s, sharp features, police uniform with badges, intense piercing eyes"
+    },
+    {
+      "name": "Anju",
+      "look": "young teenage girl, simple salwar suit, anxious expression"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "क्या कोई मामूली केबल वाला मर्डर छिपाकर पुलिस को हरा सकता है, जैसा दृश्यम फिल्म में हुआ?",
+          "stock_queries": [
+            "cable wire pole",
+            "police siren night"
+          ],
+          "image_prompts": [
+            "man in his late 30s, simple striped shirt, climbing a wooden ladder near tangled cable wires, moody rainy evening",
+            "dark foggy street at night with flashing blue and red police beacon lights reflected on wet asphalt"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "आईजी का बेटा अनजू को ब्लैकमेल कर रहा था, तभी अनजाने में लोहे की रॉड से उसकी मौत हो गई।",
+          "stock_queries": [
+            "metal rod ground",
+            "dark backyard night"
+          ],
+          "image_prompts": [
+            "young teenage girl, simple salwar suit, standing frozen in shock holding an iron pipe in a dim backyard",
+            "silhouette of a body lying on wet soil beside a garden shovel in the dark rain"
+          ],
+          "characters_in_scene": [
+            "Anju"
+          ]
+        },
+        {
+          "text": "परिवार को फांसी से बचाने के लिए विजय ने फिल्मों से सीखकर एक सॉलिड और पक्का बहाना तैयार किया।",
+          "stock_queries": [
+            "movie projector beam",
+            "writing notes night"
+          ],
+          "image_prompts": [
+            "man in his late 30s, simple striped shirt, sitting inside a dark room watching glowing film projector beam",
+            "hands holding bus tickets and hotel bills under a warm desk lamp in a shadowy room"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        }
+      ],
+      "narration": "क्या कोई मामूली केबल वाला मर्डर छिपाकर पुलिस को हरा सकता है, जैसा दृश्यम फिल्म में हुआ? आईजी का बेटा अनजू को ब्लैकमेल कर रहा था, तभी अनजाने में लोहे की रॉड से उसकी मौत हो गई। परिवार को फांसी से बचाने के लिए विजय ने फिल्मों से सीखकर एक सॉलिड और पक्का बहाना तैयार किया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उसने दो और तीन अक्टूबर का ऐसा खेल रचा कि सारे होटल और बस वाले विजय के हक में बोले।",
+          "stock_queries": [
+            "calendar page flipped",
+            "restaurant bill cash"
+          ],
+          "image_prompts": [
+            "close up of a vintage wall calendar showing october dates with moody cinematic lighting",
+            "man in his late 30s, simple striped shirt, paying money at a small cafe counter, noir shadows"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "पुलिस आईजी ने जब शक में घर का गड्ढा खुदवाया, तो लाश के बदले सिर्फ सड़ा हुआ कुत्ता निकला।",
+          "stock_queries": [
+            "police digging ground",
+            "angry crowd outdoor"
+          ],
+          "image_prompts": [
+            "woman in her 40s, sharp features, police uniform with badges, staring furious at an excavated pit in rainy yard",
+            "police officers digging deep mud with shovels surrounded by silhouettes of onlookers under storm clouds"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "सबसे बड़ा ट्विस्ट, विजय ने लाश को उसी नए पुलिस स्टेशन के फर्श के नीचे दफना दिया था।",
+          "stock_queries": [
+            "concrete floor construction",
+            "police station building"
+          ],
+          "image_prompts": [
+            "man in his late 30s, simple striped shirt, walking away from a newly paved concrete floor in construction site",
+            "exterior of an unfinished modern police station building at twilight with glowing yellow work lamps"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "इस रोंगटे खड़े करने वाले केस का पूरा सच जानने के लिए चैनल पर लंबी वीडियो जरूर देखें।",
+          "stock_queries": [
+            "film clapperboard dark",
+            "suspense corridor walking"
+          ],
+          "image_prompts": [
+            "silhouette of a man walking alone down a misty dimly lit alleyway towards a single glowing streetlight",
+            "film reel unrolling over a dark wooden table beside an old telephone under moody cinematic rim lighting"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "उसने दो और तीन अक्टूबर का ऐसा खेल रचा कि सारे होटल और बस वाले विजय के हक में बोले। पुलिस आईजी ने जब शक में घर का गड्ढा खुदवाया, तो लाश के बदले सिर्फ सड़ा हुआ कुत्ता निकला। सबसे बड़ा ट्विस्ट, विजय ने लाश को उसी नए पुलिस स्टेशन के फर्श के नीचे दफना दिया था। इस रोंगटे खड़े करने वाले केस का पूरा सच जानने के लिए चैनल पर लंबी वीडियो जरूर देखें।"
+    }
+  ],
+  "movie": "Drishyam (2015 film)",
+  "kind": "short"
+}

@@ -1,0 +1,813 @@
+{
+  "title": "Drishyam Explained: Can A 4th-Pass Father Beat The Entire Police?",
+  "description": "Discover how a simple cable operator outsmarted the entire police department to protect his family in the thriller masterpiece Drishyam. We break down Vijay Salgaonkar's brilliant coverup step by step.\n\n#Drishyam #MovieExplained #ThrillerMovie #DetectiveCinema #CrimeThriller",
+  "tags": [
+    "drishyam explained",
+    "drishyam hindi movie",
+    "drishyam ending explained",
+    "vijay salgaonkar plan",
+    "detective cinema",
+    "hindi thriller movies",
+    "crime suspense movie",
+    "drishyam 2015 story",
+    "suspense thriller",
+    "bollywood crime thriller"
+  ],
+  "thumbnail_prompt": "A silhouette of an ordinary man standing boldly inside a dimly lit unfinished concrete police station with neon rim lighting",
+  "thumbnail_hook": "WHERE IS THE BODY?",
+  "thumbnail_hook_hi": "लाश कहाँ छुपाई?",
+  "music_mood": "suspense",
+  "characters": [
+    {
+      "name": "Vijay",
+      "look": "man in his late 30s, simple plaid cotton shirt, neat hair, light mustache, determined expression"
+    },
+    {
+      "name": "Nandini",
+      "look": "woman in her mid 30s, traditional cotton saree, hair tied in a low bun, anxious face"
+    },
+    {
+      "name": "Meera",
+      "look": "woman in her late 40s, crisp high-ranking police uniform with medals, stern and sharp gaze"
+    },
+    {
+      "name": "Gaitonde",
+      "look": "burly man in his 40s, khaki sub-inspector uniform, thick mustache, aggressive stance"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "फिल्म दृश्यम में एक मामूली पिता पूरी पुलिस फोर्स को कैसे मात दे देता है?",
+          "stock_queries": [
+            "police car night",
+            "man thinking"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s sitting in dark office staring at monitor noir style",
+            "dark road at night with flashing police siren lights reflecting in rain puddles"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "गोवा का केबल ऑपरेटर विजय सिर्फ चौथी पास है और फिल्मों का दीवाना है।",
+          "stock_queries": [
+            "cable wires",
+            "vintage tv screen"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s working with cable television equipment in messy office",
+            "old television screen glowing brightly in a pitch dark room casting shadows"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "वह अपनी पत्नी नंदिनी और दो प्यारी बेटियों अंजू और अनु के साथ रहता है।",
+          "stock_queries": [
+            "family dining",
+            "cozy home night"
+          ],
+          "image_prompts": [
+            "cozy modest living room where a woman in mid 30s sets plates on wooden table",
+            "warm lamp lighting a small living room with family pictures on the wall"
+          ],
+          "characters_in_scene": [
+            "Nandini"
+          ]
+        },
+        {
+          "text": "विजय फिल्मों से सीखी चालाकियों का इस्तेमाल अक्सर दूसरों की मदद के लिए करता था।",
+          "stock_queries": [
+            "projector light",
+            "man watching screen"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s watching cinema screen intently in darkness",
+            "bright cinematic light beam cutting through dusty air in a small room"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        }
+      ],
+      "narration": "फिल्म दृश्यम में एक मामूली पिता पूरी पुलिस फोर्स को कैसे मात दे देता है? गोवा का केबल ऑपरेटर विजय सिर्फ चौथी पास है और फिल्मों का दीवाना है। वह अपनी पत्नी नंदिनी और दो प्यारी बेटियों अंजू और अनु के साथ रहता है। विजय फिल्मों से सीखी चालाकियों का इस्तेमाल अक्सर दूसरों की मदद के लिए करता था।"
+    },
+    {
+      "beats": [
+        {
+          "text": "एक स्कूल कैंप के दौरान सैम नाम का लड़का अंजू का गुप्त वीडियो बना लेता है।",
+          "stock_queries": [
+            "camping tents",
+            "smartphone recording"
+          ],
+          "image_prompts": [
+            "silhouette of a teenager holding a glowing smartphone outside camping tents at night",
+            "smartphone screen glowing in darkness showing blurry silhouette reflection"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "सैम दरअसल राज्य की आईजी मीरा देशमुख का बिगड़ैल और मनचला बेटा था।",
+          "stock_queries": [
+            "police badges",
+            "luxury car night"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in police uniform standing by desk with serious look",
+            "dark sleek luxury car parked under flickering street light"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "सैम उस गंदे वीडियो के जरिए अंजू को ब्लैकमेल करने उसके घर पहुंच जाता है।",
+          "stock_queries": [
+            "dark house exterior",
+            "suspicious man door"
+          ],
+          "image_prompts": [
+            "shadow of a hooded youth knocking on front door of dark house at night",
+            "dimly lit wooden door handle turning slowly from outside"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "नंदिनी उससे हाथ जोड़कर वीडियो डिलीट करने की विनती करती है पर वह नहीं माना।",
+          "stock_queries": [
+            "pleading woman",
+            "dark room indoor"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in mid 30s with folded hands pleading with terrified eyes",
+            "harsh shadow of tall young man towering aggressively inside dim room"
+          ],
+          "characters_in_scene": [
+            "Nandini"
+          ]
+        }
+      ],
+      "narration": "एक स्कूल कैंप के दौरान सैम नाम का लड़का अंजू का गुप्त वीडियो बना लेता है। सैम दरअसल राज्य की आईजी मीरा देशमुख का बिगड़ैल और मनचला बेटा था। सैम उस गंदे वीडियो के जरिए अंजू को ब्लैकमेल करने उसके घर पहुंच जाता है। नंदिनी उससे हाथ जोड़कर वीडियो डिलीट करने की विनती करती है पर वह नहीं माना।"
+    },
+    {
+      "beats": [
+        {
+          "text": "अंजू फोन छीनने की कोशिश में लोहे की रॉड सैम के सिर पर मार देती है।",
+          "stock_queries": [
+            "metal rod fall",
+            "broken smartphone floor"
+          ],
+          "image_prompts": [
+            "hands clutching a steel rod swinging in motion inside dim garage",
+            "broken smartphone crashing against concrete floor with cracked glowing screen"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "सिर पर गहरी चोट लगने के कारण सैम की मौके पर ही मौत हो जाती है।",
+          "stock_queries": [
+            "crime scene",
+            "dark floor blood"
+          ],
+          "image_prompts": [
+            "lifeless body lying still in dark shadow on garden shed floor",
+            "pair of motionless legs on dusty soil under dim bulb light"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "घबराई नंदिनी और अंजू लाश को पास के खाद के गड्ढे में दफना देती हैं।",
+          "stock_queries": [
+            "digging ground night",
+            "shovel in dirt"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in mid 30s weeping while digging soil with shovel",
+            "compost pit covered freshly with dry leaves and dark wet soil"
+          ],
+          "characters_in_scene": [
+            "Nandini"
+          ]
+        },
+        {
+          "text": "उनकी छोटी बेटी अनु खिड़की से यह सारा भयानक खौफनाक मंजर देख लेती है।",
+          "stock_queries": [
+            "child window scared",
+            "curtain dark room"
+          ],
+          "image_prompts": [
+            "silhouette of a small young girl peeking through window curtain in shock",
+            "window glass reflecting dark outdoor garden under cold moonlight"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "अंजू फोन छीनने की कोशिश में लोहे की रॉड सैम के सिर पर मार देती है। सिर पर गहरी चोट लगने के कारण सैम की मौके पर ही मौत हो जाती है। घबराई नंदिनी और अंजू लाश को पास के खाद के गड्ढे में दफना देती हैं। उनकी छोटी बेटी अनु खिड़की से यह सारा भयानक खौफनाक मंजर देख लेती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "अगली सुबह जब विजय घर लौटा तो उसे इस दर्दनाक हादसे का पता चला।",
+          "stock_queries": [
+            "man entering house",
+            "worried couple"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s walking into home with shocked expression",
+            "medium shot of a woman in mid 30s crying desperately holding man hands"
+          ],
+          "characters_in_scene": [
+            "Vijay",
+            "Nandini"
+          ]
+        },
+        {
+          "text": "अपने परिवार को सलाखों से बचाने के लिए उसने एक हैरान करने वाला प्लान बनाया।",
+          "stock_queries": [
+            "man thinking hard",
+            "calendar dates"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s writing intensely in small diary",
+            "calendar hanging on wall with specific dates circled in red ink"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "विजय पूरे परिवार को लेकर पणजी में एक धार्मिक सत्संग में शामिल होने गया।",
+          "stock_queries": [
+            "religious sermon crowd",
+            "bus travel family"
+          ],
+          "image_prompts": [
+            "crowd of people sitting quietly at religious gathering illuminated by orange light",
+            "bus window showing reflection of a family traveling on road"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "उसने वहां होटल के बिल, बस टिकट और रेस्टोरेंट की रसीदें इकट्ठा कर लीं।",
+          "stock_queries": [
+            "restaurant bill paper",
+            "bus tickets hand"
+          ],
+          "image_prompts": [
+            "hands carefully organizing paper receipts and bus tickets on wooden desk",
+            "restaurant bill stamped with date lying on counter under neon sign"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "अगली सुबह जब विजय घर लौटा तो उसे इस दर्दनाक हादसे का पता चला। अपने परिवार को सलाखों से बचाने के लिए उसने एक हैरान करने वाला प्लान बनाया। विजय पूरे परिवार को लेकर पणजी में एक धार्मिक सत्संग में शामिल होने गया। उसने वहां होटल के बिल, बस टिकट और रेस्टोरेंट की रसीदें इकट्ठा कर लीं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "एक हफ्ते बाद विजय उसी पणजी शहर में दोबारा अकेले यात्रा पर निकल पड़ा।",
+          "stock_queries": [
+            "bus terminal night",
+            "man walking away"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s boarding public bus at night terminal",
+            "misty highway through bus windshield during evening drizzle"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "उसने वही होटल और रेस्टोरेंट फिर चुने ताकि वे पिछली तारीख याद रखें।",
+          "stock_queries": [
+            "hotel reception counter",
+            "restaurant owner talking"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s talking to hotel receptionist across desk",
+            "warmly lit small roadside restaurant with busy shopkeeper counting change"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "उसने दुकानदारों से ऐसी बातें कीं जिससे दो और तीन अक्टूबर की तारीख पक्की हो जाए।",
+          "stock_queries": [
+            "calendar date focus",
+            "talking to vendor"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s pointing towards wall calendar in cafe",
+            "shopkeeper nodding thoughtfully while speaking behind glass counter"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "इस तरह उसने हर गवाह के दिमाग में एक झूठी लेकिन मजबूत हकीकत भर दी।",
+          "stock_queries": [
+            "man smiling mysterious",
+            "clock ticking wall"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s looking quietly through bus window",
+            "old mechanical wall clock ticking slowly on dark cracked plaster wall"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        }
+      ],
+      "narration": "एक हफ्ते बाद विजय उसी पणजी शहर में दोबारा अकेले यात्रा पर निकल पड़ा। उसने वही होटल और रेस्टोरेंट फिर चुने ताकि वे पिछली तारीख याद रखें। उसने दुकानदारों से ऐसी बातें कीं जिससे दो और तीन अक्टूबर की तारीख पक्की हो जाए। इस तरह उसने हर गवाह के दिमाग में एक झूठी लेकिन मजबूत हकीकत भर दी।"
+    },
+    {
+      "beats": [
+        {
+          "text": "विजय ने सैम का टूटा हुआ फोन एक दूर जाने वाले ट्रक में फेंक दिया।",
+          "stock_queries": [
+            "truck highway night",
+            "hand throwing object"
+          ],
+          "image_prompts": [
+            "hand tossing a cracked phone into open cargo bed of moving truck",
+            "cargo truck driving away on dark misty highway into night fog"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "इसके बाद उसने सैम की लावारिस कार को एक गहरी झील में डुबो दिया।",
+          "stock_queries": [
+            "car in lake water",
+            "water splashing car"
+          ],
+          "image_prompts": [
+            "yellow sedan slowly submerging into dark murky lake water surrounded by trees",
+            "ripples spreading across quiet lake surface as headlights vanish underwater"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "लेकिन कार ठिकाने लगाते समय भ्रष्ट सब-इंस्पेक्टर गायतोंडे ने विजय को देख लिया।",
+          "stock_queries": [
+            "police officer watching",
+            "man hiding tree"
+          ],
+          "image_prompts": [
+            "medium shot of a burly sub-inspector watching quietly from behind roadside trees",
+            "harsh stern face of police officer lit by dim headlights from distance"
+          ],
+          "characters_in_scene": [
+            "Gaitonde"
+          ]
+        },
+        {
+          "text": "गायतोंडे की विजय से पुरानी रंजिश थी इसलिए उसने तुरंत शक करना शुरू कर दिया।",
+          "stock_queries": [
+            "angry policeman",
+            "police station desk"
+          ],
+          "image_prompts": [
+            "medium shot of a burly sub-inspector leaning forward angrily over wooden table",
+            "khaki police officer uniform shoulder badge reflecting bright tube light"
+          ],
+          "characters_in_scene": [
+            "Gaitonde"
+          ]
+        }
+      ],
+      "narration": "विजय ने सैम का टूटा हुआ फोन एक दूर जाने वाले ट्रक में फेंक दिया। इसके बाद उसने सैम की लावारिस कार को एक गहरी झील में डुबो दिया। लेकिन कार ठिकाने लगाते समय भ्रष्ट सब-इंस्पेक्टर गायतोंडे ने विजय को देख लिया। गायतोंडे की विजय से पुरानी रंजिश थी इसलिए उसने तुरंत शक करना शुरू कर दिया।"
+    },
+    {
+      "beats": [
+        {
+          "text": "सैम के लापता होने पर उसकी मां आईजी मीरा देशमुख खुद जांच में उतरती है।",
+          "stock_queries": [
+            "police conference room",
+            "detective investigation board"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in high-ranking police uniform staring at map board",
+            "investigation desk cluttered with files, telephone and missing person photo"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "कॉल रिकॉर्ड्स और लोकेशन ट्रेस करने के बाद सुई सीधे विजय के परिवार पर टिकती है।",
+          "stock_queries": [
+            "phone records papers",
+            "finger pointing document"
+          ],
+          "image_prompts": [
+            "hands pointing with pen at highlighted mobile tower location report",
+            "medium shot of a woman in police uniform reading investigation file sternly"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "पूरे सालगांवकर परिवार को पूछताछ के लिए पुलिस हेडक्वार्टर तलब किया जाता है।",
+          "stock_queries": [
+            "police station outside",
+            "family walking police"
+          ],
+          "image_prompts": [
+            "exterior of large imposing police station under overcast gloomy sky",
+            "medium shot of a man in his late 30s walking protectively with his family"
+          ],
+          "characters_in_scene": [
+            "Vijay",
+            "Nandini"
+          ]
+        },
+        {
+          "text": "विजय पहले ही भांप चुका था कि पुलिस उन तक जरूर पहुंचेगी।",
+          "stock_queries": [
+            "man serious face",
+            "interrogation room empty"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s sitting calmly with resolute eyes",
+            "empty interrogation room with metal chairs and single overhead hanging bulb"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        }
+      ],
+      "narration": "सैम के लापता होने पर उसकी मां आईजी मीरा देशमुख खुद जांच में उतरती है। कॉल रिकॉर्ड्स और लोकेशन ट्रेस करने के बाद सुई सीधे विजय के परिवार पर टिकती है। पूरे सालगांवकर परिवार को पूछताछ के लिए पुलिस हेडक्वार्टर तलब किया जाता है। विजय पहले ही भांप चुका था कि पुलिस उन तक जरूर पहुंचेगी।"
+    },
+    {
+      "beats": [
+        {
+          "text": "उसने अपनी पत्नी और बेटियों को पूछताछ के लिए पहले ही तैयार कर रखा था।",
+          "stock_queries": [
+            "father teaching kids",
+            "huddled whispering dark"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s whispering urgently to his family",
+            "medium shot of a woman in mid 30s nodding nervously in dim room"
+          ],
+          "characters_in_scene": [
+            "Vijay",
+            "Nandini"
+          ]
+        },
+        {
+          "text": "पुलिस ने सबको अलग-अलग बिठाकर तीखे और डराने वाले सवाल पूछे।",
+          "stock_queries": [
+            "interrogation close up",
+            "police officer questioning"
+          ],
+          "image_prompts": [
+            "medium shot of a burly sub-inspector slamming fist on metal desk",
+            "medium shot of a woman in mid 30s sitting stiffly answering police questions"
+          ],
+          "characters_in_scene": [
+            "Gaitonde",
+            "Nandini"
+          ]
+        },
+        {
+          "text": "लेकिन हर किसी ने दो और तीन अक्टूबर की वही रटी-रटाई कहानी दोहराई।",
+          "stock_queries": [
+            "person talking shadow",
+            "police writing statement"
+          ],
+          "image_prompts": [
+            "hands writing rapid notes in official police case file ledger",
+            "medium shot of a man in his late 30s speaking calmly across interrogation table"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "सत्संग, होटल में पाव भाजी और फिल्म देखने की बात पर सब अडिग रहे।",
+          "stock_queries": [
+            "movie tickets vintage",
+            "restaurant food table"
+          ],
+          "image_prompts": [
+            "pair of stamped movie ticket stubs resting on wooden table surface",
+            "two empty plates and glasses on modest cafe table noir atmosphere"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "उसने अपनी पत्नी और बेटियों को पूछताछ के लिए पहले ही तैयार कर रखा था। पुलिस ने सबको अलग-अलग बिठाकर तीखे और डराने वाले सवाल पूछे। लेकिन हर किसी ने दो और तीन अक्टूबर की वही रटी-रटाई कहानी दोहराई। सत्संग, होटल में पाव भाजी और फिल्म देखने की बात पर सब अडिग रहे।"
+    },
+    {
+      "beats": [
+        {
+          "text": "आईजी मीरा ने उन सभी दुकानदारों और होटल मालिकों को बुलाकर गवाही ली।",
+          "stock_queries": [
+            "witness questioning police",
+            "police station waiting"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in police uniform interrogating restaurant owner strictly",
+            "terrified elderly shopkeeper standing before police officer desk"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "हैरानी की बात यह थी कि सबने विजय के उस दिन वहां होने की पुष्टि कर दी।",
+          "stock_queries": [
+            "witness nodding",
+            "police report signing"
+          ],
+          "image_prompts": [
+            "shopkeeper holding up two fingers while testifying in front of police",
+            "medium shot of a woman in police uniform frowning in frustration at report"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "पणजी के एटीएम की सीसीटीवी फुटेज में भी विजय तीन अक्टूबर को दिखाई दे रहा था।",
+          "stock_queries": [
+            "atm cctv footage",
+            "security camera screen"
+          ],
+          "image_prompts": [
+            "grainy black and white cctv monitor showing man standing at atm machine",
+            "digital timestamp reading October 3 glowing bright green on dark screen"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "मीरा समझ गई कि विजय ने इन भोले गवाहों के दिमाग से बेहद चालाकी से खेला है।",
+          "stock_queries": [
+            "woman detective thinking",
+            "pin board clues"
+          ],
+          "image_prompts": [
+            "medium shot of a woman in police uniform staring with deep suspicion",
+            "shadows stretching across police station whiteboard filled with timeline dates"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        }
+      ],
+      "narration": "आईजी मीरा ने उन सभी दुकानदारों और होटल मालिकों को बुलाकर गवाही ली। हैरानी की बात यह थी कि सबने विजय के उस दिन वहां होने की पुष्टि कर दी। पणजी के एटीएम की सीसीटीवी फुटेज में भी विजय तीन अक्टूबर को दिखाई दे रहा था। मीरा समझ गई कि विजय ने इन भोले गवाहों के दिमाग से बेहद चालाकी से खेला है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "सैम के दोस्त से मीरा को पता चल जाता है कि उसने अंजू का अश्लील वीडियो बनाया था।",
+          "stock_queries": [
+            "teenager interrogated",
+            "police officer anger"
+          ],
+          "image_prompts": [
+            "silhouette of a nervous teenager sitting slouched before police desk",
+            "medium shot of a woman in police uniform clutching telephone receiver tightly"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "सच्चाई उगलवाने के लिए मीरा पूरे परिवार को हिरासत में लेकर टॉर्चर करवाती है।",
+          "stock_queries": [
+            "police holding cells",
+            "dark jail bars"
+          ],
+          "image_prompts": [
+            "medium shot of a burly sub-inspector raising wooden stick violently in lockup",
+            "medium shot of a woman in mid 30s shielding terrified children against wall"
+          ],
+          "characters_in_scene": [
+            "Gaitonde",
+            "Nandini"
+          ]
+        },
+        {
+          "text": "गायतोंडे जब छोटी बच्ची अनु को पीटने की धमकी देता है, तो वह टूट जाती है।",
+          "stock_queries": [
+            "scared crying girl",
+            "police officer threatening"
+          ],
+          "image_prompts": [
+            "shadow of heavy policeman towering over trembling small girl cornered",
+            "medium shot of a burly sub-inspector sneering with raised baton"
+          ],
+          "characters_in_scene": [
+            "Gaitonde"
+          ]
+        },
+        {
+          "text": "डर के मारे अनु पुलिस को खाद के उस गड्ढे के बारे में बता देती है।",
+          "stock_queries": [
+            "pointing finger ground",
+            "weeping child face"
+          ],
+          "image_prompts": [
+            "small trembling hand pointing towards muddy patch outside house",
+            "medium shot of a man in his late 30s watching helplessly through iron bars"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        }
+      ],
+      "narration": "सैम के दोस्त से मीरा को पता चल जाता है कि उसने अंजू का अश्लील वीडियो बनाया था। सच्चाई उगलवाने के लिए मीरा पूरे परिवार को हिरासत में लेकर टॉर्चर करवाती है। गायतोंडे जब छोटी बच्ची अनु को पीटने की धमकी देता है, तो वह टूट जाती है। डर के मारे अनु पुलिस को खाद के उस गड्ढे के बारे में बता देती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "पुलिस तुरंत विजय के बगीचे में उस खाद के गड्ढे को खोदना शुरू करती है।",
+          "stock_queries": [
+            "police digging dirt",
+            "crowd watching barrier"
+          ],
+          "image_prompts": [
+            "policemen digging deep trench in garden soil surrounded by yellow tape",
+            "crowd of villagers standing behind barricades watching in shock"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "लेकिन गड्ढे से सैम की लाश नहीं बल्कि एक मरे हुए कुत्ते का कंकाल निकलता है।",
+          "stock_queries": [
+            "dog skeleton dirt",
+            "shocked police officer"
+          ],
+          "image_prompts": [
+            "decayed carcass of an animal unearthed from dark muddy pit",
+            "medium shot of a woman in police uniform staring down in utter disbelief"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "यह देखकर वहां मौजूद भीड़ बेकाबू हो जाती है और पुलिस के खिलाफ भड़क उठती है।",
+          "stock_queries": [
+            "angry mob protest",
+            "chaotic crowd outdoors"
+          ],
+          "image_prompts": [
+            "furious crowd shouting and rushing past yellow police barrier tape",
+            "medium shot of a man in his late 30s pointing towards bruised little girl"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "मासूम बच्ची को पीटने के आरोप में गुस्साई जनता गायतोंडे की जमकर पिटाई कर देती है।",
+          "stock_queries": [
+            "fight crowd street",
+            "police officer on ground"
+          ],
+          "image_prompts": [
+            "medium shot of a burly sub-inspector knocked to ground amidst chaotic crowd",
+            "dusty street filled with scuffling feet and falling police batons"
+          ],
+          "characters_in_scene": [
+            "Gaitonde"
+          ]
+        }
+      ],
+      "narration": "पुलिस तुरंत विजय के बगीचे में उस खाद के गड्ढे को खोदना शुरू करती है। लेकिन गड्ढे से सैम की लाश नहीं बल्कि एक मरे हुए कुत्ते का कंकाल निकलता है। यह देखकर वहां मौजूद भीड़ बेकाबू हो जाती है और पुलिस के खिलाफ भड़क उठती है। मासूम बच्ची को पीटने के आरोप में गुस्साई जनता गायतोंडे की जमकर पिटाई कर देती है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "इस भारी फजीहत के बाद गायतोंडे सस्पेंड हो जाता है और मीरा को इस्तीफा देना पड़ता है।",
+          "stock_queries": [
+            "police resignation letter",
+            "police badge desk"
+          ],
+          "image_prompts": [
+            "police badge and service revolver lying on wooden resignation paper",
+            "medium shot of a woman in civil clothes walking out of headquarters corridor"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "देश छोड़ने से पहले मीरा और उसके पति महेश विजय से मिलने आते हैं।",
+          "stock_queries": [
+            "couple talking outside",
+            "emotional parents talking"
+          ],
+          "image_prompts": [
+            "medium shot of an elderly man and woman standing by park bench quietly",
+            "medium shot of a man in his late 30s listening with solemn expression"
+          ],
+          "characters_in_scene": [
+            "Vijay",
+            "Meera"
+          ]
+        },
+        {
+          "text": "वे अपने बेटे की गंदी हरकतों के लिए माफी मांगते हैं और सच जानना चाहते हैं।",
+          "stock_queries": [
+            "elderly couple weeping",
+            "handshake emotional outdoor"
+          ],
+          "image_prompts": [
+            "hands of elderly parents folded in sorrow and regret outdoors",
+            "medium shot of a woman in civilian clothing with tearful weary eyes"
+          ],
+          "characters_in_scene": [
+            "Meera"
+          ]
+        },
+        {
+          "text": "विजय इशारों में हत्या की बात कबूलते हुए कहता है कि परिवार के लिए वह कुछ भी करेगा।",
+          "stock_queries": [
+            "man serious eye",
+            "dramatic sunset silhouette"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s speaking with firm quiet dignity",
+            "silhouette of three people standing under dramatic orange twilight sky"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        }
+      ],
+      "narration": "इस भारी फजीहत के बाद गायतोंडे सस्पेंड हो जाता है और मीरा को इस्तीफा देना पड़ता है। देश छोड़ने से पहले मीरा और उसके पति महेश विजय से मिलने आते हैं। वे अपने बेटे की गंदी हरकतों के लिए माफी मांगते हैं और सच जानना चाहते हैं। विजय इशारों में हत्या की बात कबूलते हुए कहता है कि परिवार के लिए वह कुछ भी करेगा।"
+    },
+    {
+      "beats": [
+        {
+          "text": "कहानी के अंत में विजय को नए बने पुलिस स्टेशन में हाजिरी लगाने बुलाया जाता है।",
+          "stock_queries": [
+            "modern police station",
+            "signing register desk"
+          ],
+          "image_prompts": [
+            "exterior of newly painted modern police station building in bright daylight",
+            "hand holding ink pen signing large paper attendance register ledger"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "जब विजय वहां से बाहर निकलता है, तो फ्लैशबैक में सबसे बड़ा राज सामने आता है।",
+          "stock_queries": [
+            "man walking backlit",
+            "police station steps"
+          ],
+          "image_prompts": [
+            "medium shot of a man in his late 30s walking down station steps in sunlight",
+            "deep shadow framing man figure against bright outdoor background"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        },
+        {
+          "text": "उसने सैम की लाश उसी पुलिस स्टेशन के फर्श के नीचे दफनाई थी जब वह बन रहा था।",
+          "stock_queries": [
+            "construction cement floor",
+            "buried under concrete"
+          ],
+          "image_prompts": [
+            "silhouette of a man burying something beneath wet cement foundation at night",
+            "trowel smoothing fresh gray concrete over deep floor excavation trench"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "इस मास्टरमाइंड चाल पर अपनी राय कमेंट करें और डिटेक्टिव सिनेमा को सब्सक्राइब करें।",
+          "stock_queries": [
+            "vintage film reel",
+            "television glowing dark"
+          ],
+          "image_prompts": [
+            "silhouette of a man standing outside police station gazing forward",
+            "neon lit cinematic camera silhouette glowing in moody atmospheric studio"
+          ],
+          "characters_in_scene": [
+            "Vijay"
+          ]
+        }
+      ],
+      "narration": "कहानी के अंत में विजय को नए बने पुलिस स्टेशन में हाजिरी लगाने बुलाया जाता है। जब विजय वहां से बाहर निकलता है, तो फ्लैशबैक में सबसे बड़ा राज सामने आता है। उसने सैम की लाश उसी पुलिस स्टेशन के फर्श के नीचे दफनाई थी जब वह बन रहा था। इस मास्टरमाइंड चाल पर अपनी राय कमेंट करें और डिटेक्टिव सिनेमा को सब्सक्राइब करें।"
+    }
+  ],
+  "movie": "Drishyam (2015 film)",
+  "kind": "long"
+}
