@@ -4,8 +4,12 @@ import config
 
 BASE = "https://generativelanguage.googleapis.com/v1beta"
 RETRY_CODES = {429, 500, 502, 503, 504}
-SKIP_WORDS = ("image", "tts", "live", "audio", "embedding",
-              "vision", "robotics", "computer", "imagen", "veo")
+# Sirf text likhne wale free models (upar wala pehle try hoga)
+BACKUP_MODELS = [
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
 
 
 def _headers():
@@ -16,29 +20,10 @@ def _headers():
 
 
 def _find_backup_models():
-    """Pehle config.GEMINI_FALLBACK_MODELS dekhta hai, nahi mila to Google se
-    available flash models ki list khud nikalta hai."""
-    manual = getattr(config, "GEMINI_FALLBACK_MODELS", None)
-    if manual:
-        return list(manual)
-    try:
-        r = requests.get(f"{BASE}/models?pageSize=200",
-                         headers=_headers(), timeout=30)
-        r.raise_for_status()
-        found = []
-        for m in r.json().get("models", []):
-            name = m.get("name", "").replace("models/", "")
-            methods = m.get("supportedGenerationMethods", [])
-            if ("flash" in name
-                    and "generateContent" in methods
-                    and name != config.GEMINI_MODEL
-                    and not any(w in name for w in SKIP_WORDS)):
-                found.append(name)
-        found.sort(reverse=True)
-        return found[:3]
-    except Exception as e:
-        print(f"Could not list backup models: {e}")
-        return []
+    """config.GEMINI_FALLBACK_MODELS ho to wahi, warna upar wali list."""
+    models = getattr(config, "GEMINI_FALLBACK_MODELS", None) or BACKUP_MODELS
+    return [m for m in models
+            if m != config.GEMINI_MODEL and "omni" not in m]
 
 
 def _call_model(model, body, retries):
