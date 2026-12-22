@@ -1,0 +1,831 @@
+{
+  "title": "The Game (1997) Explained in Hindi | दिमाग घुमा देने वाला खेल",
+  "description": "एक अमीर बैंकर को उसके जन्मदिन पर मिलता है एक ऐसा तोहफ़ा, जो उसकी पूरी ज़िंदगी को एक खौफ़नाक खेल में बदल देता है। देखिए सस्पेंस थ्रिलर 'The Game' (1997) की पूरी कहानी हिंदी में सिर्फ Detective Cinema पर।\n\n#TheGame1997 #DetectiveCinema #MovieExplainedInHindi #ThrillerMovie #SuspenseThriller",
+  "tags": [
+    "The Game 1997",
+    "The Game explained in Hindi",
+    "Detective Cinema",
+    "psychological thriller",
+    "movie explanation hindi",
+    "suspense thriller hindi",
+    "David Fincher",
+    "Hollywood movie hindi",
+    "plot twist movie",
+    "mystery movie explained"
+  ],
+  "thumbnail_prompt": "a wooden clown puppet lying on a dark wet driveway under a street lamp, empty dark space on the left, glowing cinematic rim light",
+  "thumbnail_hook": "IS IT REAL OR A GAME?",
+  "thumbnail_hook_hi": "खेल या असली मौत?",
+  "music_mood": "suspense",
+  "characters": [
+    {
+      "name": "Nicholas",
+      "look": "man in late 40s, sharp jawline, slicked-back grey hair, tailored expensive dark suit, intense cold eyes"
+    },
+    {
+      "name": "Conrad",
+      "look": "man in late 30s, messy dark hair, anxious expression, leather jacket, casual clothes"
+    },
+    {
+      "name": "Christine",
+      "look": "woman in late 20s, blonde hair tied back, simple dark jacket, sharp watchful eyes"
+    },
+    {
+      "name": "Jim",
+      "look": "man in 40s, receding brown hair, wire-rimmed glasses, business suit, nervous demeanor"
+    }
+  ],
+  "segments": [
+    {
+      "beats": [
+        {
+          "text": "क्या हो अगर आपका एक बर्थडे गिफ्ट आपकी पूरी ज़िंदगी को एक खौफ़नाक खेल बना दे?",
+          "stock_queries": [
+            "gift box",
+            "dark street"
+          ],
+          "image_prompts": [
+            "an elegant dark gift box tied with red ribbon on a glossy table, dramatic shadow",
+            "a man in silhouette standing on an empty rain-soaked city street under streetlight"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "आज हम बात कर रहे हैं उन्नीस सौ सत्तानवे की क्लासिक साइकोलॉजिकल थ्रिलर फिल्म The Game की।",
+          "stock_queries": [
+            "film projector",
+            "cinema sign"
+          ],
+          "image_prompts": [
+            "vintage movie projector casting a bright beam through smoke in a pitch dark theater",
+            "neon sign glowing in heavy rain at night casting reflections on dark wet asphalt"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "सैन फ्रांसिस्को का निकोलस एक अमीर इन्वेस्टमेंट बैंकर है, जिसकी ज़िंदगी बिल्कुल तन्हा और सख्त है।",
+          "stock_queries": [
+            "luxury office",
+            "man standing window"
+          ],
+          "image_prompts": [
+            "Nicholas standing by a floor-to-ceiling glass window of a luxury high-rise office overlooking the city",
+            "Nicholas sitting behind a massive polished mahogany desk in a dark moody corporate office"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "निकोलस के पिता ने अड़तालीस साल की उम्र में हवेली की छत से कूदकर आत्महत्या कर ली थी।",
+          "stock_queries": [
+            "mansion night",
+            "roof edge"
+          ],
+          "image_prompts": [
+            "a gothic grand mansion against a stormy night sky with dark heavy clouds",
+            "silhouette of a person standing on the perilous edge of a high rooftop in fog"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "क्या हो अगर आपका एक बर्थडे गिफ्ट आपकी पूरी ज़िंदगी को एक खौफ़नाक खेल बना दे? आज हम बात कर रहे हैं उन्नीस सौ सत्तानवे की क्लासिक साइकोलॉजिकल थ्रिलर फिल्म The Game की। सैन फ्रांसिस्को का निकोलस एक अमीर इन्वेस्टमेंट बैंकर है, जिसकी ज़िंदगी बिल्कुल तन्हा और सख्त है। निकोलस के पिता ने अड़तालीस साल की उम्र में हवेली की छत से कूदकर आत्महत्या कर ली थी।"
+    },
+    {
+      "beats": [
+        {
+          "text": "निकोलस के अड़तालीसवें जन्मदिन पर उसका छोटा भाई कॉनराड उससे मिलने आता है।",
+          "stock_queries": [
+            "brothers talking",
+            "restaurant interior"
+          ],
+          "image_prompts": [
+            "Nicholas and Conrad seated across from each other in an upscale dimly lit restaurant",
+            "Conrad leaning forward across a table with an intense urgent expression under warm lamp"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Conrad"
+          ]
+        },
+        {
+          "text": "कॉनराड उसे सीआरएस नाम की एक कंपनी का अनोखा गिफ्ट वाउचर तोहफे में देता है।",
+          "stock_queries": [
+            "envelope table",
+            "handing card"
+          ],
+          "image_prompts": [
+            "hands placing a black textured envelope with an embossed golden logo on a dark table",
+            "close shot of hands sliding an official voucher card across a polished surface"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "निकोलस सीआरएस के दफ्तर जाकर कई तरह के मानसिक और शारीरिक टेस्ट पूरे करता है।",
+          "stock_queries": [
+            "medical test",
+            "office corridor"
+          ],
+          "image_prompts": [
+            "Nicholas sitting in a sterile interrogation room wired with psychological testing sensors",
+            "Nicholas walking down a long minimalist corporate hallway with stark fluorescent lighting"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "लेकिन कुछ ही देर बाद उसे बताया जाता है कि उसकी एप्लीकेशन रिजेक्ट कर दी गई है।",
+          "stock_queries": [
+            "rejected stamp",
+            "corporate desk"
+          ],
+          "image_prompts": [
+            "a corporate manager sitting behind a desk delivering bad news to a shadowy client",
+            "a rejection document stamped in red lying under harsh lamp light on black wood"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "निकोलस के अड़तालीसवें जन्मदिन पर उसका छोटा भाई कॉनराड उससे मिलने आता है। कॉनराड उसे सीआरएस नाम की एक कंपनी का अनोखा गिफ्ट वाउचर तोहफे में देता है। निकोलस सीआरएस के दफ्तर जाकर कई तरह के मानसिक और शारीरिक टेस्ट पूरे करता है। लेकिन कुछ ही देर बाद उसे बताया जाता है कि उसकी एप्लीकेशन रिजेक्ट कर दी गई है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "घर लौटते ही निकोलस को अपने घर के बाहर लकड़ी का एक जोकर मिलता है।",
+          "stock_queries": [
+            "clown doll",
+            "driveway night"
+          ],
+          "image_prompts": [
+            "Nicholas looking down at a life-sized wooden clown dummy lying on a wet driveway",
+            "creepy wooden clown doll under moonlight with pale painted face and eerie smile"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "घर के अंदर टीवी का न्यूज़ एंकर अचानक सीधे निकोलस से बात करने लगता है।",
+          "stock_queries": [
+            "tv screen",
+            "living room dark"
+          ],
+          "image_prompts": [
+            "a television glowing in a dark room showing a news anchor staring straight forward",
+            "Nicholas standing stunned in front of an illuminated CRT television in shadowy living room"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "एंकर बताता है कि जोकर के सिर में लगे कैमरे से उस पर नज़र रखी जा रही है।",
+          "stock_queries": [
+            "hidden camera",
+            "lens eye"
+          ],
+          "image_prompts": [
+            "extreme detail of a miniature lens hidden inside the painted wooden eye of a doll",
+            "monochrome surveillance camera monitor showing a dark living room from high angle"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "उसे एक इमरजेंसी हेल्पलाइन नंबर दिया जाता है और कहा जाता है कि खेल शुरू हो चुका है।",
+          "stock_queries": [
+            "telephone desk",
+            "dialing phone"
+          ],
+          "image_prompts": [
+            "a vintage black telephone illuminated by a single spotlight on a desk",
+            "Nicholas staring at a piece of paper with an emergency hotline number written in ink"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        }
+      ],
+      "narration": "घर लौटते ही निकोलस को अपने घर के बाहर लकड़ी का एक जोकर मिलता है। घर के अंदर टीवी का न्यूज़ एंकर अचानक सीधे निकोलस से बात करने लगता है। एंकर बताता है कि जोकर के सिर में लगे कैमरे से उस पर नज़र रखी जा रही है। उसे एक इमरजेंसी हेल्पलाइन नंबर दिया जाता है और कहा जाता है कि खेल शुरू हो चुका है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "निकोलस को एक चिट्ठी मिलती है, जिसमें क्रिस्टीन नाम की वेट्रेस का पीछा करने को कहा जाता है।",
+          "stock_queries": [
+            "diner night",
+            "waitress apron"
+          ],
+          "image_prompts": [
+            "Christine serving coffee in a busy urban diner under warm fluorescent lamps",
+            "Nicholas observing through the glass window of a dark street diner at night"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "रास्ते में एक बीमार आदमी की मदद के बहाने निकोलस और क्रिस्टीन एम्बुलेंस में बैठते हैं।",
+          "stock_queries": [
+            "ambulance night",
+            "paramedics street"
+          ],
+          "image_prompts": [
+            "ambulance with flashing red and blue lights parked on a misty street",
+            "Nicholas and Christine sitting inside the claustrophobic back of an ambulance with medical monitors"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "एक पार्किंग गैराज में अचानक बत्ती गुल हो जाती है और सभी लोग गायब हो जाते हैं।",
+          "stock_queries": [
+            "parking garage",
+            "dark basement"
+          ],
+          "image_prompts": [
+            "an ominous underground concrete parking garage plunging into sudden pitch black darkness",
+            "empty concrete corridor with flickering red emergency exit light reflecting on wet floor"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "खूंखार कुत्ते उनका पीछा करते हैं और दोनों किसी तरह जान बचाकर भागते हैं।",
+          "stock_queries": [
+            "guard dogs",
+            "running alley"
+          ],
+          "image_prompts": [
+            "two snarling guard dogs running down a dark narrow alley in misty rain",
+            "Nicholas and Christine sprinting together through a dimly lit industrial backstreet"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "क्रिस्टीन बताती है कि उसे निकोलस का ध्यान भटकाने के लिए पैसे दिए गए थे।",
+          "stock_queries": [
+            "whispering street",
+            "rainy sidewalk"
+          ],
+          "image_prompts": [
+            "Christine talking urgently to Nicholas under an umbrella on a rainy sidewalk",
+            "Nicholas staring with suspicion at Christine under a street lamp in deep shadow"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        }
+      ],
+      "narration": "निकोलस को एक चिट्ठी मिलती है, जिसमें क्रिस्टीन नाम की वेट्रेस का पीछा करने को कहा जाता है। रास्ते में एक बीमार आदमी की मदद के बहाने निकोलस और क्रिस्टीन एम्बुलेंस में बैठते हैं। एक पार्किंग गैराज में अचानक बत्ती गुल हो जाती है और सभी लोग गायब हो जाते हैं। खूंखार कुत्ते उनका पीछा करते हैं और दोनों किसी तरह जान बचाकर भागते हैं। क्रिस्टीन बताती है कि उसे निकोलस का ध्यान भटकाने के लिए पैसे दिए गए थे।"
+    },
+    {
+      "beats": [
+        {
+          "text": "कॉनराड घबराया हुआ निकोलस के पास आता है और कहता है कि सीआरएस उसकी जान ले लेगा।",
+          "stock_queries": [
+            "panicked man",
+            "car night"
+          ],
+          "image_prompts": [
+            "Conrad sitting in a car with wide frightened eyes sweating in dark shadows",
+            "Nicholas trying to calm a panicked Conrad in the front seat of a luxury car"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Conrad"
+          ]
+        },
+        {
+          "text": "गाड़ी में सीआरएस की चाबियां देखकर कॉनराड निकोलस पर ही शक करके भाग जाता है।",
+          "stock_queries": [
+            "car keys",
+            "running away"
+          ],
+          "image_prompts": [
+            "set of keys with a distinct corporate logo lying on the leather car console",
+            "Conrad leaping out of the car and fleeing down a foggy San Francisco street"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Conrad"
+          ]
+        },
+        {
+          "text": "निकोलस अपनी कार छोड़कर एक टैक्सी में बैठता है, लेकिन यह उसका सबसे बुरा फैसला था।",
+          "stock_queries": [
+            "taxi cab",
+            "passenger back"
+          ],
+          "image_prompts": [
+            "a yellow taxi parked at an intersection in heavy midnight fog and rain",
+            "Nicholas sitting in the backseat of a yellow cab looking out the window"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "ड्राइवर दरवाज़े लॉक करके बाहर कूद जाता है और टैक्सी सीधे समंदर में गिर जाती है।",
+          "stock_queries": [
+            "car sinking",
+            "water splashing"
+          ],
+          "image_prompts": [
+            "a car falling off a dark pier into black bay water with huge splash",
+            "yellow cab headlights cutting through murky underwater darkness as water rushes inside"
+          ],
+          "characters_in_scene": []
+        },
+        {
+          "text": "निकोलस पहले मिले एक औज़ार की मदद से शीशा तोड़कर किसी तरह अपनी जान बचाता है।",
+          "stock_queries": [
+            "swimming underwater",
+            "breaking glass"
+          ],
+          "image_prompts": [
+            "Nicholas smashing the submerged car window with a heavy metal tool inside murky water",
+            "Nicholas swimming desperately upward toward the water surface illuminated by city lights above"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        }
+      ],
+      "narration": "कॉनराड घबराया हुआ निकोलस के पास आता है और कहता है कि सीआरएस उसकी जान ले लेगा। गाड़ी में सीआरएस की चाबियां देखकर कॉनराड निकोलस पर ही शक करके भाग जाता है। निकोलस अपनी कार छोड़कर एक टैक्सी में बैठता है, लेकिन यह उसका सबसे बुरा फैसला था। ड्राइवर दरवाज़े लॉक करके बाहर कूद जाता है और टैक्सी सीधे समंदर में गिर जाती है। निकोलस पहले मिले एक औज़ार की मदद से शीशा तोड़कर किसी तरह अपनी जान बचाता है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "निकोलस पुलिस को लेकर उस दफ्तर पहुंचता है, पर वह जगह पूरी तरह खाली मिलती है।",
+          "stock_queries": [
+            "police investigation",
+            "empty office"
+          ],
+          "image_prompts": [
+            "police detectives searching a completely abandoned dusty empty office floor with flashlights",
+            "Nicholas standing in an empty concrete room with bare wires hanging from the ceiling"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "वह क्रिस्टीन के घर पहुंचता है और देखता है कि उसका पूरा घर सिर्फ एक दिखावा है।",
+          "stock_queries": [
+            "apartment interior",
+            "fake furniture"
+          ],
+          "image_prompts": [
+            "Nicholas inspecting an apartment where kitchen cabinets are empty and items look staged",
+            "Nicholas looking behind a sofa to find prop labels and fake books on shelves"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "क्रिस्टीन चेतावनी देती है कि कमरे के कैमरों से उन पर लगातार नज़र रखी जा रही है।",
+          "stock_queries": [
+            "pointing camera",
+            "tense room"
+          ],
+          "image_prompts": [
+            "Christine urgently pointing towards a hidden smoke detector containing a red blinking light",
+            "Nicholas smashing a miniature surveillance lens off the wall with a blunt object"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "तभी हथियारबंद लोग घर पर हमला बोल देते हैं और दोनों को फिर भागना पड़ता है।",
+          "stock_queries": [
+            "armed men",
+            "swat team"
+          ],
+          "image_prompts": [
+            "armed tactical men in black uniforms breaking through a wooden door in heavy smoke",
+            "Nicholas pulling Christine down a dark fire escape as gunshots illuminate the night"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        }
+      ],
+      "narration": "निकोलस पुलिस को लेकर उस दफ्तर पहुंचता है, पर वह जगह पूरी तरह खाली मिलती है। वह क्रिस्टीन के घर पहुंचता है और देखता है कि उसका पूरा घर सिर्फ एक दिखावा है। क्रिस्टीन चेतावनी देती है कि कमरे के कैमरों से उन पर लगातार नज़र रखी जा रही है। तभी हथियारबंद लोग घर पर हमला बोल देते हैं और दोनों को फिर भागना पड़ता है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "दोनों शहर से दूर निकोलस के पुराने पुश्तैनी घर में जाकर छिप जाते हैं।",
+          "stock_queries": [
+            "country house",
+            "fireplace dark"
+          ],
+          "image_prompts": [
+            "a secluded country house surrounded by tall pine trees in dense evening mist",
+            "Nicholas and Christine warming up in a dark wood-paneled room lit only by a fireplace"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "क्रिस्टीन कहती है कि सीआरएस ने उसके टेस्ट के ज़रिए उसके सारे बैंक खाते खाली कर दिए हैं।",
+          "stock_queries": [
+            "bank statement",
+            "serious conversation"
+          ],
+          "image_prompts": [
+            "Christine sitting close to Nicholas talking in low serious tones by candlelight",
+            "Nicholas looking distressed as he holds a telephone receiver in deep shadow"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "निकोलस अपने वकील को फोन करता है, तो वकील बताता है कि पैसे बिल्कुल सुरक्षित हैं।",
+          "stock_queries": [
+            "lawyer desk",
+            "phone call"
+          ],
+          "image_prompts": [
+            "an elderly lawyer sitting at an ornate desk talking on an antique landline phone",
+            "Nicholas holding the telephone receiver with confusion slowly dawning on his face"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "तभी निकोलस को चक्कर आने लगते हैं और उसे समझ आता है कि उसकी कॉफी में नशा मिलाया गया था।",
+          "stock_queries": [
+            "coffee cup",
+            "dizzy vision"
+          ],
+          "image_prompts": [
+            "a dark ceramic coffee mug with liquid spilling over a rustic wooden table",
+            "Nicholas collapsing to the floor with blurred disoriented vision in dark ambient light"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "बेहोश होने से पहले क्रिस्टीन कबूल करती है कि उसने फोन पर उसका बैंक कोड चुरा लिया है।",
+          "stock_queries": [
+            "whispering dark",
+            "unconscious floor"
+          ],
+          "image_prompts": [
+            "Christine kneeling beside Nicholas whispering coldly into his ear as his eyes close",
+            "Nicholas lying motionless on the dark wooden floor while Christine stands over him"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        }
+      ],
+      "narration": "दोनों शहर से दूर निकोलस के पुराने पुश्तैनी घर में जाकर छिप जाते हैं। क्रिस्टीन कहती है कि सीआरएस ने उसके टेस्ट के ज़रिए उसके सारे बैंक खाते खाली कर दिए हैं। निकोलस अपने वकील को फोन करता है, तो वकील बताता है कि पैसे बिल्कुल सुरक्षित हैं। तभी निकोलस को चक्कर आने लगते हैं और उसे समझ आता है कि उसकी कॉफी में नशा मिलाया गया था। बेहोश होने से पहले क्रिस्टीन कबूल करती है कि उसने फोन पर उसका बैंक कोड चुरा लिया है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जब निकोलस की आंख खुलती है, तो वह मेक्सिको के एक कब्रिस्तान के ताबूत में बंद होता है।",
+          "stock_queries": [
+            "cemetery night",
+            "crypt door"
+          ],
+          "image_prompts": [
+            "Nicholas pushing open the stone slab of a crypt inside a spooky Mexican cemetery",
+            "weathered stone crosses in a foggy graveyard under an eerie pale moon"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "वह अपनी कीमती घड़ी बेचकर किसी तरह वापस सैन फ्रांसिस्को पहुंचता है।",
+          "stock_queries": [
+            "pawn shop",
+            "luxury watch"
+          ],
+          "image_prompts": [
+            "hands exchanging a luxury gold watch for stacks of cash over a worn glass counter",
+            "Nicholas with unkempt hair and dusty suit walking through a bustling bus terminal"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "लेकिन वहां उसकी हवेली नीलाम हो चुकी थी और उसका सारा सामान गायब था।",
+          "stock_queries": [
+            "foreclosure sign",
+            "empty mansion"
+          ],
+          "image_prompts": [
+            "Nicholas standing outside his gated mansion with a large foreclosure notice posted",
+            "massive empty grand hall of a mansion stripped of all furniture and paintings"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "होटल से पता चलता है कि उसके भाई कॉनराड को मेंटल हॉस्पिटल में भर्ती कराया गया है।",
+          "stock_queries": [
+            "hotel reception",
+            "mental hospital"
+          ],
+          "image_prompts": [
+            "Nicholas arguing with a receptionist behind a luxury hotel counter in dim light",
+            "forbidding facade of a psychiatric institution behind iron gates in evening rain"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        }
+      ],
+      "narration": "जब निकोलस की आंख खुलती है, तो वह मेक्सिको के एक कब्रिस्तान के ताबूत में बंद होता है। वह अपनी कीमती घड़ी बेचकर किसी तरह वापस सैन फ्रांसिस्को पहुंचता है। लेकिन वहां उसकी हवेली नीलाम हो चुकी थी और उसका सारा सामान गायब था। होटल से पता चलता है कि उसके भाई कॉनराड को मेंटल हॉस्पिटल में भर्ती कराया गया है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "पूरी तरह टूट चुका निकोलस अपनी हवेली से एक छुपाई हुई असली बंदूक निकालता है।",
+          "stock_queries": [
+            "revolver desk",
+            "secret compartment"
+          ],
+          "image_prompts": [
+            "Nicholas retrieving a steel revolver from a hidden wall safe inside the dark mansion",
+            "Nicholas loading bullets into the cylinder of a gun under a single dramatic light"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "वह अपनी पूर्व पत्नी से मिलकर अपने बुरे बर्ताव के लिए माफी मांगता है।",
+          "stock_queries": [
+            "emotional conversation",
+            "suburban house"
+          ],
+          "image_prompts": [
+            "Nicholas talking to a graceful woman in a cozy suburban living room with remorse",
+            "Nicholas looking emotional in front of his ex-wife in a quiet domestic kitchen"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "तभी टीवी विज्ञापन में उसे सीआरएस का टेस्ट लेने वाला जिम फेनगोल्ड एक एक्टर के रूप में दिखता है।",
+          "stock_queries": [
+            "television ad",
+            "actor commercial"
+          ],
+          "image_prompts": [
+            "Jim appearing in a bright commercial on a television screen smiling broadly",
+            "Nicholas staring intensely at the television screen recognizing the familiar face"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Jim"
+          ]
+        },
+        {
+          "text": "निकोलस जिम को ढूंढ निकालता है और बंदूक की नोक पर असली सीआरएस दफ्तर ले चलता है।",
+          "stock_queries": [
+            "hostage car",
+            "gun barrel"
+          ],
+          "image_prompts": [
+            "Nicholas holding a gun against Jim inside a car parked in a dark alleyway",
+            "Jim with hands raised in terror walking ahead of Nicholas into an office entrance"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Jim"
+          ]
+        }
+      ],
+      "narration": "पूरी तरह टूट चुका निकोलस अपनी हवेली से एक छुपाई हुई असली बंदूक निकालता है। वह अपनी पूर्व पत्नी से मिलकर अपने बुरे बर्ताव के लिए माफी मांगता है। तभी टीवी विज्ञापन में उसे सीआरएस का टेस्ट लेने वाला जिम फेनगोल्ड एक एक्टर के रूप में दिखता है। निकोलस जिम को ढूंढ निकालता है और बंदूक की नोक पर असली सीआरएस दफ्तर ले चलता है।"
+    },
+    {
+      "beats": [
+        {
+          "text": "दफ्तर के अंदर निकोलस क्रिस्टीन को बंधक बना लेता है और हेड से मिलने की मांग करता है।",
+          "stock_queries": [
+            "hostage situation",
+            "corporate hallway"
+          ],
+          "image_prompts": [
+            "Nicholas holding Christine hostage with a gun in a brightly lit glass corporate floor",
+            "Christine with wide eyes as Nicholas grips her arm tightly facing security doors"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "गार्ड्स से बचते हुए निकोलस क्रिस्टीन को खींचकर इमारत की छत पर ले जाता है।",
+          "stock_queries": [
+            "rooftop night",
+            "stairwell running"
+          ],
+          "image_prompts": [
+            "Nicholas dragging Christine up a concrete fire exit stairwell under red emergency lights",
+            "Nicholas and Christine bursting through a heavy metal door onto a stormy building roof"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "क्रिस्टीन चिल्लाकर कहती है कि यह सब सिर्फ एक खेल था और कोई भी दुश्मन नहीं है।",
+          "stock_queries": [
+            "screaming rain",
+            "rooftop edge"
+          ],
+          "image_prompts": [
+            "Christine screaming frantically at Nicholas while standing against the rain on the rooftop",
+            "Christine pleading with hands outstretched against a dramatic backdrop of city skyscrapers"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "वह बताती है कि उसके सारे पैसे सुरक्षित हैं और दरवाज़े के पीछे उसके दोस्त खड़े हैं।",
+          "stock_queries": [
+            "metal door",
+            "tense standoff"
+          ],
+          "image_prompts": [
+            "Christine pointing in desperation towards the closed metal roof access door",
+            "Nicholas holding his gun with shaking hands looking terrified and bewildered"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        }
+      ],
+      "narration": "दफ्तर के अंदर निकोलस क्रिस्टीन को बंधक बना लेता है और हेड से मिलने की मांग करता है। गार्ड्स से बचते हुए निकोलस क्रिस्टीन को खींचकर इमारत की छत पर ले जाता है। क्रिस्टीन चिल्लाकर कहती है कि यह सब सिर्फ एक खेल था और कोई भी दुश्मन नहीं है। वह बताती है कि उसके सारे पैसे सुरक्षित हैं और दरवाज़े के पीछे उसके दोस्त खड़े हैं।"
+    },
+    {
+      "beats": [
+        {
+          "text": "जैसे ही छत का दरवाज़ा खुलता है, घबराया हुआ निकोलस बिना देखे गोली चला देता है।",
+          "stock_queries": [
+            "gun firing",
+            "muzzle flash"
+          ],
+          "image_prompts": [
+            "bright muzzle flash exploding from a revolver held by Nicholas in heavy rain",
+            "heavy metal roof door swinging open with shadows emerging through the frame"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "गोली सीधे कॉनराड को लगती है, जो हाथ में शैंपेन की बोतल लिए खड़ा था।",
+          "stock_queries": [
+            "man falling",
+            "champagne bottle"
+          ],
+          "image_prompts": [
+            "Conrad falling backward onto the wet rooftop with champagne bottle slipping from hands",
+            "champagne bottle shattering on wet roof gravel while Conrad lies bleeding"
+          ],
+          "characters_in_scene": [
+            "Conrad"
+          ]
+        },
+        {
+          "text": "अपने ही भाई की मौत के सदमे में निकोलस उसी तरह छत से नीचे छलांग लगा देता है।",
+          "stock_queries": [
+            "falling building",
+            "silhouette falling"
+          ],
+          "image_prompts": [
+            "Nicholas stepping off the edge of the skyscraper into foggy night void",
+            "silhouette of a man plummeting downwards against glowing city skyscraper windows"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "वह कांच की छत तोड़ते हुए नीचे गिरता है, ठीक अपने पिता की तरह।",
+          "stock_queries": [
+            "shattering glass",
+            "falling slow"
+          ],
+          "image_prompts": [
+            "glass ceiling shattering into thousands of glittering shards as a figure crashes through",
+            "view from below looking up at a person breaking through a massive glass skylight"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "जैसे ही छत का दरवाज़ा खुलता है, घबराया हुआ निकोलस बिना देखे गोली चला देता है। गोली सीधे कॉनराड को लगती है, जो हाथ में शैंपेन की बोतल लिए खड़ा था। अपने ही भाई की मौत के सदमे में निकोलस उसी तरह छत से नीचे छलांग लगा देता है। वह कांच की छत तोड़ते हुए नीचे गिरता है, ठीक अपने पिता की तरह।"
+    },
+    {
+      "beats": [
+        {
+          "text": "लेकिन निकोलस किसी ज़मीन पर नहीं, बल्कि एक आलीशान हॉल के एयरबैग पर गिरता है।",
+          "stock_queries": [
+            "air cushion",
+            "banquet hall"
+          ],
+          "image_prompts": [
+            "Nicholas lying stunned on a giant white inflatable stunt cushion inside a grand ballroom",
+            "warm chandelier lighting illuminating Nicholas catching his breath on a massive safety mattress"
+          ],
+          "characters_in_scene": [
+            "Nicholas"
+          ]
+        },
+        {
+          "text": "सामने कॉनराड बिल्कुल ज़िंदा खड़ा होता है और सभी एक्टर्स तालियां बजाने लगते हैं।",
+          "stock_queries": [
+            "applause crowd",
+            "party celebration"
+          ],
+          "image_prompts": [
+            "Conrad smiling broadly holding a glass as a well-dressed crowd of actors applauds",
+            "Nicholas looking up in complete shock as his friends and colleagues cheer around him"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Conrad"
+          ]
+        },
+        {
+          "text": "यह पूरा खेल कॉनराड ने निकोलस को ज़िंदगी की असली अहमियत सिखाने के लिए रचा था।",
+          "stock_queries": [
+            "brothers hugging",
+            "happy party"
+          ],
+          "image_prompts": [
+            "Nicholas and Conrad embracing in an emotional hug amidst a joyful birthday celebration",
+            "Nicholas smiling through tears realizing he is completely alive and surrounded by love"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Conrad"
+          ]
+        },
+        {
+          "text": "क्रिस्टीन, जिसका असली नाम क्लेयर था, निकोलस को एयरपोर्ट पर कॉफी का न्योता देकर चली जाती है।",
+          "stock_queries": [
+            "airport coffee",
+            "woman walking"
+          ],
+          "image_prompts": [
+            "Christine dressed in a stylish coat turning around to smile at Nicholas outside the party",
+            "Nicholas watching Christine walk away towards an airport taxi in the morning light"
+          ],
+          "characters_in_scene": [
+            "Nicholas",
+            "Christine"
+          ]
+        },
+        {
+          "text": "आपको यह माइंड-ब्लोइंग क्लाइमेक्स कैसा लगा, कमेंट्स में बताएं और सब्सक्राइब करें Detective Cinema को।",
+          "stock_queries": [
+            "subscribe button",
+            "detective silhouette"
+          ],
+          "image_prompts": [
+            "classic detective silhouette with fedora looking at a glowing subscribe icon on dark background",
+            "cinema clapperboard and magnifying glass on a rustic dark wooden desk"
+          ],
+          "characters_in_scene": []
+        }
+      ],
+      "narration": "लेकिन निकोलस किसी ज़मीन पर नहीं, बल्कि एक आलीशान हॉल के एयरबैग पर गिरता है। सामने कॉनराड बिल्कुल ज़िंदा खड़ा होता है और सभी एक्टर्स तालियां बजाने लगते हैं। यह पूरा खेल कॉनराड ने निकोलस को ज़िंदगी की असली अहमियत सिखाने के लिए रचा था। क्रिस्टीन, जिसका असली नाम क्लेयर था, निकोलस को एयरपोर्ट पर कॉफी का न्योता देकर चली जाती है। आपको यह माइंड-ब्लोइंग क्लाइमेक्स कैसा लगा, कमेंट्स में बताएं और सब्सक्राइब करें Detective Cinema को।"
+    }
+  ],
+  "movie": "The Game (1997 film)",
+  "kind": "long"
+}
